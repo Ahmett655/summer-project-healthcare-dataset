@@ -1,0 +1,2001 @@
+Patient_ID,Age,Gender,Symptoms,Symptom_Count,Disease
+8963,72,Other,"rash, weight loss, sweating, sore throat, nausea, vomiting, muscle pain",7,Sinusitis
+20537,2,Male,"weight gain, runny nose, fever, swelling, tremors, appetite loss, sweating",7,Bronchitis
+6674,62,Female,"sneezing, shortness of breath, anxiety, vomiting, depression",5,Dementia
+4443,78,Male,"fever, fatigue, headache, shortness of breath, abdominal pain, chest pain, blurred vision",7,Epilepsy
+13276,15,Male,"sneezing, anxiety, chest pain, back pain, sore throat",5,Influenza
+2693,69,Other,"swelling, dizziness, diarrhea",3,Influenza
+13289,42,Female,"joint pain, blurred vision, sore throat, dizziness, weight gain",5,Epilepsy
+17928,1,Other,"tremors, anxiety, appetite loss, headache, sneezing, cough",6,Gastritis
+1153,80,Female,"abdominal pain, appetite loss, diarrhea, sore throat, swelling",5,Anxiety
+13952,26,Male,"nausea, runny nose, anxiety, rash, shortness of breath, depression",6,Dementia
+24793,1,Male,"weight gain, fatigue, appetite loss, dizziness",4,Anxiety
+5528,79,Other,"depression, fatigue, runny nose",3,Dementia
+13645,44,Other,"fatigue, tremors, anxiety",3,IBS
+19575,32,Other,"chest pain, swelling, sweating, headache, nausea, joint pain",6,Migraine
+19489,76,Male,"appetite loss, nausea, muscle pain, tremors, runny nose, vomiting, weight gain",7,Bronchitis
+7370,5,Other,"rash, vomiting, weight gain, back pain, sweating",5,Depression
+20166,53,Male,"muscle pain, blurred vision, diarrhea, weight loss",4,COVID-19
+17260,54,Female,"chest pain, shortness of breath, vomiting",3,Arthritis
+6276,47,Male,"diarrhea, cough, vomiting",3,Common Cold
+5750,71,Other,"appetite loss, tremors, anxiety",3,Sinusitis
+22696,71,Female,"cough, weight gain, nausea, runny nose, sneezing",5,Diabetes
+15556,70,Female,"fatigue, shortness of breath, anxiety, sore throat, joint pain, blurred vision, depression",7,Common Cold
+7643,5,Male,"anxiety, blurred vision, insomnia",3,Asthma
+22063,63,Other,"abdominal pain, back pain, blurred vision, cough",4,Liver Disease
+20586,35,Female,"vomiting, fatigue, appetite loss, headache, abdominal pain, nausea, back pain",7,Stroke
+850,46,Female,"abdominal pain, insomnia, cough, fatigue, weight loss",5,Arthritis
+15180,20,Male,"blurred vision, headache, joint pain",3,Parkinson's
+16535,71,Male,"sweating, headache, appetite loss, blurred vision, abdominal pain",5,Pneumonia
+4414,50,Other,"shortness of breath, sweating, swelling, nausea, rash",5,Ulcer
+20733,83,Other,"vomiting, blurred vision, chest pain, sore throat",4,Anxiety
+20271,75,Other,"weight gain, shortness of breath, sneezing",3,Diabetes
+21967,24,Female,"headache, vomiting, weight gain, blurred vision, fever, chest pain",6,Epilepsy
+15093,64,Female,"nausea, appetite loss, abdominal pain, blurred vision, dizziness, sneezing",6,Migraine
+6910,76,Other,"back pain, weight gain, anxiety, abdominal pain",4,Epilepsy
+7330,63,Other,"shortness of breath, chest pain, abdominal pain, nausea, swelling, appetite loss",6,Liver Disease
+12520,61,Other,"swelling, diarrhea, anxiety, back pain, dizziness, chest pain",6,Dermatitis
+12836,76,Female,"rash, blurred vision, depression, fatigue",4,Chronic Kidney Disease
+6340,30,Male,"weight loss, fever, muscle pain, back pain, vomiting, blurred vision, insomnia",7,Influenza
+20525,43,Other,"sneezing, runny nose, nausea",3,Liver Disease
+19994,33,Male,"muscle pain, runny nose, sneezing, weight loss",4,Depression
+22477,38,Other,"dizziness, back pain, depression",3,Arthritis
+1858,74,Male,"anxiety, insomnia, blurred vision, fatigue, sneezing",5,Stroke
+18869,83,Male,"joint pain, anxiety, fatigue, runny nose, weight loss, cough, nausea",7,Depression
+9028,25,Male,"back pain, fever, nausea, cough",4,Migraine
+13569,8,Other,"weight gain, cough, fever, back pain",4,Chronic Kidney Disease
+23877,23,Male,"appetite loss, headache, diarrhea, swelling",4,Ulcer
+11729,87,Female,"runny nose, tremors, appetite loss, headache, anxiety, sore throat, joint pain",7,Thyroid Disorder
+20746,56,Female,"cough, rash, sweating",3,Hypertension
+5834,83,Other,"fever, insomnia, dizziness, diarrhea, joint pain, depression, muscle pain",7,Anxiety
+7510,35,Male,"swelling, runny nose, back pain, diarrhea, rash, anxiety, sneezing",7,Chronic Kidney Disease
+14296,28,Male,"appetite loss, muscle pain, sweating",3,Tuberculosis
+19470,81,Male,"anxiety, insomnia, swelling, rash, back pain, vomiting",6,Depression
+6475,50,Female,"back pain, headache, shortness of breath, tremors",4,Anemia
+15705,7,Female,"muscle pain, runny nose, dizziness",3,Food Poisoning
+11652,10,Male,"runny nose, anxiety, headache, joint pain, blurred vision, insomnia, weight gain",7,Epilepsy
+17265,1,Other,"depression, weight gain, insomnia",3,Gastritis
+11470,18,Female,"nausea, headache, tremors",3,Influenza
+9295,62,Female,"blurred vision, joint pain, shortness of breath, swelling",4,Gastritis
+11589,61,Male,"diarrhea, headache, chest pain, muscle pain, fever, rash",6,Parkinson's
+20427,23,Male,"sore throat, runny nose, swelling, sweating, tremors, fever",6,Bronchitis
+20153,1,Other,"appetite loss, nausea, vomiting, shortness of breath, blurred vision",5,Anemia
+24724,27,Female,"diarrhea, sore throat, weight gain, anxiety, appetite loss, vomiting",6,Diabetes
+15357,51,Female,"headache, rash, joint pain, back pain, weight gain",5,Common Cold
+20548,59,Female,"headache, runny nose, dizziness, diarrhea, blurred vision",5,Liver Disease
+10984,84,Female,"cough, sweating, back pain, swelling, anxiety",5,Asthma
+10513,89,Male,"swelling, abdominal pain, anxiety",3,Sinusitis
+2781,66,Other,"sore throat, depression, swelling, joint pain, dizziness, chest pain, vomiting",7,Pneumonia
+1343,55,Male,"diarrhea, sneezing, joint pain, rash, chest pain",5,Tuberculosis
+23268,72,Other,"vomiting, back pain, headache, abdominal pain, blurred vision, sweating, shortness of breath",7,Arthritis
+23429,16,Female,"cough, insomnia, swelling, muscle pain, sneezing, headache",6,Anemia
+19551,28,Other,"insomnia, anxiety, cough, shortness of breath, back pain",5,Anemia
+9008,4,Male,"sore throat, muscle pain, vomiting, runny nose, blurred vision, anxiety, abdominal pain",7,Bronchitis
+18904,90,Other,"chest pain, diarrhea, dizziness, blurred vision",4,Obesity
+14809,40,Other,"joint pain, muscle pain, diarrhea, insomnia, rash, sneezing, vomiting",7,Liver Disease
+18421,79,Other,"diarrhea, abdominal pain, weight gain, runny nose",4,COVID-19
+1169,31,Female,"blurred vision, diarrhea, runny nose, anxiety",4,Allergy
+24627,47,Male,"anxiety, back pain, tremors, appetite loss",4,Common Cold
+15926,17,Other,"weight gain, weight loss, headache",3,Ulcer
+5894,8,Other,"chest pain, tremors, headache, swelling, joint pain",5,Bronchitis
+20104,5,Male,"vomiting, rash, fatigue, insomnia, muscle pain, abdominal pain, sweating",7,Sinusitis
+12931,89,Female,"shortness of breath, appetite loss, nausea, rash, anxiety, fatigue",6,Anxiety
+19283,38,Male,"fatigue, blurred vision, swelling, diarrhea, anxiety",5,Hypertension
+19801,48,Female,"fever, vomiting, dizziness, swelling, muscle pain, abdominal pain",6,Anemia
+7026,36,Other,"appetite loss, fever, joint pain, depression, diarrhea, swelling, nausea",7,Chronic Kidney Disease
+20662,59,Female,"back pain, depression, weight gain, sneezing",4,Gastritis
+12436,69,Male,"anxiety, muscle pain, depression, appetite loss, insomnia, tremors, rash",7,Anemia
+6234,64,Female,"weight gain, blurred vision, sweating",3,Heart Disease
+4545,48,Other,"joint pain, appetite loss, abdominal pain, diarrhea",4,Dermatitis
+15011,26,Other,"headache, abdominal pain, anxiety, fatigue, blurred vision, insomnia",6,Depression
+2252,83,Male,"fatigue, dizziness, vomiting, runny nose, headache, back pain",6,Common Cold
+10579,13,Other,"tremors, appetite loss, runny nose, joint pain",4,Chronic Kidney Disease
+11862,36,Female,"anxiety, rash, muscle pain",3,Gastritis
+23714,84,Male,"joint pain, swelling, dizziness, abdominal pain, fatigue, muscle pain, rash",7,Food Poisoning
+10330,85,Other,"muscle pain, abdominal pain, cough, sneezing, headache, dizziness",6,Allergy
+17279,10,Male,"swelling, abdominal pain, depression, fever, weight gain, runny nose",6,Stroke
+22698,51,Female,"muscle pain, swelling, nausea, chest pain, cough, abdominal pain, runny nose",7,Sinusitis
+7123,6,Female,"shortness of breath, appetite loss, muscle pain, fatigue",4,Diabetes
+20826,90,Other,"dizziness, back pain, nausea, rash, weight gain, weight loss",6,Influenza
+7550,58,Male,"depression, muscle pain, swelling, insomnia, headache, diarrhea",6,Tuberculosis
+2285,73,Male,"weight gain, tremors, dizziness, runny nose, nausea, anxiety, weight loss",7,Stroke
+6668,26,Other,"weight gain, joint pain, depression",3,Epilepsy
+3808,11,Male,"vomiting, runny nose, fever, abdominal pain",4,Pneumonia
+20743,20,Other,"diarrhea, headache, fever, runny nose, sneezing, chest pain",6,Dermatitis
+6493,53,Other,"swelling, sneezing, sore throat, abdominal pain, joint pain, nausea",6,Obesity
+24621,24,Female,"headache, vomiting, swelling, back pain, sneezing, insomnia, muscle pain",7,Depression
+13175,8,Male,"dizziness, chest pain, sneezing, runny nose, shortness of breath, muscle pain",6,Hypertension
+14745,3,Other,"blurred vision, sneezing, diarrhea",3,Migraine
+2000,42,Other,"vomiting, cough, blurred vision, sore throat",4,Depression
+12181,66,Female,"sweating, appetite loss, fatigue, tremors, blurred vision, dizziness, anxiety",7,Migraine
+19360,37,Male,"nausea, rash, weight gain, weight loss, joint pain",5,Thyroid Disorder
+4331,69,Other,"weight loss, weight gain, fever, diarrhea, shortness of breath",5,Ulcer
+2077,89,Male,"diarrhea, depression, runny nose",3,Obesity
+854,45,Male,"abdominal pain, fatigue, insomnia",3,Liver Disease
+4254,46,Female,"fever, nausea, sore throat, shortness of breath, chest pain, back pain, appetite loss",7,Heart Disease
+13087,27,Other,"tremors, sneezing, rash, dizziness, blurred vision, fever",6,COVID-19
+12627,52,Female,"weight gain, nausea, vomiting, weight loss",4,Bronchitis
+22349,67,Male,"weight loss, blurred vision, sweating, chest pain, sore throat, dizziness, tremors",7,IBS
+8191,59,Female,"appetite loss, runny nose, anxiety, cough, shortness of breath",5,Pneumonia
+19741,63,Other,"weight gain, runny nose, anxiety, sneezing, sweating, shortness of breath, back pain",7,Allergy
+18769,42,Male,"anxiety, headache, rash, joint pain, cough, depression, diarrhea",7,Chronic Kidney Disease
+13085,41,Female,"runny nose, vomiting, joint pain, weight loss, back pain, blurred vision, anxiety",7,Sinusitis
+23848,11,Other,"fatigue, weight gain, sneezing, appetite loss, cough",5,Liver Disease
+882,84,Other,"fever, sneezing, sore throat, nausea",4,IBS
+15532,39,Other,"runny nose, sweating, rash, blurred vision, anxiety",5,Thyroid Disorder
+1399,69,Female,"joint pain, muscle pain, weight loss, sneezing",4,Bronchitis
+17980,53,Other,"diarrhea, fatigue, rash, swelling, weight loss, back pain",6,Tuberculosis
+9517,89,Other,"diarrhea, runny nose, vomiting, nausea, joint pain",5,Dermatitis
+13379,77,Female,"cough, runny nose, sweating, chest pain, shortness of breath, nausea, sore throat",7,Hypertension
+7518,20,Male,"fatigue, muscle pain, abdominal pain",3,Parkinson's
+10893,32,Male,"nausea, depression, shortness of breath, insomnia",4,Bronchitis
+24908,5,Other,"chest pain, weight gain, shortness of breath, weight loss, appetite loss, joint pain",6,Stroke
+15255,76,Other,"weight loss, abdominal pain, blurred vision",3,Sinusitis
+24873,81,Male,"runny nose, diarrhea, vomiting, tremors, insomnia, depression, dizziness",7,COVID-19
+4409,86,Female,"fever, rash, cough, headache",4,Thyroid Disorder
+769,26,Female,"nausea, runny nose, weight gain",3,Ulcer
+23795,64,Other,"runny nose, tremors, sneezing",3,Parkinson's
+24927,32,Female,"nausea, muscle pain, abdominal pain, fever, appetite loss, sore throat, runny nose",7,Asthma
+24515,31,Other,"abdominal pain, sore throat, shortness of breath",3,Stroke
+3106,73,Female,"headache, diarrhea, weight gain",3,Gastritis
+19384,64,Female,"fever, weight loss, appetite loss, runny nose, muscle pain",5,Tuberculosis
+11788,62,Other,"depression, muscle pain, insomnia",3,Dementia
+22694,89,Female,"vomiting, anxiety, muscle pain, weight loss, nausea",5,Allergy
+11226,28,Other,"shortness of breath, abdominal pain, sweating, nausea, tremors, fatigue",6,Common Cold
+20710,69,Other,"insomnia, sore throat, depression, fever, dizziness, blurred vision, rash",7,Hypertension
+24839,36,Female,"tremors, fever, chest pain, dizziness",4,Chronic Kidney Disease
+12606,1,Other,"runny nose, headache, abdominal pain, rash, appetite loss, cough, sweating",7,Thyroid Disorder
+20672,12,Female,"back pain, cough, diarrhea",3,Diabetes
+7569,81,Male,"swelling, vomiting, sore throat, insomnia, rash",5,Influenza
+9013,84,Female,"fatigue, fever, vomiting, joint pain",4,Depression
+9468,6,Other,"cough, sweating, headache, muscle pain, depression",5,Arthritis
+12885,68,Female,"chest pain, blurred vision, fatigue, diarrhea",4,Gastritis
+20150,52,Male,"runny nose, appetite loss, blurred vision, swelling, dizziness, joint pain, sneezing",7,Epilepsy
+3615,85,Female,"muscle pain, blurred vision, tremors, dizziness, cough, rash",6,Migraine
+10679,19,Male,"insomnia, appetite loss, nausea",3,Parkinson's
+18117,56,Female,"joint pain, sweating, runny nose, appetite loss, chest pain",5,Allergy
+11738,90,Male,"dizziness, vomiting, depression, fatigue, sneezing, weight loss",6,Arthritis
+2244,25,Female,"diarrhea, muscle pain, fever, insomnia, abdominal pain, shortness of breath, weight gain",7,Thyroid Disorder
+23727,51,Female,"nausea, fever, sweating",3,Common Cold
+24289,41,Female,"diarrhea, depression, abdominal pain, swelling, tremors",5,Migraine
+10533,5,Other,"fever, fatigue, nausea, swelling, sneezing, sweating, back pain",7,Common Cold
+9010,1,Other,"weight gain, runny nose, tremors, appetite loss",4,Diabetes
+2836,12,Male,"weight gain, swelling, sore throat, nausea, fatigue, headache",6,Hypertension
+570,27,Other,"headache, sweating, cough, blurred vision, appetite loss",5,Arthritis
+10201,22,Other,"fever, sore throat, anxiety, diarrhea, depression, runny nose",6,Parkinson's
+2842,15,Female,"runny nose, nausea, sweating, fever, rash, chest pain, headache",7,Asthma
+21271,74,Male,"sneezing, cough, fever, weight gain, fatigue, appetite loss",6,Anemia
+16755,61,Female,"sweating, sneezing, muscle pain, cough",4,Gastritis
+6409,86,Male,"sore throat, abdominal pain, insomnia, anxiety, cough",5,Influenza
+8812,8,Other,"back pain, cough, swelling, rash, sore throat, abdominal pain",6,Food Poisoning
+1806,57,Male,"diarrhea, dizziness, shortness of breath, insomnia, weight loss, abdominal pain, chest pain",7,Heart Disease
+15266,14,Male,"sneezing, fatigue, swelling, weight loss",4,IBS
+5946,63,Male,"sweating, rash, dizziness, chest pain, fever",5,Diabetes
+20160,69,Male,"shortness of breath, tremors, nausea, vomiting",4,Asthma
+19228,13,Other,"swelling, anxiety, sweating, muscle pain, back pain, insomnia",6,Sinusitis
+7313,8,Male,"appetite loss, diarrhea, runny nose, cough, fever",5,Bronchitis
+4595,27,Female,"cough, back pain, appetite loss",3,Dementia
+6538,75,Other,"abdominal pain, runny nose, sweating, dizziness, cough",5,Ulcer
+15894,71,Female,"vomiting, headache, tremors, nausea, sneezing",5,Dementia
+19024,6,Male,"diarrhea, sore throat, insomnia, muscle pain, fever, abdominal pain",6,Hypertension
+22654,19,Male,"sweating, shortness of breath, headache, muscle pain, fever, appetite loss",6,Common Cold
+15554,27,Female,"insomnia, chest pain, fever, dizziness, weight loss, depression, sneezing",7,Influenza
+16411,5,Male,"anxiety, blurred vision, tremors",3,Ulcer
+18238,27,Female,"weight loss, nausea, fever, runny nose, dizziness",5,Sinusitis
+4318,32,Male,"sweating, weight loss, sneezing, back pain, insomnia, chest pain",6,Parkinson's
+19124,75,Female,"weight loss, joint pain, fatigue",3,Ulcer
+9535,68,Male,"chest pain, vomiting, back pain, diarrhea, blurred vision, depression",6,COVID-19
+10110,21,Other,"back pain, abdominal pain, cough, dizziness, sweating",5,Asthma
+20613,44,Male,"diarrhea, fatigue, chest pain, weight gain, sneezing, fever, anxiety",7,Common Cold
+10038,5,Other,"depression, fever, rash, sneezing",4,Parkinson's
+18851,64,Other,"depression, cough, insomnia, nausea, weight gain, back pain, blurred vision",7,Influenza
+6108,1,Female,"fever, joint pain, nausea, abdominal pain, dizziness",5,Migraine
+13314,49,Other,"back pain, shortness of breath, fatigue, runny nose, appetite loss, sweating, swelling",7,Depression
+966,42,Female,"blurred vision, chest pain, weight loss, back pain, cough",5,Obesity
+13670,2,Other,"joint pain, rash, muscle pain, shortness of breath, fever, tremors",6,Depression
+9067,40,Other,"depression, muscle pain, dizziness",3,Anxiety
+1700,83,Other,"anxiety, depression, runny nose, sneezing, nausea, swelling",6,Dermatitis
+8149,77,Female,"sweating, dizziness, rash, tremors, fever, headache, joint pain",7,IBS
+22027,54,Male,"sweating, blurred vision, chest pain, sore throat, abdominal pain",5,Hypertension
+6050,14,Other,"rash, muscle pain, fever, sneezing, diarrhea, appetite loss",6,COVID-19
+4944,2,Male,"diarrhea, sore throat, runny nose, depression, appetite loss, abdominal pain, muscle pain",7,Tuberculosis
+20796,86,Other,"fever, depression, runny nose, sneezing, muscle pain",5,Sinusitis
+14671,75,Male,"back pain, blurred vision, vomiting, weight gain, nausea, depression, tremors",7,Thyroid Disorder
+1103,82,Female,"joint pain, weight gain, weight loss, abdominal pain, tremors, shortness of breath, sweating",7,Food Poisoning
+23575,74,Female,"fever, abdominal pain, dizziness",3,COVID-19
+18811,2,Male,"sweating, nausea, chest pain, insomnia, blurred vision",5,Bronchitis
+22774,31,Female,"insomnia, chest pain, sneezing, dizziness, back pain, runny nose",6,Depression
+16788,69,Other,"back pain, sore throat, headache, cough, blurred vision, fever, weight gain",7,Anemia
+10013,1,Other,"shortness of breath, fatigue, abdominal pain, weight loss, diarrhea, joint pain, appetite loss",7,Dementia
+13957,15,Male,"runny nose, dizziness, weight gain",3,Liver Disease
+20974,85,Other,"back pain, sweating, fatigue, diarrhea, tremors",5,Anxiety
+4375,73,Female,"cough, fever, abdominal pain, nausea, blurred vision, diarrhea",6,Heart Disease
+21100,16,Male,"sneezing, blurred vision, cough, anxiety",4,Anxiety
+23738,44,Other,"sneezing, joint pain, chest pain",3,Allergy
+2012,20,Male,"runny nose, tremors, dizziness, joint pain, sweating, back pain",6,Food Poisoning
+7055,10,Other,"sweating, rash, anxiety, abdominal pain, fatigue, depression, insomnia",7,COVID-19
+2391,54,Male,"weight loss, sweating, nausea, fatigue, depression, vomiting, shortness of breath",7,Sinusitis
+13316,28,Female,"fatigue, rash, headache, fever, tremors",5,IBS
+17560,48,Female,"blurred vision, weight gain, fatigue, nausea, muscle pain, sore throat, cough",7,Bronchitis
+2264,3,Female,"depression, sneezing, abdominal pain, fever",4,Bronchitis
+24259,78,Male,"chest pain, fatigue, abdominal pain, vomiting, blurred vision, insomnia, tremors",7,Influenza
+14544,37,Other,"back pain, headache, swelling, sore throat, abdominal pain, sneezing",6,Epilepsy
+23242,2,Other,"dizziness, cough, shortness of breath",3,Food Poisoning
+7852,21,Other,"sore throat, anxiety, cough, swelling, vomiting",5,Migraine
+20356,69,Other,"vomiting, diarrhea, abdominal pain, insomnia",4,IBS
+17446,34,Other,"shortness of breath, back pain, headache, sneezing, dizziness, abdominal pain, fatigue",7,Sinusitis
+18495,81,Female,"muscle pain, rash, appetite loss, depression, blurred vision, swelling",6,Stroke
+18207,34,Male,"appetite loss, cough, fever, sweating",4,Dermatitis
+19131,13,Male,"blurred vision, anxiety, vomiting, insomnia, weight gain",5,Arthritis
+18525,66,Female,"fever, weight gain, insomnia, swelling, tremors, sneezing",6,Common Cold
+2287,69,Female,"vomiting, joint pain, chest pain",3,Bronchitis
+19047,9,Female,"diarrhea, appetite loss, depression, sore throat",4,Asthma
+23601,47,Male,"blurred vision, weight loss, vomiting, depression, sore throat, headache, runny nose",7,Depression
+2595,59,Other,"diarrhea, depression, anxiety, fatigue, headache",5,Common Cold
+12210,86,Female,"abdominal pain, fatigue, shortness of breath, fever",4,Tuberculosis
+1714,45,Other,"sneezing, rash, weight gain",3,Heart Disease
+7826,66,Female,"abdominal pain, depression, sneezing, anxiety, cough, weight loss, muscle pain",7,Allergy
+17796,67,Male,"weight gain, headache, diarrhea, blurred vision, weight loss",5,Liver Disease
+13167,42,Other,"weight loss, sweating, dizziness, back pain",4,Hypertension
+21253,62,Male,"fatigue, joint pain, appetite loss, chest pain, insomnia, back pain, swelling",7,Dementia
+14615,78,Male,"abdominal pain, insomnia, joint pain, sweating, swelling, fatigue, sneezing",7,Thyroid Disorder
+24766,67,Male,"sweating, blurred vision, cough, chest pain, appetite loss, fatigue",6,COVID-19
+20764,69,Female,"diarrhea, chest pain, anxiety, insomnia, cough",5,Tuberculosis
+16680,6,Female,"muscle pain, depression, runny nose, sneezing, cough, appetite loss",6,Thyroid Disorder
+8411,21,Female,"abdominal pain, anxiety, tremors, depression, swelling, vomiting",6,Epilepsy
+708,68,Other,"diarrhea, dizziness, back pain, sore throat, insomnia, weight loss, joint pain",7,Obesity
+18363,31,Female,"tremors, fever, shortness of breath, rash, weight loss",5,Arthritis
+9034,80,Male,"chest pain, tremors, back pain, rash, sneezing, sore throat",6,Hypertension
+19260,42,Female,"sneezing, muscle pain, sweating, weight loss, abdominal pain",5,Asthma
+15698,38,Male,"diarrhea, abdominal pain, depression, weight gain",4,Ulcer
+11317,4,Male,"blurred vision, nausea, rash, sweating, appetite loss, dizziness",6,Dementia
+18623,15,Male,"tremors, weight gain, diarrhea, depression, dizziness, headache",6,Pneumonia
+18425,44,Other,"sneezing, anxiety, blurred vision, weight gain, chest pain",5,Allergy
+2395,52,Female,"runny nose, sneezing, blurred vision",3,IBS
+6550,64,Female,"diarrhea, nausea, sore throat, dizziness, sweating, weight gain, cough",7,Dermatitis
+7426,29,Other,"dizziness, blurred vision, muscle pain, anxiety, weight gain, appetite loss",6,Anemia
+24516,6,Male,"joint pain, blurred vision, diarrhea",3,Liver Disease
+8711,22,Other,"shortness of breath, tremors, weight gain, blurred vision",4,Migraine
+10926,63,Other,"fever, fatigue, back pain, muscle pain, dizziness",5,Migraine
+16867,28,Other,"joint pain, sweating, anxiety, headache",4,Stroke
+860,26,Other,"sweating, shortness of breath, nausea, runny nose, sore throat",5,Influenza
+7917,2,Male,"dizziness, swelling, abdominal pain, diarrhea",4,Arthritis
+16602,34,Male,"appetite loss, rash, muscle pain, fever, weight gain, nausea, chest pain",7,Stroke
+15217,19,Female,"nausea, diarrhea, chest pain, anxiety",4,Anxiety
+17636,83,Male,"runny nose, dizziness, blurred vision, tremors, diarrhea, sore throat",6,Tuberculosis
+24777,50,Female,"runny nose, diarrhea, cough, muscle pain",4,Liver Disease
+18142,47,Other,"appetite loss, dizziness, chest pain, vomiting, insomnia, rash, fatigue",7,Chronic Kidney Disease
+17925,70,Other,"fatigue, chest pain, dizziness, weight loss, sore throat",5,Allergy
+7998,55,Female,"fever, shortness of breath, sweating, runny nose, chest pain, blurred vision, sore throat",7,Food Poisoning
+14905,6,Female,"cough, rash, swelling, weight gain, nausea",5,Food Poisoning
+3047,19,Female,"fever, cough, sore throat, headache, weight loss, diarrhea",6,Liver Disease
+23689,69,Male,"sore throat, headache, shortness of breath",3,Obesity
+1547,63,Other,"chest pain, depression, back pain, fever",4,Asthma
+7981,22,Other,"fatigue, blurred vision, tremors",3,Thyroid Disorder
+23863,78,Male,"dizziness, tremors, joint pain, diarrhea, rash, cough",6,Common Cold
+13621,83,Male,"cough, depression, abdominal pain, fatigue, rash, anxiety, insomnia",7,Asthma
+11445,54,Other,"anxiety, rash, swelling, depression, joint pain, tremors",6,Asthma
+22124,49,Other,"chest pain, fever, swelling, shortness of breath, vomiting, muscle pain",6,Migraine
+9455,51,Female,"dizziness, sneezing, weight loss, joint pain",4,Dermatitis
+8268,6,Other,"cough, shortness of breath, diarrhea",3,Tuberculosis
+5865,1,Female,"swelling, rash, weight gain, blurred vision",4,Depression
+20075,51,Other,"cough, diarrhea, runny nose, swelling, insomnia, shortness of breath, abdominal pain",7,Stroke
+21637,83,Female,"vomiting, tremors, headache, joint pain",4,Anemia
+1709,3,Male,"nausea, dizziness, weight gain",3,Diabetes
+6527,80,Male,"depression, back pain, swelling, vomiting, nausea",5,Obesity
+24900,43,Other,"shortness of breath, anxiety, chest pain, insomnia, rash",5,Dementia
+12201,63,Other,"muscle pain, sneezing, fatigue, headache, depression, vomiting",6,Anxiety
+21739,66,Male,"back pain, fever, blurred vision, sneezing, insomnia, shortness of breath, tremors",7,Allergy
+5708,41,Male,"blurred vision, chest pain, shortness of breath, diarrhea, weight gain, cough",6,Gastritis
+19912,5,Female,"appetite loss, insomnia, joint pain",3,Arthritis
+24829,46,Other,"swelling, rash, joint pain, blurred vision, nausea, abdominal pain, sweating",7,Food Poisoning
+22962,86,Other,"abdominal pain, appetite loss, shortness of breath",3,Influenza
+1847,61,Male,"blurred vision, sore throat, depression, appetite loss",4,Chronic Kidney Disease
+2079,70,Other,"diarrhea, swelling, joint pain, chest pain, sweating",5,Anemia
+17613,3,Other,"sore throat, anxiety, appetite loss, back pain",4,Chronic Kidney Disease
+15247,86,Male,"depression, chest pain, cough, tremors, sore throat",5,Migraine
+18342,4,Female,"dizziness, cough, back pain, abdominal pain",4,Allergy
+8968,25,Male,"shortness of breath, sneezing, cough, tremors",4,Anxiety
+12081,67,Female,"vomiting, weight gain, sore throat, anxiety",4,Gastritis
+17496,57,Male,"nausea, abdominal pain, appetite loss",3,Sinusitis
+20717,55,Male,"swelling, sneezing, anxiety, runny nose, joint pain, back pain, headache",7,Dermatitis
+22953,59,Female,"chest pain, muscle pain, blurred vision",3,Migraine
+20113,28,Male,"headache, rash, sore throat, insomnia, shortness of breath, depression",6,Arthritis
+18325,38,Female,"anxiety, tremors, sweating",3,Stroke
+19524,79,Female,"insomnia, tremors, appetite loss, sweating, swelling, shortness of breath, abdominal pain",7,Obesity
+14996,53,Male,"insomnia, fever, swelling, blurred vision, dizziness, tremors, abdominal pain",7,Ulcer
+16139,34,Other,"chest pain, back pain, weight gain, blurred vision, insomnia, headache",6,Stroke
+11104,13,Female,"dizziness, runny nose, cough, sore throat, muscle pain",5,Parkinson's
+19648,5,Female,"anxiety, runny nose, weight gain",3,Dementia
+23101,7,Other,"appetite loss, shortness of breath, chest pain, fatigue, nausea, diarrhea, dizziness",7,Epilepsy
+11565,77,Male,"headache, runny nose, fatigue",3,Anxiety
+20057,43,Other,"vomiting, diarrhea, muscle pain, shortness of breath",4,Liver Disease
+3528,59,Male,"swelling, joint pain, vomiting, sweating, anxiety",5,Chronic Kidney Disease
+8744,52,Other,"fatigue, muscle pain, weight loss, back pain",4,Influenza
+6351,29,Other,"joint pain, rash, fever, sweating, appetite loss",5,Pneumonia
+18862,47,Female,"shortness of breath, fever, sore throat, anxiety",4,Liver Disease
+23401,86,Female,"diarrhea, sweating, appetite loss, sore throat, cough, runny nose, rash",7,Thyroid Disorder
+3264,50,Male,"shortness of breath, nausea, anxiety",3,Tuberculosis
+20230,4,Other,"back pain, blurred vision, sneezing, muscle pain, depression, fatigue, dizziness",7,Chronic Kidney Disease
+21878,13,Male,"nausea, back pain, headache, diarrhea, abdominal pain, fatigue",6,Sinusitis
+4088,59,Other,"depression, sweating, blurred vision, weight gain, appetite loss",5,Chronic Kidney Disease
+13618,62,Other,"nausea, back pain, shortness of breath, abdominal pain, blurred vision",5,Anxiety
+17057,26,Male,"chest pain, sore throat, headache, nausea, sweating, joint pain",6,Gastritis
+14450,45,Female,"cough, chest pain, weight gain, appetite loss, sore throat, sneezing",6,Food Poisoning
+9610,45,Other,"sore throat, headache, rash, dizziness, blurred vision, cough",6,Allergy
+10385,24,Other,"blurred vision, dizziness, weight loss, chest pain, rash, muscle pain",6,Pneumonia
+2415,22,Female,"dizziness, insomnia, runny nose, weight gain, cough, fever, sweating",7,Thyroid Disorder
+18016,52,Other,"chest pain, muscle pain, shortness of breath, swelling, blurred vision",5,Stroke
+13418,15,Other,"anxiety, chest pain, fever, weight gain, abdominal pain, muscle pain, blurred vision",7,Migraine
+5556,38,Female,"headache, diarrhea, joint pain, appetite loss, back pain, cough",6,Common Cold
+16711,20,Other,"fatigue, sweating, tremors, diarrhea",4,COVID-19
+13812,32,Female,"runny nose, headache, depression, tremors, sore throat, back pain",6,Dermatitis
+23411,40,Male,"tremors, nausea, fatigue",3,Migraine
+20244,4,Female,"anxiety, vomiting, weight loss, fever, swelling, tremors, sore throat",7,Tuberculosis
+1040,68,Other,"sweating, shortness of breath, weight gain, insomnia, appetite loss, vomiting, back pain",7,Thyroid Disorder
+7473,44,Other,"muscle pain, appetite loss, chest pain",3,Allergy
+8414,24,Male,"sneezing, insomnia, blurred vision, tremors, back pain, dizziness, headache",7,Gastritis
+21393,55,Other,"weight gain, chest pain, shortness of breath",3,Bronchitis
+20438,47,Other,"muscle pain, sweating, chest pain, abdominal pain, swelling",5,Food Poisoning
+19560,47,Male,"runny nose, insomnia, blurred vision, abdominal pain, appetite loss, fever, tremors",7,IBS
+6856,31,Female,"swelling, appetite loss, sweating, blurred vision, nausea, tremors, shortness of breath",7,Heart Disease
+6876,72,Other,"abdominal pain, tremors, joint pain, blurred vision, back pain, depression",6,Anemia
+12872,5,Male,"fatigue, appetite loss, runny nose, sneezing, muscle pain, back pain, chest pain",7,Allergy
+14774,36,Male,"sore throat, depression, tremors, diarrhea, chest pain, muscle pain, weight gain",7,Stroke
+20598,64,Male,"insomnia, diarrhea, chest pain, sneezing, fever, anxiety",6,Hypertension
+12187,85,Other,"appetite loss, muscle pain, diarrhea, runny nose, fatigue",5,Thyroid Disorder
+23449,32,Female,"fatigue, depression, shortness of breath, sore throat, runny nose, headache, nausea",7,Chronic Kidney Disease
+14713,36,Female,"joint pain, diarrhea, nausea, sore throat",4,Allergy
+8790,3,Other,"tremors, sore throat, insomnia, fever, headache, fatigue",6,Stroke
+18605,87,Male,"nausea, sore throat, joint pain",3,Tuberculosis
+8041,77,Male,"sneezing, abdominal pain, depression, insomnia, dizziness, back pain, sore throat",7,Pneumonia
+20429,22,Other,"insomnia, fatigue, muscle pain, back pain, depression, fever",6,Food Poisoning
+18738,37,Other,"anxiety, back pain, weight gain, dizziness, appetite loss, abdominal pain",6,Dermatitis
+20793,44,Male,"diarrhea, rash, fever",3,Obesity
+2617,21,Female,"headache, joint pain, weight loss, back pain, weight gain, swelling, anxiety",7,Chronic Kidney Disease
+12354,16,Female,"muscle pain, sweating, abdominal pain, cough",4,Arthritis
+13127,38,Male,"joint pain, headache, weight gain, rash, back pain",5,Migraine
+12663,35,Male,"headache, dizziness, back pain",3,Heart Disease
+6286,87,Female,"sneezing, joint pain, anxiety, shortness of breath, swelling",5,Gastritis
+13265,60,Other,"tremors, vomiting, depression, back pain",4,Obesity
+12812,86,Male,"weight gain, headache, sneezing, shortness of breath, joint pain, insomnia, muscle pain",7,Parkinson's
+4317,55,Female,"fever, anxiety, fatigue, muscle pain, blurred vision, joint pain, diarrhea",7,Dermatitis
+24503,86,Male,"fatigue, back pain, runny nose, vomiting, chest pain, sore throat, nausea",7,Allergy
+21714,43,Other,"joint pain, dizziness, swelling, weight loss, anxiety, sweating, chest pain",7,Ulcer
+23378,89,Male,"fever, joint pain, blurred vision, shortness of breath",4,Food Poisoning
+21052,6,Female,"sweating, vomiting, rash, diarrhea, appetite loss, joint pain",6,Diabetes
+18534,4,Male,"sneezing, appetite loss, tremors, insomnia, runny nose, anxiety",6,Dermatitis
+13488,20,Other,"blurred vision, nausea, rash",3,Gastritis
+8599,62,Other,"rash, weight gain, shortness of breath, sore throat, chest pain, appetite loss",6,Allergy
+1882,49,Female,"headache, sore throat, swelling, back pain, dizziness, shortness of breath",6,Parkinson's
+8811,22,Female,"appetite loss, fatigue, blurred vision",3,Depression
+12240,22,Other,"sweating, tremors, sore throat, shortness of breath, blurred vision, abdominal pain, cough",7,Tuberculosis
+2541,52,Other,"weight loss, headache, fever, abdominal pain, weight gain, diarrhea, shortness of breath",7,Heart Disease
+15098,64,Female,"joint pain, abdominal pain, diarrhea, sore throat, sneezing, shortness of breath, weight loss",7,Anxiety
+23665,22,Other,"cough, muscle pain, depression, rash, vomiting, sweating",6,Gastritis
+5524,79,Female,"weight loss, depression, dizziness",3,Chronic Kidney Disease
+1875,86,Female,"sore throat, shortness of breath, blurred vision",3,Chronic Kidney Disease
+419,59,Other,"cough, diarrhea, sore throat, muscle pain",4,Dermatitis
+1805,83,Female,"depression, nausea, dizziness, abdominal pain, sneezing, swelling",6,Heart Disease
+22055,48,Male,"abdominal pain, appetite loss, depression, vomiting, rash",5,Stroke
+3517,28,Other,"vomiting, back pain, depression, weight loss, diarrhea, dizziness",6,Anemia
+16103,31,Male,"weight loss, sneezing, joint pain, cough",4,Anemia
+24732,14,Female,"chest pain, weight gain, headache, diarrhea, nausea, cough",6,Hypertension
+17687,34,Female,"weight loss, anxiety, diarrhea, swelling",4,Dermatitis
+18555,55,Other,"muscle pain, anxiety, fever",3,Common Cold
+21879,6,Male,"diarrhea, sweating, insomnia",3,Anemia
+5240,40,Other,"headache, chest pain, sweating, joint pain, muscle pain, swelling, blurred vision",7,Ulcer
+14827,46,Other,"weight gain, rash, depression, runny nose",4,Thyroid Disorder
+13518,25,Female,"shortness of breath, vomiting, dizziness, anxiety, runny nose, swelling, insomnia",7,Anemia
+713,47,Other,"runny nose, appetite loss, depression",3,Migraine
+22497,55,Male,"back pain, shortness of breath, headache, chest pain, dizziness, diarrhea",6,Tuberculosis
+18695,61,Female,"rash, blurred vision, cough, weight gain",4,Heart Disease
+1925,48,Male,"joint pain, chest pain, fever, appetite loss, weight gain",5,Common Cold
+18390,57,Male,"anxiety, insomnia, headache, chest pain, muscle pain",5,Dermatitis
+10278,39,Female,"chest pain, depression, appetite loss, weight loss, anxiety, diarrhea, sweating",7,COVID-19
+5956,15,Male,"fever, anxiety, diarrhea, sneezing",4,Thyroid Disorder
+4885,59,Male,"weight loss, weight gain, runny nose, chest pain, dizziness, vomiting",6,Pneumonia
+21125,87,Female,"sore throat, back pain, depression, chest pain, runny nose",5,Influenza
+2232,5,Male,"chest pain, weight loss, sweating, muscle pain",4,Gastritis
+10428,71,Male,"joint pain, sore throat, vomiting, dizziness, nausea, chest pain",6,Depression
+3321,28,Female,"chest pain, fever, headache, rash, sneezing, weight loss, runny nose",7,Thyroid Disorder
+2276,36,Male,"abdominal pain, weight gain, diarrhea",3,Pneumonia
+4321,13,Female,"weight loss, fever, fatigue, dizziness, back pain",5,Depression
+12670,1,Other,"weight gain, insomnia, diarrhea, fever",4,Ulcer
+19222,89,Female,"chest pain, shortness of breath, muscle pain, weight loss, swelling, headache",6,Diabetes
+17954,21,Other,"shortness of breath, depression, joint pain, dizziness, cough, vomiting",6,Bronchitis
+17025,73,Male,"sneezing, swelling, headache, muscle pain, blurred vision, weight loss",6,Liver Disease
+1194,11,Female,"weight gain, appetite loss, weight loss, swelling, runny nose, back pain, dizziness",7,Asthma
+18136,40,Other,"shortness of breath, vomiting, anxiety",3,Bronchitis
+21300,40,Other,"fatigue, back pain, diarrhea, anxiety, tremors, sweating, abdominal pain",7,Pneumonia
+20739,87,Male,"tremors, nausea, insomnia, diarrhea, chest pain, dizziness, vomiting",7,Influenza
+13147,32,Male,"rash, back pain, insomnia, tremors, weight gain, nausea",6,Migraine
+811,40,Other,"weight gain, headache, sore throat, blurred vision, runny nose, fatigue",6,COVID-19
+13309,17,Other,"vomiting, weight loss, weight gain",3,Heart Disease
+18456,77,Other,"headache, nausea, depression, runny nose, sweating, weight loss",6,Epilepsy
+11120,46,Other,"diarrhea, vomiting, depression, abdominal pain, joint pain, insomnia, sweating",7,Anxiety
+15135,8,Male,"sneezing, swelling, shortness of breath, nausea",4,Obesity
+7604,8,Other,"weight gain, muscle pain, chest pain, headache, sweating, cough, depression",7,Depression
+13938,27,Female,"diarrhea, vomiting, fever, runny nose",4,Anxiety
+18298,10,Other,"blurred vision, swelling, shortness of breath, nausea, diarrhea",5,Food Poisoning
+20632,90,Other,"weight loss, muscle pain, sweating, runny nose, insomnia",5,Heart Disease
+18799,15,Male,"dizziness, headache, back pain, weight loss",4,Diabetes
+17591,32,Male,"headache, nausea, vomiting, abdominal pain, dizziness, fatigue",6,Allergy
+24587,65,Other,"muscle pain, blurred vision, weight gain",3,Obesity
+6153,41,Female,"chest pain, sore throat, dizziness",3,Migraine
+22590,54,Other,"tremors, fatigue, nausea, depression, swelling, joint pain",6,Obesity
+9404,44,Other,"appetite loss, weight loss, back pain, swelling, anxiety",5,Heart Disease
+10870,24,Female,"diarrhea, sore throat, muscle pain, rash, cough, fatigue",6,Dementia
+23254,89,Female,"rash, sore throat, weight gain, abdominal pain, weight loss, chest pain, depression",7,IBS
+1652,63,Other,"blurred vision, joint pain, headache, swelling, sneezing",5,Pneumonia
+16709,29,Female,"weight gain, abdominal pain, shortness of breath",3,Dementia
+23034,30,Other,"insomnia, runny nose, swelling",3,Dermatitis
+24530,20,Female,"insomnia, sweating, muscle pain, rash",4,Chronic Kidney Disease
+2392,55,Male,"dizziness, back pain, sneezing, sweating, insomnia, anxiety, runny nose",7,Dementia
+17344,5,Male,"insomnia, abdominal pain, nausea, joint pain, tremors, back pain, anxiety",7,Migraine
+2488,42,Other,"fatigue, headache, shortness of breath, vomiting, muscle pain, rash",6,Asthma
+20896,72,Other,"dizziness, chest pain, shortness of breath, sneezing, muscle pain",5,Asthma
+1865,36,Other,"vomiting, runny nose, anxiety, shortness of breath, weight loss, sweating",6,IBS
+7220,64,Other,"appetite loss, swelling, depression, diarrhea, tremors, fatigue, sweating",7,Pneumonia
+1141,29,Male,"vomiting, sore throat, sweating, anxiety, depression",5,Bronchitis
+10273,3,Other,"tremors, insomnia, swelling, diarrhea",4,Tuberculosis
+5411,63,Other,"weight loss, sweating, swelling, blurred vision, joint pain",5,Dermatitis
+15156,38,Female,"diarrhea, sore throat, anxiety, depression, muscle pain, weight loss",6,Food Poisoning
+13739,13,Other,"blurred vision, sneezing, muscle pain, back pain, diarrhea, fatigue",6,Anemia
+6121,83,Female,"anxiety, tremors, chest pain, sore throat",4,Migraine
+24652,62,Other,"fatigue, weight loss, vomiting, shortness of breath, sore throat",5,Tuberculosis
+24565,58,Female,"depression, tremors, weight loss, sneezing, vomiting, diarrhea",6,Migraine
+13465,55,Female,"insomnia, dizziness, chest pain, sneezing, weight loss",5,Pneumonia
+12878,63,Male,"nausea, sore throat, runny nose, sneezing, joint pain, appetite loss, anxiety",7,Anemia
+1856,69,Female,"sneezing, runny nose, muscle pain",3,COVID-19
+4447,31,Male,"blurred vision, headache, runny nose, depression",4,Influenza
+14801,76,Male,"chest pain, appetite loss, fatigue, rash",4,Arthritis
+2732,34,Other,"fatigue, shortness of breath, nausea, joint pain, tremors, chest pain, cough",7,Obesity
+15178,68,Other,"swelling, cough, nausea, headache, joint pain, depression",6,Anxiety
+11130,70,Male,"chest pain, back pain, depression, blurred vision, rash, appetite loss, sweating",7,Parkinson's
+5530,63,Other,"shortness of breath, sore throat, fever, muscle pain, joint pain",5,Sinusitis
+15811,56,Male,"appetite loss, nausea, sneezing, vomiting",4,Common Cold
+12359,22,Other,"tremors, diarrhea, dizziness, muscle pain",4,Allergy
+18827,10,Female,"headache, insomnia, rash, muscle pain, fatigue, shortness of breath",6,Heart Disease
+11456,59,Male,"swelling, nausea, appetite loss, dizziness, depression, runny nose",6,Tuberculosis
+11265,60,Female,"weight gain, fever, tremors, back pain",4,Dermatitis
+18418,40,Other,"depression, sneezing, headache, tremors, swelling, blurred vision",6,Depression
+18204,51,Female,"chest pain, insomnia, sneezing, depression",4,Bronchitis
+1793,16,Other,"diarrhea, chest pain, vomiting, headache, shortness of breath",5,COVID-19
+12151,57,Female,"anxiety, cough, joint pain, chest pain, vomiting, muscle pain, tremors",7,Pneumonia
+8942,44,Other,"weight gain, rash, joint pain, shortness of breath, headache, sweating, back pain",7,Dermatitis
+16428,79,Female,"insomnia, sweating, anxiety, fever, dizziness, back pain",6,Depression
+15253,9,Male,"runny nose, tremors, back pain, swelling",4,Food Poisoning
+2432,35,Female,"weight loss, cough, anxiety, back pain, headache, sneezing",6,Epilepsy
+12925,90,Female,"sneezing, weight loss, insomnia",3,Depression
+17833,78,Female,"dizziness, anxiety, depression",3,Epilepsy
+24702,15,Male,"weight gain, blurred vision, swelling, chest pain, abdominal pain",5,Dermatitis
+22486,86,Other,"rash, abdominal pain, fever",3,Migraine
+13587,25,Female,"fever, insomnia, tremors, appetite loss, sore throat, diarrhea, vomiting",7,Ulcer
+20886,67,Female,"headache, anxiety, back pain, sore throat, rash, appetite loss, runny nose",7,Influenza
+22273,89,Other,"anxiety, tremors, shortness of breath, sweating, joint pain, fever, fatigue",7,Common Cold
+24016,54,Other,"runny nose, rash, shortness of breath, muscle pain, weight gain, weight loss",6,Dermatitis
+19707,32,Other,"chest pain, insomnia, weight loss, sneezing, back pain, sweating, depression",7,Diabetes
+11725,51,Female,"appetite loss, chest pain, headache, anxiety, runny nose, swelling, muscle pain",7,Bronchitis
+6853,28,Female,"blurred vision, cough, depression, diarrhea, joint pain, runny nose",6,Depression
+12188,25,Other,"insomnia, weight gain, runny nose, vomiting, swelling, dizziness, muscle pain",7,Anemia
+20706,55,Male,"joint pain, headache, back pain, sweating, insomnia, chest pain, anxiety",7,Sinusitis
+19013,32,Other,"runny nose, tremors, nausea, fatigue, muscle pain, anxiety",6,Anemia
+15370,52,Male,"fever, sore throat, weight gain, weight loss",4,Depression
+7916,73,Other,"insomnia, nausea, fever, muscle pain, appetite loss",5,Bronchitis
+4221,70,Male,"fever, dizziness, sore throat, muscle pain, joint pain, swelling, cough",7,Obesity
+1605,3,Female,"sweating, shortness of breath, tremors, nausea, runny nose",5,Dementia
+4275,11,Male,"runny nose, vomiting, weight loss, shortness of breath, swelling, anxiety, depression",7,COVID-19
+23389,85,Male,"diarrhea, blurred vision, appetite loss",3,Allergy
+4488,13,Male,"swelling, sore throat, joint pain, depression",4,Epilepsy
+24930,51,Female,"appetite loss, muscle pain, cough, chest pain, rash, joint pain, weight gain",7,Bronchitis
+17307,50,Female,"joint pain, insomnia, weight gain",3,Chronic Kidney Disease
+11043,84,Other,"headache, runny nose, shortness of breath",3,Dermatitis
+16250,49,Other,"swelling, runny nose, fever, tremors, depression, insomnia",6,Stroke
+840,61,Other,"back pain, appetite loss, weight gain, shortness of breath, cough",5,Thyroid Disorder
+17494,57,Female,"weight gain, nausea, sore throat, depression, tremors",5,COVID-19
+20964,3,Other,"blurred vision, nausea, depression, abdominal pain, headache, joint pain",6,Ulcer
+6560,52,Other,"diarrhea, appetite loss, back pain",3,Dementia
+13004,52,Other,"diarrhea, blurred vision, anxiety, appetite loss, insomnia",5,Bronchitis
+19134,75,Female,"sneezing, nausea, swelling, anxiety, blurred vision, sore throat",6,Chronic Kidney Disease
+24603,26,Male,"appetite loss, weight loss, sweating, anxiety",4,COVID-19
+18801,18,Female,"back pain, joint pain, shortness of breath",3,Gastritis
+21371,63,Female,"nausea, cough, chest pain, sneezing, fever, insomnia, weight gain",7,Thyroid Disorder
+907,90,Other,"chest pain, muscle pain, swelling",3,Epilepsy
+13508,51,Female,"abdominal pain, rash, sore throat, sweating, swelling, depression, fatigue",7,Obesity
+24291,66,Other,"shortness of breath, blurred vision, sweating",3,Chronic Kidney Disease
+7388,82,Other,"fatigue, swelling, sore throat, dizziness",4,Asthma
+17039,79,Female,"back pain, chest pain, diarrhea",3,Anemia
+2084,50,Other,"shortness of breath, blurred vision, sneezing",3,Food Poisoning
+10194,20,Other,"headache, vomiting, fever, blurred vision, dizziness, runny nose",6,Asthma
+5629,32,Female,"weight loss, shortness of breath, cough, swelling, tremors, anxiety, insomnia",7,Parkinson's
+8775,2,Male,"weight gain, sore throat, depression, chest pain, back pain, blurred vision",6,Food Poisoning
+16211,21,Female,"vomiting, sore throat, cough",3,Allergy
+23108,43,Female,"appetite loss, joint pain, vomiting, fatigue",4,Migraine
+21724,16,Male,"sweating, chest pain, tremors, weight gain, diarrhea, sneezing",6,Anemia
+6677,41,Male,"vomiting, sore throat, appetite loss, anxiety, muscle pain",5,Stroke
+9546,20,Other,"muscle pain, chest pain, swelling, anxiety",4,Common Cold
+7126,12,Female,"fever, tremors, nausea, weight gain, blurred vision, rash, cough",7,Hypertension
+5063,80,Other,"abdominal pain, fatigue, appetite loss, runny nose",4,Depression
+19346,60,Female,"blurred vision, vomiting, fever, back pain, sneezing, muscle pain, depression",7,Tuberculosis
+2284,67,Other,"blurred vision, sweating, nausea, shortness of breath",4,Liver Disease
+18856,39,Female,"insomnia, joint pain, fever, nausea, weight gain, rash, anxiety",7,Gastritis
+9446,71,Male,"sneezing, abdominal pain, cough, shortness of breath, runny nose, depression",6,Bronchitis
+13352,11,Female,"depression, abdominal pain, headache, chest pain, back pain, weight loss",6,Common Cold
+14327,33,Female,"tremors, weight gain, nausea, sweating, fever, fatigue, dizziness",7,COVID-19
+1878,75,Other,"shortness of breath, headache, joint pain, fatigue",4,COVID-19
+7809,50,Other,"rash, muscle pain, sneezing, appetite loss, anxiety, shortness of breath",6,Ulcer
+18014,90,Other,"vomiting, sneezing, weight loss, fatigue, chest pain, cough",6,Thyroid Disorder
+18513,10,Female,"muscle pain, anxiety, vomiting, depression",4,Allergy
+23539,87,Male,"nausea, diarrhea, sweating, tremors",4,Hypertension
+13768,27,Female,"sweating, muscle pain, shortness of breath, runny nose, sneezing, sore throat, joint pain",7,Influenza
+13153,67,Female,"headache, cough, weight loss, diarrhea, back pain, appetite loss",6,Liver Disease
+2733,41,Female,"vomiting, diarrhea, appetite loss, nausea, muscle pain, fatigue, chest pain",7,Stroke
+955,19,Other,"diarrhea, headache, tremors",3,Anxiety
+18047,16,Other,"sweating, weight loss, joint pain",3,COVID-19
+24315,7,Female,"sneezing, muscle pain, anxiety, swelling",4,Epilepsy
+4634,65,Other,"runny nose, swelling, weight loss, cough, back pain, blurred vision, dizziness",7,Asthma
+16984,59,Female,"depression, joint pain, shortness of breath",3,Chronic Kidney Disease
+16502,63,Other,"vomiting, muscle pain, tremors, dizziness",4,Epilepsy
+7275,51,Female,"weight gain, nausea, dizziness, chest pain",4,Dermatitis
+18438,64,Male,"joint pain, appetite loss, cough, blurred vision, rash",5,Asthma
+3789,1,Female,"weight gain, abdominal pain, insomnia, runny nose",4,Food Poisoning
+13624,57,Male,"rash, sneezing, headache, weight gain, anxiety",5,Parkinson's
+21706,56,Male,"nausea, tremors, weight loss",3,Liver Disease
+1877,32,Female,"depression, muscle pain, joint pain, weight gain",4,IBS
+8705,81,Other,"joint pain, fatigue, abdominal pain, sneezing, cough",5,Obesity
+24542,59,Female,"depression, diarrhea, swelling, chest pain",4,Pneumonia
+11682,51,Male,"weight loss, cough, tremors, appetite loss, dizziness, back pain",6,COVID-19
+751,12,Other,"headache, dizziness, joint pain, insomnia",4,Heart Disease
+12061,86,Female,"vomiting, rash, anxiety, weight gain, chest pain, shortness of breath, runny nose",7,Stroke
+9662,29,Female,"chest pain, sneezing, headache, abdominal pain, diarrhea, depression",6,Sinusitis
+20782,28,Other,"runny nose, tremors, depression, chest pain, vomiting, sweating",6,Migraine
+14368,5,Female,"cough, runny nose, tremors, headache",4,Anxiety
+702,72,Other,"headache, sneezing, diarrhea",3,Depression
+16939,43,Male,"weight gain, dizziness, blurred vision, cough, sore throat",5,IBS
+1745,38,Female,"swelling, sweating, fever, weight loss, shortness of breath",5,Arthritis
+24744,57,Other,"fatigue, muscle pain, shortness of breath, chest pain, weight loss, blurred vision, insomnia",7,Influenza
+9766,63,Other,"fatigue, rash, muscle pain, runny nose, chest pain, depression, fever",7,Gastritis
+19810,26,Other,"sweating, insomnia, appetite loss, sneezing",4,Sinusitis
+5659,47,Male,"muscle pain, headache, weight gain",3,Arthritis
+23905,29,Other,"cough, depression, vomiting, anxiety, nausea",5,Chronic Kidney Disease
+9966,53,Male,"cough, anxiety, joint pain, shortness of breath, headache, back pain",6,Thyroid Disorder
+20934,36,Female,"fatigue, sneezing, headache",3,Asthma
+16667,39,Other,"fever, vomiting, swelling, insomnia, anxiety, nausea, shortness of breath",7,Hypertension
+20691,23,Female,"chest pain, muscle pain, insomnia",3,COVID-19
+6698,47,Male,"nausea, shortness of breath, cough, dizziness",4,Migraine
+6529,50,Female,"abdominal pain, chest pain, anxiety, sneezing",4,IBS
+16695,54,Female,"abdominal pain, nausea, fever, fatigue, weight loss",5,Stroke
+6211,7,Female,"fever, swelling, sneezing, anxiety",4,Ulcer
+22772,1,Other,"nausea, insomnia, dizziness, depression, swelling",5,Liver Disease
+7955,19,Other,"anxiety, shortness of breath, fatigue",3,Anxiety
+9911,90,Female,"muscle pain, headache, blurred vision, back pain, abdominal pain, appetite loss, diarrhea",7,Influenza
+10934,56,Male,"insomnia, sweating, sneezing, cough, back pain, runny nose",6,Influenza
+17448,53,Female,"abdominal pain, joint pain, shortness of breath, sweating",4,Dementia
+743,6,Female,"joint pain, weight gain, insomnia",3,Anemia
+7101,49,Female,"cough, diarrhea, anxiety, tremors, runny nose",5,Dermatitis
+20218,53,Male,"appetite loss, headache, sweating, cough, back pain, dizziness, sneezing",7,Liver Disease
+16438,68,Female,"tremors, weight loss, swelling, cough, diarrhea",5,Thyroid Disorder
+13103,43,Other,"diarrhea, fever, back pain",3,Influenza
+3878,32,Other,"appetite loss, anxiety, rash, sweating, shortness of breath, sneezing, depression",7,Sinusitis
+2075,48,Other,"sneezing, fatigue, dizziness, back pain, sweating",5,Asthma
+19943,37,Female,"cough, vomiting, swelling, nausea",4,Anemia
+10728,67,Male,"depression, cough, blurred vision, sore throat",4,Sinusitis
+23554,29,Female,"cough, muscle pain, diarrhea, insomnia, fever, sneezing, chest pain",7,Anemia
+12356,62,Other,"muscle pain, depression, sweating, dizziness, chest pain, cough",6,Allergy
+13590,22,Female,"chest pain, swelling, fever, dizziness, appetite loss",5,Pneumonia
+10410,20,Other,"cough, shortness of breath, insomnia, appetite loss, weight gain, back pain",6,Bronchitis
+4660,34,Male,"nausea, headache, cough, weight gain, tremors",5,Dementia
+13045,38,Male,"headache, insomnia, depression, rash, weight loss",5,Common Cold
+4451,63,Other,"vomiting, weight loss, blurred vision",3,Allergy
+9386,51,Male,"depression, fatigue, muscle pain, shortness of breath, fever, nausea",6,Depression
+14226,62,Female,"fever, vomiting, joint pain, appetite loss, abdominal pain, shortness of breath, tremors",7,Sinusitis
+16086,44,Other,"shortness of breath, tremors, fever",3,COVID-19
+22945,87,Male,"sore throat, appetite loss, back pain, swelling",4,Asthma
+18693,33,Male,"rash, anxiety, diarrhea, weight loss",4,Obesity
+10831,83,Male,"vomiting, chest pain, weight loss, depression",4,Heart Disease
+1872,80,Male,"fatigue, insomnia, nausea, depression",4,Food Poisoning
+9178,61,Male,"shortness of breath, cough, insomnia, fever, sneezing, tremors, muscle pain",7,Chronic Kidney Disease
+4306,1,Female,"rash, swelling, chest pain, weight loss, tremors, headache",6,Asthma
+10932,56,Male,"anxiety, joint pain, fatigue, blurred vision, dizziness, appetite loss, insomnia",7,Epilepsy
+15279,61,Male,"sneezing, runny nose, weight loss",3,Epilepsy
+16727,3,Other,"sweating, abdominal pain, insomnia, blurred vision, rash, vomiting, nausea",7,Hypertension
+11837,37,Male,"insomnia, runny nose, muscle pain, tremors, vomiting, fatigue",6,Migraine
+1699,74,Male,"cough, blurred vision, sweating, shortness of breath, swelling, depression",6,Migraine
+24976,27,Female,"nausea, fatigue, sneezing",3,Influenza
+12844,63,Female,"sweating, sore throat, runny nose, weight loss, chest pain, rash",6,Obesity
+14139,37,Male,"fatigue, sweating, weight gain, sneezing",4,Dementia
+1977,3,Male,"abdominal pain, back pain, depression, cough, insomnia, fatigue, sore throat",7,Parkinson's
+15780,48,Female,"insomnia, muscle pain, runny nose, blurred vision, appetite loss, rash",6,Anemia
+3998,5,Female,"sore throat, appetite loss, depression",3,Allergy
+13003,73,Female,"blurred vision, joint pain, depression, rash, headache, back pain",6,Chronic Kidney Disease
+11429,62,Other,"appetite loss, runny nose, diarrhea, swelling, vomiting, abdominal pain, headache",7,Liver Disease
+12505,29,Male,"weight loss, weight gain, cough, blurred vision, fatigue",5,Migraine
+2443,89,Male,"joint pain, tremors, weight gain, anxiety, blurred vision, sneezing, headache",7,Epilepsy
+2061,89,Male,"shortness of breath, tremors, fever, blurred vision, weight gain, sneezing, sore throat",7,Anemia
+15569,58,Female,"sweating, cough, anxiety, muscle pain, vomiting, weight gain",6,Common Cold
+23041,8,Male,"diarrhea, weight gain, nausea",3,Chronic Kidney Disease
+6149,78,Other,"back pain, tremors, muscle pain, chest pain, cough, dizziness",6,Liver Disease
+10726,66,Other,"sneezing, anxiety, weight loss, fatigue, tremors, diarrhea, muscle pain",7,Influenza
+23640,42,Other,"fatigue, headache, dizziness, blurred vision, cough, rash",6,Ulcer
+23152,54,Female,"sore throat, diarrhea, rash",3,Epilepsy
+18662,41,Male,"swelling, depression, nausea, chest pain, back pain, anxiety",6,Common Cold
+14417,79,Other,"sweating, rash, shortness of breath, anxiety, weight gain, sore throat, tremors",7,Parkinson's
+2759,82,Male,"headache, vomiting, blurred vision, nausea, abdominal pain",5,Ulcer
+7427,31,Other,"chest pain, sneezing, sore throat, diarrhea, nausea",5,Migraine
+7875,43,Male,"rash, muscle pain, headache, vomiting",4,Asthma
+7103,8,Other,"shortness of breath, headache, rash",3,Chronic Kidney Disease
+7467,58,Female,"muscle pain, nausea, swelling, vomiting, runny nose, abdominal pain, rash",7,Obesity
+5733,1,Other,"dizziness, abdominal pain, fever",3,Pneumonia
+23127,64,Male,"insomnia, headache, swelling, runny nose, appetite loss, weight gain, sneezing",7,Thyroid Disorder
+5115,73,Female,"vomiting, sore throat, weight loss, runny nose, diarrhea, fever, insomnia",7,Dementia
+11597,4,Male,"chest pain, weight loss, fever",3,Depression
+21048,9,Other,"insomnia, joint pain, dizziness, diarrhea, runny nose, abdominal pain, appetite loss",7,Sinusitis
+22583,68,Male,"chest pain, shortness of breath, runny nose, joint pain",4,Bronchitis
+7985,2,Female,"insomnia, blurred vision, weight gain",3,IBS
+18233,51,Female,"cough, shortness of breath, tremors",3,Depression
+6530,75,Female,"weight loss, blurred vision, diarrhea, appetite loss, anxiety, swelling",6,Thyroid Disorder
+23532,68,Male,"dizziness, diarrhea, sweating, appetite loss, weight loss, anxiety, headache",7,Sinusitis
+2327,31,Other,"weight loss, cough, anxiety",3,Sinusitis
+19483,7,Other,"joint pain, nausea, swelling, abdominal pain, runny nose, sore throat",6,Food Poisoning
+1263,23,Female,"abdominal pain, muscle pain, depression, chest pain, back pain, sweating",6,Obesity
+7553,34,Other,"vomiting, appetite loss, tremors, back pain, nausea, abdominal pain",6,Chronic Kidney Disease
+16160,15,Female,"sweating, abdominal pain, muscle pain",3,Anxiety
+22369,88,Male,"tremors, diarrhea, depression, blurred vision, headache, abdominal pain",6,Diabetes
+956,15,Male,"headache, vomiting, sore throat, muscle pain, blurred vision",5,Asthma
+14541,59,Male,"cough, dizziness, blurred vision",3,Sinusitis
+12728,36,Male,"muscle pain, weight loss, insomnia, blurred vision, tremors, cough, shortness of breath",7,Sinusitis
+16845,9,Other,"chest pain, runny nose, joint pain, abdominal pain",4,Bronchitis
+12655,21,Male,"vomiting, anxiety, runny nose, swelling, sweating",5,Thyroid Disorder
+24615,31,Male,"appetite loss, back pain, abdominal pain, sweating, anxiety, weight gain",6,Parkinson's
+21479,84,Male,"nausea, abdominal pain, dizziness",3,IBS
+20118,65,Other,"weight loss, tremors, back pain, nausea",4,Common Cold
+6425,73,Male,"anxiety, depression, weight loss, dizziness",4,Parkinson's
+17634,45,Female,"sneezing, blurred vision, chest pain, weight loss, joint pain, abdominal pain, shortness of breath",7,IBS
+10991,76,Male,"appetite loss, shortness of breath, weight gain, runny nose, cough, swelling, sore throat",7,IBS
+16470,18,Female,"diarrhea, chest pain, runny nose, fever",4,Chronic Kidney Disease
+2372,7,Male,"sweating, anxiety, dizziness, tremors",4,Arthritis
+23661,81,Male,"insomnia, diarrhea, joint pain, muscle pain, cough, sneezing",6,Influenza
+19933,1,Female,"sweating, appetite loss, depression, dizziness, nausea, muscle pain, joint pain",7,Asthma
+16763,29,Female,"anxiety, abdominal pain, weight loss, back pain, insomnia, vomiting, swelling",7,Thyroid Disorder
+23066,88,Male,"sore throat, vomiting, blurred vision, dizziness, chest pain, muscle pain",6,Thyroid Disorder
+5731,62,Female,"abdominal pain, weight loss, cough",3,Arthritis
+2207,6,Female,"abdominal pain, weight gain, anxiety, appetite loss, vomiting, muscle pain",6,Epilepsy
+18640,7,Female,"tremors, rash, nausea",3,Pneumonia
+12879,49,Male,"dizziness, anxiety, appetite loss, diarrhea, cough, insomnia",6,Bronchitis
+8730,35,Other,"sweating, vomiting, headache, dizziness, abdominal pain, joint pain",6,Liver Disease
+21924,74,Male,"chest pain, depression, abdominal pain, dizziness, blurred vision, back pain",6,Gastritis
+20168,55,Female,"appetite loss, vomiting, back pain, weight loss, weight gain",5,Arthritis
+16331,44,Other,"depression, back pain, sore throat, appetite loss, sweating, sneezing",6,Common Cold
+793,67,Female,"tremors, weight loss, dizziness, runny nose, muscle pain, cough",6,Allergy
+8745,86,Other,"nausea, sweating, weight loss",3,Anxiety
+7270,10,Other,"diarrhea, cough, nausea, fatigue, appetite loss, weight gain",6,COVID-19
+22267,66,Male,"fatigue, headache, dizziness, shortness of breath, nausea, blurred vision, rash",7,Chronic Kidney Disease
+14732,42,Male,"muscle pain, headache, rash, cough, nausea, abdominal pain",6,Epilepsy
+23627,24,Other,"anxiety, blurred vision, headache",3,Hypertension
+8412,34,Other,"dizziness, fever, nausea, runny nose",4,Dermatitis
+12519,51,Female,"rash, headache, muscle pain, joint pain, tremors, vomiting, blurred vision",7,Thyroid Disorder
+2752,61,Other,"vomiting, abdominal pain, anxiety, appetite loss, nausea, fever, chest pain",7,Anemia
+6669,36,Male,"tremors, rash, depression, anxiety, sweating, dizziness",6,Allergy
+16330,76,Male,"vomiting, tremors, diarrhea, muscle pain, fatigue, swelling, runny nose",7,Epilepsy
+2822,60,Female,"diarrhea, vomiting, shortness of breath",3,Asthma
+10821,9,Female,"cough, rash, blurred vision, runny nose, weight gain, chest pain",6,Obesity
+7692,62,Other,"muscle pain, abdominal pain, depression, swelling, sneezing, anxiety",6,IBS
+13579,18,Male,"sweating, depression, nausea, shortness of breath, cough, fever, sore throat",7,COVID-19
+18787,24,Male,"dizziness, abdominal pain, nausea, rash, back pain, anxiety, sweating",7,Gastritis
+16756,84,Male,"headache, nausea, anxiety, sweating, vomiting, sneezing",6,Gastritis
+1974,88,Other,"joint pain, weight gain, insomnia, nausea",4,Common Cold
+16954,88,Male,"runny nose, blurred vision, sneezing, shortness of breath",4,Chronic Kidney Disease
+21036,42,Female,"back pain, weight loss, nausea",3,Tuberculosis
+16238,58,Other,"tremors, blurred vision, runny nose, diarrhea",4,Obesity
+4979,7,Other,"runny nose, chest pain, cough",3,Common Cold
+9539,45,Female,"cough, insomnia, runny nose, dizziness",4,Allergy
+19760,57,Other,"weight gain, abdominal pain, cough, shortness of breath, diarrhea, runny nose, back pain",7,Dermatitis
+979,39,Other,"cough, nausea, weight loss",3,Ulcer
+24925,59,Other,"sore throat, shortness of breath, weight loss, anxiety",4,Liver Disease
+16279,12,Female,"fatigue, weight loss, abdominal pain, dizziness",4,Parkinson's
+3166,69,Female,"weight gain, nausea, insomnia",3,Common Cold
+19600,61,Female,"fever, dizziness, rash",3,Food Poisoning
+10171,18,Male,"blurred vision, swelling, fever, nausea",4,Dementia
+10443,42,Male,"weight loss, cough, fever, shortness of breath, sneezing, nausea",6,COVID-19
+6639,79,Female,"appetite loss, insomnia, tremors",3,Arthritis
+4606,46,Female,"depression, joint pain, chest pain",3,Stroke
+6772,16,Female,"sore throat, dizziness, joint pain, fever, weight gain",5,Asthma
+19290,80,Male,"nausea, tremors, shortness of breath, anxiety",4,Dermatitis
+23222,8,Female,"sweating, headache, weight gain, cough, insomnia",5,Sinusitis
+4836,44,Other,"cough, dizziness, chest pain",3,Anxiety
+24862,60,Other,"diarrhea, fever, chest pain, muscle pain",4,Tuberculosis
+13192,37,Male,"appetite loss, sore throat, weight gain, anxiety",4,Diabetes
+22378,17,Male,"depression, vomiting, fever",3,Diabetes
+16565,42,Other,"back pain, fever, nausea, sneezing",4,Depression
+3470,10,Male,"shortness of breath, anxiety, weight gain, weight loss",4,Arthritis
+1569,53,Other,"cough, appetite loss, headache, fever",4,Pneumonia
+5129,53,Other,"anxiety, sweating, runny nose, nausea, diarrhea",5,Influenza
+1666,12,Male,"depression, weight gain, sneezing, joint pain, chest pain",5,Pneumonia
+22616,44,Female,"shortness of breath, sneezing, weight loss, fatigue, nausea",5,Food Poisoning
+2069,64,Other,"swelling, chest pain, headache, sweating, insomnia",5,Ulcer
+11879,55,Other,"sneezing, diarrhea, abdominal pain, back pain, joint pain",5,Migraine
+5830,38,Female,"anxiety, dizziness, abdominal pain, appetite loss, fatigue, weight gain",6,Chronic Kidney Disease
+15002,27,Female,"abdominal pain, sneezing, depression, insomnia, tremors",5,Anxiety
+2962,28,Other,"blurred vision, fatigue, cough, chest pain, dizziness, appetite loss, headache",7,Dermatitis
+10504,13,Female,"appetite loss, depression, abdominal pain, fever, cough, weight loss, blurred vision",7,Dementia
+17538,29,Female,"muscle pain, vomiting, sneezing, tremors",4,Allergy
+9597,46,Male,"sweating, sneezing, fatigue, tremors, rash",5,Chronic Kidney Disease
+7279,10,Female,"back pain, headache, nausea, muscle pain, blurred vision, sneezing",6,Dermatitis
+2032,60,Male,"fever, depression, swelling, muscle pain, sore throat",5,Tuberculosis
+8010,83,Other,"rash, nausea, depression, fatigue",4,Dementia
+21982,75,Male,"sneezing, runny nose, tremors, dizziness, vomiting, headache",6,Diabetes
+19008,78,Other,"fever, fatigue, shortness of breath, sore throat, cough",5,Anxiety
+23448,46,Male,"dizziness, appetite loss, joint pain, abdominal pain",4,Epilepsy
+15689,61,Female,"blurred vision, rash, joint pain, runny nose",4,COVID-19
+11087,78,Male,"anxiety, fever, appetite loss, joint pain, weight loss, back pain, sneezing",7,Pneumonia
+14956,19,Other,"headache, back pain, appetite loss, rash, weight gain, tremors, anxiety",7,Food Poisoning
+7652,13,Female,"vomiting, dizziness, abdominal pain, chest pain, tremors, shortness of breath, nausea",7,Ulcer
+24311,12,Male,"back pain, depression, nausea, joint pain, blurred vision, insomnia",6,Allergy
+6150,72,Male,"diarrhea, depression, fever, abdominal pain, sneezing",5,Migraine
+16386,41,Other,"cough, headache, sore throat",3,IBS
+8269,80,Female,"nausea, abdominal pain, swelling, depression, fatigue, headache, chest pain",7,COVID-19
+976,60,Male,"anxiety, fatigue, swelling, sore throat, insomnia, abdominal pain, sneezing",7,Chronic Kidney Disease
+10168,68,Male,"dizziness, appetite loss, runny nose, rash, diarrhea",5,Parkinson's
+5964,21,Other,"headache, fever, sweating",3,Allergy
+1047,39,Female,"swelling, joint pain, chest pain, depression, tremors, headache",6,Diabetes
+14335,2,Male,"sore throat, chest pain, back pain",3,Food Poisoning
+20650,60,Female,"muscle pain, sweating, abdominal pain",3,Dementia
+8160,4,Other,"abdominal pain, rash, weight gain, fatigue, swelling",5,Bronchitis
+3833,28,Other,"fever, muscle pain, sore throat",3,Arthritis
+5361,57,Male,"insomnia, abdominal pain, dizziness, shortness of breath",4,Anxiety
+24610,78,Female,"sneezing, insomnia, appetite loss, nausea, anxiety, cough, runny nose",7,Dermatitis
+7621,80,Male,"rash, tremors, chest pain, vomiting",4,Food Poisoning
+7959,43,Other,"runny nose, fatigue, fever",3,Ulcer
+22671,61,Female,"headache, cough, joint pain, sneezing, vomiting, swelling",6,Influenza
+3542,26,Female,"diarrhea, chest pain, headache",3,Parkinson's
+2468,73,Female,"sneezing, anxiety, appetite loss, insomnia, runny nose, abdominal pain, blurred vision",7,Obesity
+22956,55,Male,"blurred vision, runny nose, insomnia, headache",4,Parkinson's
+6955,66,Other,"shortness of breath, insomnia, anxiety, depression, cough, dizziness",6,Common Cold
+18229,71,Male,"cough, back pain, runny nose, fatigue",4,Thyroid Disorder
+9249,25,Other,"diarrhea, muscle pain, runny nose, weight gain, sweating",5,Heart Disease
+23519,63,Female,"vomiting, blurred vision, abdominal pain",3,Food Poisoning
+14042,81,Female,"joint pain, sore throat, insomnia, runny nose, muscle pain, cough, fever",7,Liver Disease
+20692,22,Other,"sweating, sore throat, runny nose, fatigue, muscle pain, sneezing, diarrhea",7,Heart Disease
+21812,90,Female,"joint pain, sore throat, dizziness, weight gain, anxiety",5,Epilepsy
+22489,31,Female,"fatigue, shortness of breath, dizziness",3,Dementia
+22546,84,Male,"abdominal pain, sore throat, appetite loss, headache, anxiety, runny nose, sneezing",7,Common Cold
+22570,19,Female,"rash, fever, depression",3,Thyroid Disorder
+11178,2,Female,"runny nose, insomnia, vomiting",3,Allergy
+11024,89,Other,"swelling, diarrhea, sweating",3,Obesity
+15315,20,Female,"vomiting, shortness of breath, abdominal pain, blurred vision, tremors, chest pain",6,Asthma
+19198,12,Female,"headache, weight gain, fever",3,Liver Disease
+18103,36,Male,"depression, fatigue, fever, shortness of breath, tremors, diarrhea",6,Asthma
+10103,8,Male,"headache, sweating, weight loss",3,Anemia
+9531,57,Male,"anxiety, depression, rash",3,Migraine
+14286,9,Other,"swelling, blurred vision, back pain, sneezing, weight loss, runny nose, abdominal pain",7,Influenza
+24904,82,Male,"sneezing, rash, insomnia",3,Depression
+19733,20,Female,"sweating, appetite loss, weight gain, sore throat, depression, fever",6,Dementia
+15359,14,Female,"rash, weight gain, back pain",3,Liver Disease
+17280,89,Other,"runny nose, sweating, shortness of breath",3,Anemia
+24993,39,Other,"swelling, sneezing, joint pain, weight gain, abdominal pain, chest pain",6,Allergy
+21799,27,Other,"blurred vision, rash, muscle pain, sneezing, depression, swelling",6,Dermatitis
+659,23,Female,"abdominal pain, rash, joint pain",3,Stroke
+2356,3,Other,"headache, dizziness, weight gain, fatigue",4,Dementia
+24568,30,Female,"chest pain, joint pain, runny nose, sore throat, nausea, rash",6,Allergy
+24162,86,Male,"blurred vision, anxiety, weight loss",3,Dermatitis
+18252,70,Female,"fever, runny nose, weight loss, back pain, fatigue, diarrhea",6,Diabetes
+13759,56,Female,"sneezing, chest pain, muscle pain, joint pain, anxiety, weight gain, diarrhea",7,Bronchitis
+23480,35,Male,"joint pain, shortness of breath, rash, chest pain",4,Migraine
+22950,87,Other,"anxiety, blurred vision, back pain, rash, cough, vomiting, appetite loss",7,Pneumonia
+21697,5,Male,"muscle pain, shortness of breath, weight gain",3,Food Poisoning
+16142,73,Female,"vomiting, blurred vision, nausea",3,Obesity
+20413,37,Male,"abdominal pain, fever, sore throat, back pain",4,Migraine
+18070,38,Other,"abdominal pain, headache, anxiety, tremors, blurred vision, diarrhea, depression",7,Ulcer
+4297,30,Other,"rash, insomnia, anxiety, weight gain, sneezing",5,Parkinson's
+17512,67,Male,"sneezing, rash, weight gain",3,Epilepsy
+2948,10,Female,"headache, abdominal pain, back pain, fatigue, weight gain, cough, nausea",7,Obesity
+7132,6,Male,"back pain, tremors, muscle pain, dizziness, sore throat",5,Sinusitis
+21418,78,Female,"runny nose, muscle pain, fever, sore throat, chest pain, appetite loss",6,Epilepsy
+23718,48,Male,"vomiting, insomnia, sore throat",3,Liver Disease
+17984,35,Other,"appetite loss, headache, fever, weight gain, depression, anxiety",6,Allergy
+20245,32,Male,"sweating, weight gain, abdominal pain, tremors, fatigue, nausea",6,Pneumonia
+938,82,Female,"dizziness, sore throat, weight gain, swelling, joint pain, sweating, fever",7,Dermatitis
+8274,1,Other,"tremors, fatigue, weight loss, chest pain, dizziness, sore throat, anxiety",7,Dementia
+6500,4,Other,"shortness of breath, abdominal pain, nausea, weight loss",4,Parkinson's
+24735,15,Female,"fever, depression, dizziness, abdominal pain, chest pain",5,Bronchitis
+2196,76,Male,"blurred vision, headache, cough, sore throat",4,Ulcer
+23836,14,Male,"dizziness, tremors, headache, sneezing, insomnia, chest pain",6,IBS
+21810,43,Other,"diarrhea, back pain, headache, fatigue, runny nose, chest pain",6,Arthritis
+21968,31,Other,"sneezing, headache, sore throat, abdominal pain, vomiting, joint pain, runny nose",7,Arthritis
+10035,85,Other,"headache, sweating, insomnia, chest pain, depression, sneezing",6,Asthma
+4381,82,Male,"swelling, insomnia, sweating, diarrhea",4,Hypertension
+3653,38,Female,"vomiting, rash, cough, depression, fever, sore throat, fatigue",7,Bronchitis
+5029,14,Male,"shortness of breath, vomiting, back pain, sweating, chest pain, appetite loss",6,Chronic Kidney Disease
+12170,34,Male,"vomiting, sneezing, weight loss",3,Diabetes
+12515,66,Female,"runny nose, cough, rash, back pain, diarrhea, headache, muscle pain",7,Ulcer
+3485,13,Other,"dizziness, chest pain, diarrhea, runny nose, sneezing, depression, muscle pain",7,Common Cold
+16648,38,Other,"back pain, blurred vision, vomiting, diarrhea",4,Food Poisoning
+16620,15,Male,"cough, rash, vomiting, dizziness",4,Tuberculosis
+11474,90,Female,"blurred vision, insomnia, weight loss, swelling, sore throat, vomiting",6,Arthritis
+16595,53,Female,"tremors, fever, back pain",3,Asthma
+2386,42,Male,"back pain, nausea, tremors",3,Dementia
+14078,48,Other,"sweating, fatigue, joint pain, sneezing, weight loss",5,Heart Disease
+1901,80,Other,"blurred vision, depression, weight loss, chest pain, appetite loss, back pain, nausea",7,Chronic Kidney Disease
+21521,66,Other,"insomnia, dizziness, fatigue",3,Parkinson's
+9791,10,Male,"abdominal pain, shortness of breath, rash, sweating",4,Obesity
+23428,18,Other,"fatigue, back pain, weight gain, nausea, dizziness, depression",6,Sinusitis
+24322,54,Other,"chest pain, sweating, nausea, weight gain, swelling",5,COVID-19
+12502,18,Female,"rash, sneezing, muscle pain, insomnia, cough, depression",6,Heart Disease
+7076,57,Male,"sore throat, insomnia, back pain, sweating, weight gain, fever, diarrhea",7,Hypertension
+4460,62,Other,"joint pain, abdominal pain, muscle pain, chest pain, headache, runny nose",6,Hypertension
+19426,52,Male,"fever, vomiting, depression, shortness of breath, diarrhea",5,Anxiety
+6485,78,Female,"sneezing, weight loss, muscle pain, sore throat",4,Gastritis
+16028,47,Male,"muscle pain, abdominal pain, weight loss",3,Anemia
+17828,29,Male,"appetite loss, joint pain, blurred vision",3,Depression
+16848,88,Female,"headache, runny nose, nausea, tremors, anxiety, appetite loss",6,Ulcer
+23512,47,Male,"dizziness, sore throat, fever, back pain",4,Dementia
+7915,76,Female,"weight loss, muscle pain, vomiting, shortness of breath, dizziness, insomnia",6,Allergy
+9913,84,Other,"blurred vision, sore throat, headache, dizziness",4,COVID-19
+10400,59,Female,"cough, weight gain, joint pain, back pain, tremors, fever",6,Diabetes
+6348,76,Female,"sneezing, shortness of breath, vomiting, diarrhea, anxiety",5,Epilepsy
+1382,59,Other,"headache, sore throat, muscle pain",3,Hypertension
+1918,10,Other,"dizziness, fever, anxiety, cough, blurred vision, rash, weight gain",7,Arthritis
+1119,44,Female,"joint pain, weight gain, cough, sneezing, tremors",5,Parkinson's
+20154,80,Other,"sneezing, depression, insomnia, swelling, sweating, abdominal pain",6,Allergy
+2597,41,Female,"abdominal pain, tremors, swelling, headache, blurred vision, anxiety, cough",7,Liver Disease
+7999,39,Other,"shortness of breath, sore throat, fever, rash, runny nose",5,Hypertension
+8867,14,Male,"back pain, cough, sore throat, weight loss, muscle pain, appetite loss",6,Pneumonia
+11382,80,Male,"runny nose, chest pain, cough, joint pain, diarrhea, depression, anxiety",7,Sinusitis
+2124,66,Other,"sneezing, runny nose, weight loss, weight gain, sweating",5,Hypertension
+15511,76,Male,"weight gain, weight loss, sneezing",3,Epilepsy
+2081,2,Other,"runny nose, fatigue, muscle pain, rash, insomnia",5,COVID-19
+20595,23,Female,"weight gain, cough, appetite loss, shortness of breath, vomiting",5,Depression
+24890,83,Female,"anxiety, rash, muscle pain, sweating, blurred vision, insomnia",6,Heart Disease
+2655,40,Other,"dizziness, swelling, tremors, fatigue, cough, sneezing, depression",7,Influenza
+7709,9,Male,"headache, diarrhea, sweating, weight gain, weight loss, anxiety, insomnia",7,Food Poisoning
+10501,50,Male,"chest pain, fever, anxiety, back pain, sore throat, insomnia",6,Liver Disease
+15397,74,Other,"muscle pain, appetite loss, runny nose, swelling, joint pain, back pain, sneezing",7,Pneumonia
+1109,71,Female,"sweating, back pain, sneezing, fever",4,Hypertension
+13776,84,Female,"swelling, fever, appetite loss, abdominal pain, muscle pain, insomnia",6,Diabetes
+19735,36,Female,"weight gain, diarrhea, nausea, dizziness",4,Thyroid Disorder
+24661,21,Other,"weight gain, cough, abdominal pain, headache, runny nose, vomiting, shortness of breath",7,Anemia
+22288,61,Female,"chest pain, back pain, swelling, abdominal pain, vomiting, cough",6,Heart Disease
+5109,28,Male,"nausea, vomiting, anxiety, dizziness, blurred vision",5,Migraine
+7116,60,Female,"chest pain, back pain, tremors, cough, weight gain",5,Food Poisoning
+12659,1,Other,"runny nose, fatigue, abdominal pain, muscle pain, blurred vision, sneezing",6,Heart Disease
+912,55,Female,"dizziness, rash, shortness of breath, abdominal pain",4,Hypertension
+4976,11,Male,"shortness of breath, abdominal pain, fatigue, chest pain, appetite loss, swelling, fever",7,Bronchitis
+16987,80,Female,"anxiety, weight gain, weight loss",3,Arthritis
+1609,75,Female,"nausea, insomnia, abdominal pain",3,Pneumonia
+2854,56,Male,"dizziness, tremors, swelling, insomnia, blurred vision, weight gain, joint pain",7,Tuberculosis
+12351,83,Other,"nausea, appetite loss, sneezing, sweating, rash, fatigue, diarrhea",7,Food Poisoning
+15964,54,Male,"vomiting, blurred vision, joint pain, sweating",4,Bronchitis
+18715,33,Other,"vomiting, abdominal pain, fever, muscle pain, insomnia, fatigue, weight loss",7,Heart Disease
+16609,66,Male,"chest pain, vomiting, weight gain, appetite loss",4,Dermatitis
+17236,80,Female,"shortness of breath, headache, cough, fever, weight gain, rash",6,Sinusitis
+6670,10,Other,"abdominal pain, fatigue, insomnia, vomiting, diarrhea, depression, headache",7,Diabetes
+7735,66,Male,"diarrhea, dizziness, depression, appetite loss, weight gain",5,Obesity
+15403,76,Other,"chest pain, dizziness, muscle pain, sweating, insomnia, abdominal pain",6,Sinusitis
+20449,54,Female,"muscle pain, vomiting, appetite loss, runny nose, joint pain",5,Dementia
+23657,81,Other,"muscle pain, vomiting, sneezing, weight gain, sweating",5,Dermatitis
+18968,23,Other,"shortness of breath, vomiting, weight loss, appetite loss",4,Thyroid Disorder
+20798,44,Other,"runny nose, chest pain, blurred vision, weight loss, joint pain, rash",6,Food Poisoning
+3121,48,Male,"joint pain, weight gain, insomnia, diarrhea, nausea, cough, dizziness",7,Bronchitis
+16235,36,Male,"rash, abdominal pain, sweating, headache, nausea",5,Migraine
+16752,42,Female,"weight loss, back pain, headache, cough, joint pain, sore throat",6,Anemia
+828,61,Male,"joint pain, tremors, muscle pain, weight loss, vomiting, insomnia",6,Gastritis
+12041,45,Female,"tremors, dizziness, sore throat, weight gain",4,Influenza
+10933,14,Male,"fever, shortness of breath, chest pain, vomiting, rash, weight loss, diarrhea",7,Common Cold
+20382,77,Other,"insomnia, fever, nausea, depression, abdominal pain",5,Pneumonia
+24896,11,Other,"cough, blurred vision, chest pain, fever, diarrhea",5,Ulcer
+11046,52,Female,"weight gain, runny nose, swelling",3,Sinusitis
+19021,83,Other,"back pain, muscle pain, depression",3,Pneumonia
+20543,7,Other,"fever, abdominal pain, appetite loss, nausea, blurred vision",5,Dementia
+891,10,Male,"appetite loss, fever, sneezing, abdominal pain",4,Diabetes
+16554,20,Other,"rash, fever, anxiety, weight loss, sneezing, fatigue",6,Arthritis
+6176,1,Other,"back pain, chest pain, swelling, depression, blurred vision, nausea",6,Tuberculosis
+5914,73,Male,"shortness of breath, depression, fever, back pain, anxiety, rash",6,Anemia
+16832,2,Female,"weight loss, headache, swelling, cough",4,Hypertension
+20831,18,Male,"dizziness, joint pain, depression",3,Dermatitis
+13089,52,Female,"rash, joint pain, vomiting, runny nose, anxiety, sneezing, diarrhea",7,Diabetes
+6687,14,Female,"nausea, appetite loss, blurred vision, runny nose, shortness of breath, vomiting",6,Obesity
+2113,61,Other,"chest pain, sweating, weight loss, anxiety, dizziness",5,Ulcer
+3747,56,Other,"weight loss, vomiting, insomnia, depression, shortness of breath, chest pain, diarrhea",7,Obesity
+5862,70,Male,"rash, depression, fever, shortness of breath, sweating",5,Migraine
+16761,73,Other,"anxiety, weight loss, headache",3,Allergy
+10451,81,Male,"diarrhea, blurred vision, fever, vomiting",4,Epilepsy
+17365,40,Female,"fever, shortness of breath, muscle pain",3,Influenza
+19517,88,Female,"nausea, weight loss, weight gain, diarrhea, fatigue",5,Stroke
+23475,81,Other,"rash, sore throat, insomnia, anxiety",4,Arthritis
+16216,24,Male,"vomiting, weight gain, rash, muscle pain, appetite loss",5,Anxiety
+23840,4,Other,"appetite loss, sneezing, rash, chest pain, sore throat, diarrhea, vomiting",7,Heart Disease
+18127,11,Male,"sore throat, dizziness, runny nose, fever, depression, weight gain",6,Stroke
+5824,19,Female,"shortness of breath, headache, tremors, depression, rash",5,Arthritis
+16071,29,Male,"blurred vision, rash, fatigue, insomnia",4,Pneumonia
+20309,73,Other,"swelling, abdominal pain, nausea, blurred vision, sneezing, insomnia",6,IBS
+13730,38,Other,"weight gain, sneezing, abdominal pain",3,IBS
+19132,9,Male,"blurred vision, depression, swelling, sweating",4,Sinusitis
+15356,53,Male,"depression, sweating, joint pain, diarrhea, swelling, headache",6,Dementia
+2027,82,Male,"tremors, swelling, cough, sneezing, diarrhea",5,Tuberculosis
+15548,4,Male,"sore throat, dizziness, blurred vision, runny nose",4,Food Poisoning
+6082,16,Female,"back pain, nausea, appetite loss, sweating, weight loss, diarrhea, chest pain",7,COVID-19
+16674,47,Female,"nausea, appetite loss, weight gain, dizziness, anxiety, abdominal pain, back pain",7,Allergy
+22623,72,Female,"muscle pain, fever, anxiety, insomnia, dizziness, weight loss",6,Parkinson's
+780,75,Female,"insomnia, blurred vision, sweating, anxiety, weight gain, weight loss, nausea",7,Chronic Kidney Disease
+17157,48,Other,"weight gain, nausea, abdominal pain",3,Stroke
+18739,18,Other,"anxiety, diarrhea, fever",3,Common Cold
+20708,20,Other,"appetite loss, blurred vision, runny nose, depression, shortness of breath",5,Obesity
+23349,51,Other,"fever, abdominal pain, sore throat",3,Ulcer
+8398,3,Female,"sweating, fatigue, diarrhea, rash, depression",5,Hypertension
+5575,14,Other,"vomiting, cough, sneezing, tremors, blurred vision",5,Allergy
+7457,20,Female,"sore throat, vomiting, chest pain, sweating",4,Asthma
+8655,57,Other,"sore throat, anxiety, diarrhea, chest pain, nausea, tremors, blurred vision",7,Migraine
+15718,84,Other,"headache, chest pain, fever",3,Epilepsy
+11491,3,Male,"headache, sweating, diarrhea",3,Pneumonia
+10129,80,Other,"swelling, cough, sneezing",3,Stroke
+6520,85,Other,"sore throat, headache, cough, joint pain, anxiety",5,Anemia
+1736,54,Male,"joint pain, insomnia, sweating, sneezing, cough",5,Chronic Kidney Disease
+13413,75,Female,"abdominal pain, cough, shortness of breath",3,Dementia
+1469,27,Female,"sore throat, sneezing, tremors, rash",4,Sinusitis
+4861,19,Male,"sore throat, fatigue, insomnia, weight loss, nausea, headache, weight gain",7,Arthritis
+2421,48,Male,"dizziness, abdominal pain, anxiety, appetite loss",4,Dermatitis
+23736,25,Other,"nausea, fever, tremors, muscle pain",4,Bronchitis
+16885,22,Other,"runny nose, weight gain, depression, diarrhea, back pain, joint pain, abdominal pain",7,Dementia
+22102,8,Female,"runny nose, fatigue, headache, abdominal pain, sore throat, joint pain",6,Allergy
+19363,67,Female,"fever, shortness of breath, insomnia, diarrhea",4,Parkinson's
+10425,50,Male,"runny nose, rash, anxiety, dizziness, sneezing, appetite loss",6,Heart Disease
+20924,12,Male,"chest pain, insomnia, back pain, muscle pain, fever",5,Anemia
+21918,68,Female,"swelling, headache, tremors, blurred vision, rash, sweating, shortness of breath",7,Ulcer
+1853,4,Female,"sweating, shortness of breath, anxiety, dizziness, fever",5,IBS
+13193,62,Male,"tremors, fever, insomnia, weight gain, runny nose",5,Pneumonia
+13905,37,Male,"dizziness, sweating, muscle pain, nausea, joint pain, anxiety",6,Sinusitis
+2579,50,Other,"dizziness, diarrhea, muscle pain, rash, blurred vision, weight gain",6,Asthma
+4708,43,Male,"abdominal pain, insomnia, weight loss, swelling, nausea, appetite loss",6,Sinusitis
+7840,83,Male,"swelling, dizziness, muscle pain, headache, sneezing",5,Epilepsy
+7676,48,Female,"nausea, headache, muscle pain, depression, vomiting",5,Stroke
+3903,14,Other,"swelling, anxiety, joint pain, back pain, tremors, blurred vision, diarrhea",7,IBS
+7899,62,Female,"insomnia, abdominal pain, cough, depression, fever",5,Allergy
+11946,23,Male,"fatigue, fever, dizziness, diarrhea, appetite loss, headache, tremors",7,Influenza
+4397,66,Male,"muscle pain, cough, dizziness, joint pain, back pain, blurred vision, swelling",7,Allergy
+9361,76,Other,"swelling, nausea, rash, fatigue, sweating, tremors, blurred vision",7,Gastritis
+13245,73,Other,"weight gain, sore throat, vomiting, diarrhea, sneezing",5,Obesity
+16261,6,Male,"vomiting, sneezing, headache, sore throat, dizziness",5,Gastritis
+8922,6,Female,"sneezing, runny nose, vomiting, tremors, back pain",5,Food Poisoning
+19366,4,Male,"anxiety, back pain, vomiting, dizziness",4,Anxiety
+20509,89,Male,"dizziness, swelling, sweating, sore throat, insomnia",5,Stroke
+535,62,Female,"chest pain, nausea, cough, weight loss, sneezing, vomiting",6,Food Poisoning
+12690,75,Other,"weight gain, rash, shortness of breath, vomiting, insomnia",5,Diabetes
+1206,88,Female,"nausea, anxiety, weight gain, chest pain, appetite loss, vomiting",6,Liver Disease
+878,42,Male,"diarrhea, sore throat, appetite loss, vomiting, muscle pain, dizziness, insomnia",7,Depression
+16268,72,Male,"cough, weight gain, chest pain, rash, tremors, headache, swelling",7,Obesity
+20486,22,Female,"fever, sneezing, sweating, weight loss, dizziness, muscle pain",6,Tuberculosis
+3017,73,Male,"runny nose, sweating, insomnia, weight loss",4,Epilepsy
+18441,80,Other,"headache, sneezing, runny nose, fever, diarrhea",5,Diabetes
+9440,76,Other,"weight gain, diarrhea, insomnia, blurred vision",4,Depression
+8288,50,Female,"back pain, headache, nausea, anxiety, tremors, fatigue",6,Hypertension
+13301,59,Female,"cough, depression, fever, weight gain, chest pain",5,Hypertension
+20991,61,Other,"dizziness, chest pain, rash",3,Heart Disease
+22451,6,Female,"chest pain, sneezing, blurred vision",3,Arthritis
+20027,58,Male,"nausea, blurred vision, sneezing, weight loss, runny nose, sore throat, abdominal pain",7,Hypertension
+11710,61,Female,"headache, insomnia, sore throat",3,Sinusitis
+2768,73,Male,"appetite loss, sneezing, cough, rash, dizziness",5,Thyroid Disorder
+15235,60,Female,"nausea, rash, shortness of breath, tremors, weight gain, cough",6,Allergy
+1972,7,Male,"fatigue, weight loss, depression, runny nose, chest pain, anxiety",6,Tuberculosis
+17338,2,Other,"cough, vomiting, sore throat, appetite loss, abdominal pain, fatigue",6,Heart Disease
+20426,36,Other,"swelling, sweating, chest pain, weight gain, back pain",5,Parkinson's
+12385,66,Male,"nausea, fatigue, cough, dizziness, joint pain, runny nose, diarrhea",7,Migraine
+1943,52,Male,"nausea, joint pain, sweating, diarrhea, rash",5,Arthritis
+5537,64,Male,"diarrhea, insomnia, vomiting, swelling",4,Gastritis
+13401,32,Male,"dizziness, back pain, rash, weight gain",4,Thyroid Disorder
+23845,78,Female,"fatigue, runny nose, blurred vision, weight gain, nausea",5,Depression
+1110,73,Female,"muscle pain, sneezing, weight gain",3,COVID-19
+3613,16,Other,"sweating, diarrhea, runny nose, fever, appetite loss",5,Ulcer
+519,22,Other,"fever, runny nose, shortness of breath",3,Gastritis
+23259,72,Other,"chest pain, tremors, back pain, abdominal pain, weight gain, fever",6,Pneumonia
+16519,72,Male,"runny nose, depression, fatigue, swelling, fever, joint pain",6,Bronchitis
+2155,68,Female,"swelling, cough, sore throat, joint pain, headache, fever, chest pain",7,Allergy
+16544,20,Female,"headache, sneezing, chest pain",3,Heart Disease
+6437,73,Other,"blurred vision, diarrhea, muscle pain",3,Allergy
+2610,59,Female,"vomiting, back pain, swelling",3,Influenza
+9293,25,Female,"abdominal pain, sore throat, fever, fatigue",4,Asthma
+1732,76,Male,"anxiety, joint pain, weight loss, sore throat, rash, sneezing",6,Anxiety
+21317,50,Female,"appetite loss, weight gain, muscle pain, dizziness, back pain",5,Sinusitis
+17804,88,Other,"appetite loss, back pain, swelling, muscle pain",4,COVID-19
+24441,86,Male,"joint pain, headache, nausea",3,Pneumonia
+20130,55,Female,"joint pain, runny nose, blurred vision, dizziness, sweating",5,Food Poisoning
+9582,80,Male,"depression, chest pain, sore throat, dizziness, swelling, nausea, weight gain",7,Dermatitis
+12569,4,Female,"swelling, weight loss, runny nose, diarrhea",4,Migraine
+12527,33,Male,"runny nose, swelling, diarrhea",3,Epilepsy
+14362,41,Male,"depression, diarrhea, anxiety, chest pain, sweating, joint pain",6,Pneumonia
+8645,34,Female,"fatigue, weight loss, weight gain, headache, diarrhea, sneezing, sore throat",7,Thyroid Disorder
+12783,13,Female,"tremors, nausea, depression, appetite loss, sweating, cough",6,Migraine
+24679,74,Female,"weight loss, rash, sore throat, runny nose",4,Gastritis
+8427,15,Female,"fatigue, dizziness, shortness of breath",3,Parkinson's
+1784,59,Other,"dizziness, depression, blurred vision",3,Heart Disease
+22943,53,Other,"rash, sore throat, blurred vision",3,Hypertension
+9988,14,Female,"headache, back pain, sweating, sore throat",4,Anxiety
+16961,40,Female,"abdominal pain, headache, shortness of breath, muscle pain, diarrhea, appetite loss",6,Influenza
+14913,29,Female,"dizziness, diarrhea, appetite loss, headache, weight loss",5,Parkinson's
+10556,51,Male,"weight loss, blurred vision, sore throat, cough",4,Dermatitis
+3244,68,Male,"cough, abdominal pain, depression, sore throat, runny nose, nausea, joint pain",7,Allergy
+23281,51,Female,"weight loss, tremors, fever",3,Anxiety
+7607,26,Female,"anxiety, tremors, sore throat",3,Depression
+16669,49,Female,"weight gain, tremors, sneezing, abdominal pain, weight loss, vomiting, fatigue",7,Obesity
+5587,20,Male,"cough, appetite loss, runny nose, rash, muscle pain",5,Thyroid Disorder
+10590,29,Female,"headache, fatigue, insomnia, cough, blurred vision",5,Depression
+525,77,Other,"chest pain, runny nose, back pain",3,Anxiety
+24059,69,Male,"shortness of breath, blurred vision, weight gain",3,Thyroid Disorder
+13243,60,Other,"chest pain, swelling, sweating, weight loss, depression, insomnia",6,Depression
+5296,36,Female,"weight gain, cough, fatigue",3,Epilepsy
+15993,70,Other,"abdominal pain, back pain, headache, weight gain",4,IBS
+1024,27,Male,"muscle pain, swelling, runny nose, insomnia, sneezing, fatigue, diarrhea",7,Anemia
+6524,87,Male,"weight loss, fever, blurred vision, dizziness",4,Sinusitis
+11935,28,Male,"abdominal pain, tremors, nausea, swelling",4,Hypertension
+17594,23,Male,"vomiting, headache, swelling, back pain",4,Obesity
+722,18,Female,"chest pain, anxiety, fever",3,Common Cold
+5202,57,Male,"muscle pain, rash, dizziness, shortness of breath, runny nose, joint pain",6,Asthma
+14131,3,Other,"chest pain, tremors, cough, weight loss, depression, shortness of breath",6,Diabetes
+16098,82,Male,"weight loss, nausea, appetite loss, muscle pain, shortness of breath, vomiting, insomnia",7,Parkinson's
+8743,48,Female,"sore throat, dizziness, abdominal pain, depression, appetite loss, diarrhea, nausea",7,Allergy
+11152,56,Other,"anxiety, weight gain, abdominal pain, dizziness, fatigue, sore throat, appetite loss",7,Diabetes
+23193,33,Other,"dizziness, abdominal pain, insomnia, chest pain, back pain, weight gain",6,Tuberculosis
+5677,53,Other,"blurred vision, insomnia, tremors, depression, sneezing, weight gain",6,Dermatitis
+14781,16,Other,"nausea, blurred vision, muscle pain, back pain, appetite loss",5,Migraine
+22642,34,Female,"fever, fatigue, swelling, insomnia, runny nose",5,Asthma
+2646,10,Male,"appetite loss, chest pain, weight loss, sore throat",4,Migraine
+8014,32,Female,"appetite loss, headache, rash, runny nose, weight gain, back pain, abdominal pain",7,Parkinson's
+7228,50,Male,"back pain, depression, dizziness, insomnia, sweating",5,Liver Disease
+17898,52,Female,"weight loss, sneezing, chest pain",3,Depression
+7238,33,Male,"tremors, fever, weight loss, anxiety, diarrhea",5,IBS
+1054,14,Other,"weight loss, sore throat, cough",3,Dementia
+23029,32,Male,"sore throat, insomnia, appetite loss, shortness of breath, fever, weight gain, sweating",7,Dementia
+11321,58,Other,"depression, muscle pain, headache, sore throat",4,Anxiety
+1851,86,Male,"muscle pain, nausea, abdominal pain, headache",4,Anxiety
+8666,53,Male,"appetite loss, blurred vision, cough, vomiting, depression",5,Arthritis
+24477,73,Female,"joint pain, fatigue, depression, chest pain, sweating, nausea",6,Thyroid Disorder
+20416,22,Male,"shortness of breath, cough, diarrhea, rash",4,Ulcer
+4261,20,Male,"shortness of breath, abdominal pain, sneezing, blurred vision",4,Anemia
+13355,74,Female,"anxiety, muscle pain, blurred vision",3,Arthritis
+20475,44,Male,"dizziness, diarrhea, back pain, joint pain, appetite loss, sweating",6,Common Cold
+16736,64,Other,"headache, dizziness, muscle pain, appetite loss, depression, joint pain, diarrhea",7,Common Cold
+21873,32,Other,"anxiety, runny nose, depression, shortness of breath",4,Heart Disease
+21666,85,Other,"dizziness, fever, weight gain",3,Sinusitis
+11294,20,Female,"appetite loss, anxiety, joint pain, vomiting, nausea",5,Chronic Kidney Disease
+20640,39,Male,"shortness of breath, anxiety, diarrhea",3,IBS
+23720,20,Male,"swelling, shortness of breath, depression, back pain, diarrhea, rash",6,Bronchitis
+7713,53,Female,"headache, weight gain, swelling, joint pain",4,Chronic Kidney Disease
+12144,64,Other,"blurred vision, joint pain, weight gain, sweating, swelling, muscle pain",6,Sinusitis
+6105,81,Male,"fever, insomnia, swelling, cough",4,Pneumonia
+16040,36,Male,"abdominal pain, fatigue, sweating, weight gain, back pain",5,Liver Disease
+12972,6,Male,"sneezing, vomiting, tremors",3,Dementia
+13044,82,Other,"swelling, chest pain, headache, blurred vision",4,Dementia
+12102,87,Other,"diarrhea, back pain, fever, muscle pain, weight gain, cough",6,Gastritis
+24080,55,Other,"appetite loss, back pain, dizziness, sneezing",4,Diabetes
+9850,24,Male,"fatigue, back pain, rash, joint pain, sore throat, vomiting, muscle pain",7,Bronchitis
+983,6,Male,"swelling, chest pain, dizziness, cough, fever",5,Arthritis
+21801,1,Other,"weight loss, chest pain, nausea, runny nose, joint pain, appetite loss",6,Anxiety
+24874,46,Male,"cough, dizziness, sneezing, diarrhea",4,Anemia
+6065,72,Male,"nausea, sneezing, swelling, sweating, fatigue, back pain, chest pain",7,Thyroid Disorder
+20395,29,Other,"weight loss, vomiting, abdominal pain, dizziness, headache, diarrhea, chest pain",7,Sinusitis
+6445,67,Male,"sneezing, depression, cough, headache, fatigue, tremors",6,Anxiety
+18664,28,Female,"sneezing, blurred vision, cough, shortness of breath",4,Diabetes
+9129,82,Female,"muscle pain, dizziness, weight loss, sweating, nausea, back pain, abdominal pain",7,Allergy
+8264,14,Other,"nausea, joint pain, blurred vision",3,COVID-19
+22233,10,Male,"rash, runny nose, vomiting, anxiety, weight gain, fatigue",6,Migraine
+18341,49,Female,"fatigue, abdominal pain, cough",3,Anxiety
+19268,17,Other,"fatigue, joint pain, blurred vision",3,Ulcer
+6030,25,Other,"depression, weight gain, shortness of breath, headache, vomiting, sweating",6,Liver Disease
+9973,16,Other,"chest pain, dizziness, vomiting, abdominal pain, fatigue, nausea, weight gain",7,Allergy
+5663,63,Other,"runny nose, weight gain, depression, cough, muscle pain, back pain",6,Anxiety
+3424,64,Female,"depression, appetite loss, runny nose",3,Heart Disease
+6382,70,Female,"headache, fever, diarrhea, nausea, insomnia",5,Arthritis
+22689,7,Male,"diarrhea, runny nose, anxiety, tremors, fatigue, back pain, fever",7,Allergy
+12008,63,Other,"blurred vision, joint pain, appetite loss, shortness of breath",4,Liver Disease
+21199,15,Male,"runny nose, blurred vision, swelling, headache, rash, back pain",6,Depression
+10576,69,Male,"fever, swelling, rash",3,Food Poisoning
+2223,9,Male,"anxiety, appetite loss, swelling",3,Heart Disease
+1874,18,Other,"joint pain, abdominal pain, muscle pain, sneezing, runny nose",5,IBS
+18197,52,Male,"fatigue, weight gain, anxiety, chest pain, sore throat, diarrhea, sweating",7,Ulcer
+7662,90,Other,"headache, rash, insomnia, diarrhea, weight gain",5,Chronic Kidney Disease
+2518,28,Female,"muscle pain, joint pain, fatigue",3,Chronic Kidney Disease
+21118,25,Female,"runny nose, depression, nausea, back pain, joint pain",5,Common Cold
+15114,2,Male,"joint pain, vomiting, blurred vision, abdominal pain",4,Thyroid Disorder
+13902,13,Male,"headache, shortness of breath, rash, anxiety, appetite loss, dizziness",6,Depression
+15434,74,Male,"blurred vision, dizziness, back pain",3,Diabetes
+16523,56,Other,"depression, sweating, fever, abdominal pain, insomnia, sore throat, appetite loss",7,Tuberculosis
+9243,88,Female,"shortness of breath, abdominal pain, tremors, fever, blurred vision, weight gain",6,Thyroid Disorder
+6216,19,Other,"rash, runny nose, blurred vision, weight gain, headache, abdominal pain, nausea",7,Asthma
+4513,20,Female,"rash, cough, blurred vision, sneezing, runny nose, tremors",6,Migraine
+16344,29,Female,"headache, insomnia, dizziness",3,Dementia
+18326,87,Male,"joint pain, insomnia, muscle pain, sneezing, sweating",5,Liver Disease
+1288,25,Female,"chest pain, cough, weight gain",3,Dementia
+3632,53,Female,"insomnia, joint pain, dizziness, swelling, anxiety",5,Anxiety
+16366,63,Other,"cough, sore throat, rash, shortness of breath, muscle pain, joint pain, weight loss",7,Influenza
+3210,13,Female,"cough, chest pain, sneezing, depression, swelling, muscle pain",6,Arthritis
+2002,65,Male,"chest pain, back pain, insomnia, weight gain, cough, runny nose",6,Diabetes
+22770,12,Male,"nausea, cough, runny nose, anxiety, shortness of breath, depression",6,Depression
+14506,23,Male,"anxiety, depression, fatigue",3,IBS
+20419,31,Other,"nausea, appetite loss, shortness of breath, sore throat, cough",5,Bronchitis
+16542,54,Other,"tremors, runny nose, abdominal pain",3,IBS
+15914,9,Male,"fatigue, swelling, fever, depression, dizziness, weight gain",6,Parkinson's
+14994,14,Male,"anxiety, weight gain, shortness of breath, insomnia, fever",5,Hypertension
+22504,8,Female,"appetite loss, abdominal pain, tremors, nausea, depression, shortness of breath, fever",7,Tuberculosis
+5527,38,Female,"nausea, tremors, joint pain",3,Arthritis
+11664,87,Female,"depression, shortness of breath, headache",3,Anxiety
+9720,85,Male,"abdominal pain, muscle pain, headache, vomiting, shortness of breath",5,Arthritis
+8374,50,Other,"headache, runny nose, appetite loss, muscle pain, rash, chest pain, depression",7,Food Poisoning
+2805,14,Male,"headache, back pain, tremors",3,Anxiety
+715,67,Male,"sweating, chest pain, sore throat",3,Thyroid Disorder
+10497,62,Male,"dizziness, insomnia, rash, tremors",4,Anxiety
+22169,67,Other,"appetite loss, weight gain, back pain, runny nose, cough",5,Gastritis
+17019,67,Female,"joint pain, insomnia, weight loss, abdominal pain",4,Tuberculosis
+17917,2,Male,"tremors, chest pain, headache, dizziness, swelling, weight gain",6,Food Poisoning
+5486,57,Female,"vomiting, muscle pain, fever",3,Arthritis
+20542,54,Other,"depression, dizziness, back pain, diarrhea, sore throat",5,Epilepsy
+14914,15,Female,"appetite loss, tremors, sweating, blurred vision, abdominal pain, shortness of breath, runny nose",7,Ulcer
+1052,60,Female,"sneezing, abdominal pain, depression, sore throat",4,Arthritis
+9143,8,Other,"cough, joint pain, swelling, fever, muscle pain, tremors, dizziness",7,Arthritis
+22163,6,Female,"weight loss, dizziness, insomnia, appetite loss",4,Asthma
+18267,34,Other,"insomnia, abdominal pain, nausea, swelling, weight loss, cough",6,Tuberculosis
+7488,66,Male,"abdominal pain, runny nose, sweating, muscle pain",4,Thyroid Disorder
+15234,68,Other,"vomiting, runny nose, rash, sore throat, shortness of breath, fatigue, fever",7,Common Cold
+6137,81,Other,"blurred vision, joint pain, headache, fatigue, fever, weight gain, abdominal pain",7,Pneumonia
+4621,85,Other,"appetite loss, back pain, chest pain, muscle pain, rash",5,Food Poisoning
+8345,45,Female,"chest pain, appetite loss, fatigue, runny nose, sore throat",5,Depression
+3625,56,Female,"blurred vision, sore throat, vomiting, headache",4,Dermatitis
+22640,34,Other,"anxiety, depression, dizziness, nausea, sneezing, runny nose, shortness of breath",7,Tuberculosis
+10849,40,Male,"blurred vision, dizziness, joint pain, cough, headache, appetite loss",6,Hypertension
+10174,8,Other,"appetite loss, cough, insomnia, nausea, tremors, muscle pain",6,Parkinson's
+15040,7,Other,"blurred vision, tremors, weight loss, fatigue, abdominal pain, rash, insomnia",7,Arthritis
+8220,3,Male,"headache, cough, sore throat, sneezing, back pain, blurred vision",6,Asthma
+12960,83,Other,"runny nose, headache, appetite loss, fever, nausea",5,COVID-19
+10694,54,Other,"diarrhea, weight gain, sneezing, swelling, cough, depression",6,Influenza
+10636,32,Male,"rash, appetite loss, tremors, dizziness",4,Arthritis
+10622,77,Other,"headache, sweating, sore throat, abdominal pain",4,Dermatitis
+12089,32,Other,"fatigue, depression, sneezing, nausea, shortness of breath, fever",6,Arthritis
+6636,11,Other,"depression, vomiting, tremors, abdominal pain, anxiety, fatigue",6,Heart Disease
+22254,83,Other,"muscle pain, joint pain, insomnia, sneezing, dizziness",5,Influenza
+7421,90,Female,"dizziness, runny nose, chest pain, depression, back pain, appetite loss",6,Epilepsy
+1969,32,Male,"insomnia, joint pain, headache, back pain, abdominal pain",5,Gastritis
+5720,69,Female,"sore throat, diarrhea, muscle pain, swelling",4,Common Cold
+4808,46,Male,"headache, tremors, depression",3,Common Cold
+8452,4,Female,"diarrhea, sore throat, weight loss, weight gain, fatigue",5,Ulcer
+21156,71,Male,"tremors, swelling, weight gain",3,Pneumonia
+15564,5,Male,"fatigue, muscle pain, dizziness, depression",4,Bronchitis
+11574,40,Male,"fever, back pain, joint pain, depression, dizziness",5,Depression
+9499,1,Male,"fatigue, back pain, tremors, shortness of breath",4,Tuberculosis
+10163,17,Other,"abdominal pain, depression, chest pain",3,Depression
+19240,79,Female,"runny nose, sweating, fatigue",3,Parkinson's
+9745,41,Female,"dizziness, sore throat, joint pain, rash, sweating, headache",6,Arthritis
+21292,47,Other,"rash, muscle pain, fatigue, anxiety",4,Chronic Kidney Disease
+22648,53,Other,"anxiety, weight gain, sore throat, insomnia, weight loss, blurred vision, back pain",7,Diabetes
+4287,34,Other,"fatigue, nausea, joint pain, anxiety, diarrhea, runny nose",6,Depression
+2542,20,Other,"diarrhea, anxiety, cough, muscle pain, headache, shortness of breath, joint pain",7,Anemia
+16781,72,Other,"muscle pain, tremors, weight gain, sweating, joint pain",5,Asthma
+12352,73,Female,"insomnia, sneezing, diarrhea, headache",4,Arthritis
+13155,54,Female,"anxiety, sore throat, chest pain, fever, appetite loss",5,Anxiety
+2078,19,Male,"appetite loss, abdominal pain, fatigue",3,Anemia
+17427,27,Other,"swelling, fever, weight loss, joint pain",4,Common Cold
+12906,31,Male,"weight loss, rash, cough, diarrhea, runny nose, sweating",6,Dermatitis
+18427,3,Male,"sweating, sneezing, fever",3,COVID-19
+7360,29,Male,"muscle pain, back pain, chest pain, headache",4,Heart Disease
+2231,5,Other,"sneezing, weight loss, sweating, back pain, dizziness, fatigue",6,Tuberculosis
+19638,51,Other,"chest pain, back pain, tremors, shortness of breath, cough, depression",6,Anxiety
+16037,34,Male,"headache, back pain, vomiting, weight loss, muscle pain, insomnia, cough",7,Obesity
+8023,17,Other,"sweating, abdominal pain, back pain, sneezing, diarrhea",5,IBS
+11653,50,Female,"muscle pain, blurred vision, insomnia",3,IBS
+5291,35,Female,"dizziness, sore throat, sweating, insomnia, sneezing, depression",6,Influenza
+3784,9,Female,"fatigue, insomnia, runny nose, anxiety, headache, joint pain, dizziness",7,Arthritis
+20545,62,Male,"abdominal pain, insomnia, headache, anxiety, diarrhea, tremors",6,Influenza
+8279,85,Other,"tremors, dizziness, sneezing, appetite loss",4,Diabetes
+4008,28,Other,"sore throat, nausea, joint pain, muscle pain",4,Stroke
+15604,17,Female,"shortness of breath, runny nose, depression, anxiety, swelling, cough, joint pain",7,Liver Disease
+18518,39,Male,"insomnia, nausea, anxiety",3,Ulcer
+11106,2,Other,"swelling, headache, tremors, rash, diarrhea",5,Asthma
+17909,43,Female,"insomnia, diarrhea, muscle pain, weight gain, swelling",5,Influenza
+6337,50,Other,"sore throat, tremors, swelling",3,Chronic Kidney Disease
+7299,72,Female,"appetite loss, rash, anxiety, depression, joint pain, vomiting, dizziness",7,Tuberculosis
+9223,40,Female,"depression, fatigue, fever, weight loss, weight gain",5,Bronchitis
+5740,82,Male,"fatigue, anxiety, chest pain, fever",4,Gastritis
+2959,69,Male,"appetite loss, weight gain, sore throat, fever",4,Dementia
+22656,52,Female,"fatigue, vomiting, headache",3,Dementia
+3979,67,Female,"sneezing, fever, appetite loss, weight loss, shortness of breath, abdominal pain",6,Arthritis
+24944,43,Female,"fatigue, dizziness, fever, nausea",4,Diabetes
+22521,27,Female,"shortness of breath, sneezing, weight loss",3,Dementia
+20425,36,Female,"weight loss, vomiting, swelling",3,Ulcer
+18592,76,Other,"diarrhea, muscle pain, weight loss, chest pain, sore throat, rash",6,Anxiety
+16481,6,Male,"joint pain, sneezing, shortness of breath, weight loss, abdominal pain",5,Hypertension
+11804,6,Female,"fatigue, diarrhea, swelling, blurred vision, insomnia, back pain",6,Dementia
+16077,37,Female,"abdominal pain, runny nose, depression, nausea",4,Depression
+11560,29,Male,"sore throat, cough, blurred vision, shortness of breath",4,Food Poisoning
+21836,85,Female,"sweating, blurred vision, cough, headache",4,Liver Disease
+11717,42,Male,"headache, chest pain, nausea, joint pain, tremors, abdominal pain, sore throat",7,Bronchitis
+9114,88,Female,"depression, insomnia, runny nose, anxiety, sweating, dizziness, sore throat",7,Obesity
+6077,59,Male,"back pain, fatigue, insomnia, cough, dizziness, shortness of breath",6,IBS
+8349,7,Female,"insomnia, tremors, dizziness, sore throat, runny nose, rash, depression",7,Sinusitis
+5898,17,Other,"sweating, cough, depression, muscle pain",4,Tuberculosis
+12494,7,Male,"anxiety, weight loss, blurred vision",3,Chronic Kidney Disease
+20134,6,Female,"sore throat, dizziness, fever, anxiety",4,Influenza
+624,88,Female,"anxiety, insomnia, abdominal pain, shortness of breath",4,Anxiety
+24986,45,Female,"sore throat, headache, back pain, nausea, cough",5,Dermatitis
+10718,56,Male,"back pain, anxiety, abdominal pain, fatigue, dizziness, tremors",6,COVID-19
+1129,60,Other,"weight loss, muscle pain, runny nose, cough",4,Depression
+16576,13,Male,"depression, headache, dizziness, muscle pain, back pain",5,Hypertension
+19129,64,Male,"fatigue, joint pain, shortness of breath, weight loss, back pain, chest pain, abdominal pain",7,Bronchitis
+1313,89,Female,"insomnia, weight loss, runny nose, headache, weight gain",5,Epilepsy
+18600,32,Female,"weight loss, swelling, fatigue, vomiting, sneezing",5,Epilepsy
+1721,60,Other,"depression, fatigue, nausea, rash, chest pain",5,Gastritis
+3176,70,Male,"dizziness, depression, abdominal pain, rash, back pain, appetite loss, blurred vision",7,Influenza
+20152,52,Female,"back pain, fatigue, sweating",3,Dermatitis
+10348,1,Other,"sweating, swelling, weight loss, abdominal pain, sneezing, diarrhea",6,Influenza
+24898,56,Male,"swelling, anxiety, weight gain, runny nose, vomiting",5,Heart Disease
+21795,88,Male,"anxiety, cough, abdominal pain, sweating",4,Parkinson's
+20186,83,Female,"back pain, depression, weight loss, tremors, weight gain, fatigue, diarrhea",7,Epilepsy
+20510,50,Male,"anxiety, rash, abdominal pain, diarrhea, blurred vision, cough, depression",7,Thyroid Disorder
+23713,44,Female,"tremors, anxiety, weight gain, weight loss",4,COVID-19
+10291,70,Male,"anxiety, tremors, swelling, insomnia",4,Sinusitis
+19403,55,Male,"swelling, insomnia, abdominal pain, sneezing, headache",5,Hypertension
+9845,66,Other,"blurred vision, insomnia, headache, sneezing, anxiety, fever, cough",7,COVID-19
+13604,82,Other,"sore throat, back pain, insomnia, fatigue, shortness of breath, runny nose",6,Thyroid Disorder
+6468,78,Male,"tremors, nausea, depression",3,Parkinson's
+23471,79,Other,"abdominal pain, sore throat, vomiting, anxiety, nausea, sneezing, swelling",7,COVID-19
+16696,84,Female,"rash, vomiting, chest pain, nausea, muscle pain",5,Obesity
+19273,85,Female,"blurred vision, sore throat, nausea",3,Obesity
+12338,4,Other,"runny nose, appetite loss, headache, tremors, fatigue, abdominal pain",6,IBS
+4782,88,Other,"sneezing, appetite loss, weight loss",3,Liver Disease
+9942,72,Female,"muscle pain, insomnia, anxiety, back pain, tremors, weight loss",6,Bronchitis
+3932,25,Female,"runny nose, chest pain, tremors, sweating, headache",5,Diabetes
+16830,43,Male,"headache, diarrhea, chest pain, weight loss, sore throat",5,Tuberculosis
+11478,37,Other,"back pain, insomnia, muscle pain, sweating, blurred vision, fatigue",6,Bronchitis
+24512,43,Male,"runny nose, abdominal pain, sore throat, joint pain",4,Pneumonia
+15436,70,Other,"weight gain, nausea, tremors",3,Ulcer
+3733,3,Female,"joint pain, sweating, depression, cough, sneezing, shortness of breath, nausea",7,COVID-19
+7615,1,Male,"rash, swelling, runny nose, cough, vomiting, sore throat",6,Liver Disease
+23534,89,Female,"chest pain, insomnia, nausea, swelling, shortness of breath",5,Pneumonia
+10198,26,Female,"vomiting, back pain, chest pain, weight gain, cough",5,Tuberculosis
+5107,44,Other,"nausea, cough, sneezing, swelling, depression, chest pain, insomnia",7,Anemia
+795,22,Other,"sweating, fever, dizziness, joint pain, depression",5,Tuberculosis
+6741,2,Male,"nausea, back pain, blurred vision, insomnia",4,Tuberculosis
+1252,48,Female,"back pain, tremors, rash, sneezing, joint pain, muscle pain, sweating",7,Common Cold
+7812,45,Other,"runny nose, rash, sneezing, depression, chest pain, muscle pain",6,Influenza
+20076,50,Female,"diarrhea, cough, abdominal pain, back pain, rash",5,Gastritis
+16400,27,Male,"muscle pain, vomiting, chest pain",3,Heart Disease
+8311,72,Female,"headache, runny nose, appetite loss, weight gain, fever",5,Influenza
+17699,88,Male,"weight loss, blurred vision, vomiting, depression, cough, joint pain",6,Hypertension
+8209,47,Other,"vomiting, cough, tremors, sneezing, shortness of breath, abdominal pain",6,Arthritis
+877,64,Other,"sweating, weight gain, sore throat, fatigue",4,Parkinson's
+16804,3,Female,"joint pain, abdominal pain, rash",3,Ulcer
+24934,38,Female,"dizziness, sweating, joint pain, back pain, cough",5,Influenza
+17219,38,Female,"appetite loss, tremors, swelling, insomnia",4,Diabetes
+3679,2,Female,"depression, abdominal pain, joint pain, vomiting, fever, anxiety",6,Tuberculosis
+8679,42,Female,"chest pain, rash, cough, appetite loss, abdominal pain",5,Anxiety
+11100,59,Male,"sore throat, depression, chest pain",3,Arthritis
+18655,55,Male,"anxiety, tremors, back pain, sweating, weight loss, sneezing",6,IBS
+2426,47,Male,"weight gain, diarrhea, shortness of breath, appetite loss, cough",5,Epilepsy
+4679,70,Female,"muscle pain, anxiety, weight loss, diarrhea, insomnia, sweating",6,Gastritis
+3037,35,Female,"joint pain, weight gain, anxiety, shortness of breath, chest pain",5,Ulcer
+17425,59,Female,"cough, muscle pain, blurred vision, headache",4,Parkinson's
+14978,79,Other,"headache, back pain, sweating, cough, depression",5,Thyroid Disorder
+6556,59,Male,"weight loss, fatigue, cough",3,Heart Disease
+2144,30,Male,"anxiety, abdominal pain, appetite loss, vomiting, cough, joint pain, rash",7,Allergy
+8905,41,Female,"dizziness, weight loss, tremors, diarrhea",4,Bronchitis
+2547,39,Female,"dizziness, swelling, blurred vision, fever, nausea, rash",6,Pneumonia
+18175,43,Other,"appetite loss, weight loss, chest pain, runny nose, depression, anxiety, back pain",7,Epilepsy
+24493,18,Other,"weight gain, joint pain, vomiting, depression, fatigue, dizziness, sneezing",7,Hypertension
+12714,33,Other,"swelling, abdominal pain, blurred vision",3,Stroke
+17589,52,Other,"blurred vision, appetite loss, headache, dizziness, insomnia, anxiety, diarrhea",7,Dermatitis
+24525,2,Male,"cough, rash, runny nose",3,Anemia
+1358,85,Other,"diarrhea, dizziness, cough, nausea, appetite loss, fever",6,Anemia
+6368,15,Female,"cough, headache, vomiting, muscle pain, fever, runny nose",6,Chronic Kidney Disease
+15651,62,Male,"muscle pain, insomnia, sneezing, weight loss",4,Diabetes
+718,52,Other,"blurred vision, insomnia, muscle pain, fatigue, nausea, back pain",6,Food Poisoning
+22009,43,Male,"anxiety, fever, dizziness, appetite loss, rash, weight loss",6,IBS
+17341,85,Male,"tremors, joint pain, anxiety, nausea, abdominal pain, sneezing, sweating",7,Anxiety
+6025,16,Other,"insomnia, weight gain, depression, rash, anxiety, back pain",6,COVID-19
+18557,30,Other,"sneezing, weight gain, nausea, tremors, depression, fever",6,Arthritis
+1126,35,Other,"sore throat, sneezing, fever, muscle pain, depression, diarrhea",6,Stroke
+21955,50,Other,"weight loss, rash, vomiting, joint pain",4,Parkinson's
+15442,86,Male,"insomnia, weight loss, shortness of breath",3,Hypertension
+24861,14,Other,"vomiting, chest pain, fever, dizziness, appetite loss, weight loss",6,Dementia
+2322,90,Male,"abdominal pain, nausea, shortness of breath, dizziness, back pain, headache, runny nose",7,Stroke
+18365,14,Male,"rash, diarrhea, weight loss, dizziness, weight gain, fatigue",6,IBS
+20667,74,Female,"diarrhea, fatigue, joint pain",3,IBS
+616,62,Other,"diarrhea, abdominal pain, joint pain, rash, swelling, sneezing",6,Heart Disease
+7108,43,Other,"rash, abdominal pain, joint pain, blurred vision, insomnia, weight gain, headache",7,Asthma
+20728,58,Other,"abdominal pain, appetite loss, fever",3,Thyroid Disorder
+23340,28,Other,"sore throat, nausea, insomnia, abdominal pain, depression, weight gain",6,Allergy
+4721,71,Other,"rash, back pain, blurred vision, weight loss, appetite loss, tremors",6,Parkinson's
+13771,79,Other,"runny nose, cough, anxiety, sneezing, joint pain, vomiting",6,Anxiety
+9288,1,Male,"sneezing, weight gain, blurred vision, abdominal pain, swelling, dizziness, runny nose",7,Parkinson's
+6536,87,Other,"dizziness, tremors, muscle pain, nausea, insomnia",5,Obesity
+2357,25,Male,"weight gain, anxiety, appetite loss, tremors, vomiting",5,Sinusitis
+23447,17,Female,"nausea, headache, diarrhea",3,Epilepsy
+13287,55,Male,"weight loss, cough, abdominal pain",3,Food Poisoning
+7446,13,Male,"cough, back pain, runny nose, muscle pain",4,Obesity
+15293,6,Other,"cough, back pain, sneezing",3,Parkinson's
+20597,63,Male,"swelling, appetite loss, weight loss, fatigue, cough, shortness of breath, weight gain",7,Influenza
+11983,79,Other,"headache, sneezing, vomiting, sweating",4,Chronic Kidney Disease
+23196,36,Other,"diarrhea, tremors, dizziness, fever, chest pain, joint pain",6,Epilepsy
+5595,56,Other,"rash, depression, blurred vision, weight gain",4,Thyroid Disorder
+12774,7,Female,"weight loss, chest pain, sweating, sore throat, back pain, rash",6,Epilepsy
+5073,52,Other,"sneezing, fatigue, diarrhea",3,IBS
+20439,25,Male,"back pain, tremors, rash, blurred vision",4,Liver Disease
+15012,18,Other,"back pain, anxiety, blurred vision, dizziness, nausea, joint pain, shortness of breath",7,Migraine
+2320,68,Other,"joint pain, chest pain, muscle pain, shortness of breath, sweating, abdominal pain",6,COVID-19
+24637,88,Male,"weight loss, nausea, abdominal pain, dizziness",4,Diabetes
+9513,16,Female,"back pain, depression, chest pain, weight gain",4,Depression
+21647,22,Male,"weight loss, joint pain, diarrhea, rash, muscle pain",5,COVID-19
+21894,74,Other,"fever, sore throat, rash, nausea",4,Asthma
+9359,37,Male,"appetite loss, chest pain, runny nose, weight loss, depression, insomnia, joint pain",7,Common Cold
+2727,11,Male,"swelling, abdominal pain, joint pain, sore throat, muscle pain, vomiting, shortness of breath",7,IBS
+15761,14,Other,"fatigue, blurred vision, vomiting, back pain, shortness of breath, abdominal pain",6,Anemia
+17206,53,Other,"headache, appetite loss, cough, sore throat, sneezing, fever",6,Anemia
+24451,72,Other,"vomiting, muscle pain, back pain, weight gain",4,Common Cold
+12640,31,Female,"shortness of breath, sore throat, chest pain, rash, back pain, runny nose, appetite loss",7,Epilepsy
+14894,11,Male,"sneezing, headache, swelling, runny nose, appetite loss, fever",6,Parkinson's
+1740,58,Other,"back pain, depression, fatigue, anxiety, appetite loss",5,Liver Disease
+17671,61,Female,"cough, joint pain, tremors, abdominal pain",4,Arthritis
+17617,24,Male,"anxiety, sweating, swelling, fever, vomiting, sneezing, nausea",7,Tuberculosis
+18660,6,Male,"insomnia, diarrhea, appetite loss, depression, runny nose",5,Migraine
+16113,57,Other,"dizziness, rash, anxiety, weight gain, runny nose, muscle pain",6,Parkinson's
+20103,82,Female,"appetite loss, fatigue, diarrhea",3,Parkinson's
+3169,86,Male,"fatigue, weight gain, depression, chest pain",4,Hypertension
+7903,40,Male,"blurred vision, insomnia, chest pain, tremors, fatigue",5,Epilepsy
+1653,53,Male,"fever, chest pain, shortness of breath, abdominal pain",4,Liver Disease
+17177,53,Female,"blurred vision, tremors, cough",3,Dementia
+13769,87,Female,"appetite loss, shortness of breath, muscle pain, anxiety",4,Heart Disease
+11147,13,Male,"sweating, blurred vision, shortness of breath, insomnia, depression, chest pain",6,Anemia
+13826,60,Female,"anxiety, cough, shortness of breath, vomiting, headache",5,Hypertension
+8764,62,Female,"appetite loss, depression, diarrhea, tremors",4,Common Cold
+15183,86,Other,"appetite loss, joint pain, depression, diarrhea, muscle pain, chest pain, dizziness",7,Hypertension
+2662,45,Other,"fatigue, dizziness, vomiting, tremors, back pain",5,COVID-19
+6155,50,Male,"sweating, nausea, fatigue, sneezing, insomnia",5,COVID-19
+8278,80,Female,"weight loss, runny nose, blurred vision, sweating",4,Dermatitis
+21665,36,Other,"dizziness, swelling, shortness of breath, blurred vision, headache, back pain",6,Depression
+14600,39,Other,"runny nose, depression, weight gain",3,Arthritis
+9590,67,Other,"sweating, rash, back pain, nausea",4,Common Cold
+18305,45,Female,"depression, fatigue, sweating, vomiting, fever",5,Dermatitis
+24183,65,Other,"dizziness, weight gain, depression",3,Bronchitis
+10659,55,Female,"sneezing, muscle pain, insomnia, nausea, diarrhea, abdominal pain",6,Food Poisoning
+11351,14,Male,"diarrhea, nausea, blurred vision, sweating, anxiety, fatigue",6,Liver Disease
+21047,23,Female,"weight gain, muscle pain, vomiting, anxiety, runny nose, dizziness, back pain",7,Gastritis
+18327,9,Male,"weight loss, swelling, fever, sweating",4,Obesity
+4234,72,Other,"abdominal pain, fatigue, tremors",3,Obesity
+1075,54,Female,"nausea, vomiting, anxiety, sneezing",4,Migraine
+3712,28,Other,"cough, rash, insomnia",3,Anxiety
+10531,14,Female,"swelling, blurred vision, back pain, sore throat",4,Dementia
+2109,17,Female,"joint pain, runny nose, anxiety, sweating, tremors",5,Hypertension
+18147,3,Male,"appetite loss, vomiting, fatigue, tremors, shortness of breath, weight loss",6,Tuberculosis
+7932,43,Other,"fatigue, rash, blurred vision, depression, weight loss, vomiting, appetite loss",7,Stroke
+1953,57,Other,"diarrhea, muscle pain, anxiety",3,Depression
+5804,53,Other,"weight gain, abdominal pain, fatigue",3,Anxiety
+11151,32,Male,"insomnia, weight gain, anxiety, headache, back pain",5,Asthma
+22015,8,Other,"nausea, weight loss, swelling, diarrhea",4,Diabetes
+16694,55,Male,"weight loss, chest pain, fatigue, fever, weight gain",5,Asthma
+2122,78,Male,"weight gain, runny nose, weight loss, dizziness, headache",5,Anemia
+7397,32,Other,"diarrhea, vomiting, swelling, nausea, rash, tremors",6,Pneumonia
+21082,2,Female,"depression, nausea, swelling",3,Chronic Kidney Disease
+6240,11,Male,"cough, blurred vision, shortness of breath, diarrhea, fever",5,COVID-19
+8161,67,Female,"nausea, sweating, chest pain, weight loss, swelling",5,Food Poisoning
+16050,49,Other,"vomiting, fatigue, depression, anxiety, chest pain",5,Epilepsy
+15601,72,Male,"rash, sweating, shortness of breath",3,Dermatitis
+762,55,Female,"tremors, anxiety, sneezing, blurred vision, dizziness, runny nose",6,Diabetes
+18707,67,Male,"runny nose, dizziness, swelling",3,Ulcer
+18770,73,Female,"cough, weight loss, insomnia, rash",4,Heart Disease
+18079,78,Other,"diarrhea, shortness of breath, rash, nausea, chest pain",5,Chronic Kidney Disease
+6551,49,Male,"joint pain, blurred vision, sweating, shortness of breath, vomiting, cough",6,COVID-19
+825,52,Male,"blurred vision, rash, sore throat, weight gain, fever, anxiety",6,Bronchitis
+20433,48,Male,"appetite loss, insomnia, depression, cough, runny nose, back pain",6,IBS
+6499,23,Other,"nausea, cough, weight loss, depression, sweating, sore throat",6,Ulcer
+2014,28,Male,"appetite loss, sweating, insomnia, nausea, headache, weight gain",6,Common Cold
+21546,33,Female,"shortness of breath, tremors, swelling, abdominal pain, rash, nausea",6,Migraine
+12965,31,Other,"fatigue, sneezing, muscle pain",3,Arthritis
+4717,28,Male,"rash, blurred vision, runny nose, chest pain, shortness of breath",5,Bronchitis
+18462,66,Female,"back pain, joint pain, chest pain",3,Stroke
+8051,4,Other,"appetite loss, dizziness, anxiety",3,Pneumonia
+24202,77,Other,"nausea, insomnia, tremors, blurred vision, sweating",5,Migraine
+20557,41,Female,"headache, muscle pain, vomiting, swelling, blurred vision, appetite loss",6,Stroke
+16180,1,Male,"diarrhea, abdominal pain, back pain, sweating, insomnia",5,Arthritis
+2045,11,Other,"cough, vomiting, diarrhea, weight gain, sneezing, fever, rash",7,Hypertension
+19711,77,Male,"diarrhea, muscle pain, fatigue, sore throat, weight gain, dizziness",6,Tuberculosis
+23579,4,Other,"joint pain, weight gain, chest pain, abdominal pain, depression, fatigue",6,Stroke
+8933,74,Female,"swelling, diarrhea, insomnia, rash, abdominal pain",5,COVID-19
+23606,81,Male,"dizziness, rash, swelling, sore throat",4,Thyroid Disorder
+16791,55,Male,"appetite loss, tremors, vomiting",3,Influenza
+7879,4,Female,"joint pain, swelling, cough, abdominal pain, weight gain",5,Dementia
+21912,61,Male,"vomiting, blurred vision, fever, headache, muscle pain",5,Anxiety
+9875,76,Other,"blurred vision, appetite loss, joint pain, sore throat",4,Bronchitis
+20802,3,Male,"anxiety, diarrhea, cough, weight loss, dizziness",5,Allergy
+1691,51,Female,"dizziness, chest pain, abdominal pain, swelling, fatigue, diarrhea",6,Liver Disease
+13084,75,Female,"shortness of breath, fever, depression, sore throat, weight loss, rash, swelling",7,Parkinson's
+3313,15,Other,"cough, dizziness, nausea, joint pain, diarrhea, appetite loss, insomnia",7,Gastritis
+9653,47,Male,"cough, blurred vision, fever, sore throat, runny nose",5,Diabetes
+21664,27,Female,"muscle pain, headache, fever, diarrhea",4,Heart Disease
+1400,74,Other,"sweating, diarrhea, joint pain, sore throat, weight gain, blurred vision, muscle pain",7,Stroke
+16333,48,Male,"cough, sweating, vomiting, weight loss, fever, muscle pain, weight gain",7,Diabetes
+7856,33,Male,"weight loss, insomnia, appetite loss, rash",4,Hypertension
+13728,48,Other,"runny nose, back pain, headache, abdominal pain, weight gain",5,Food Poisoning
+24373,52,Female,"fatigue, chest pain, muscle pain, weight gain",4,Epilepsy
+11015,79,Female,"rash, chest pain, insomnia",3,Chronic Kidney Disease
+24260,53,Male,"blurred vision, shortness of breath, anxiety, insomnia, back pain, cough",6,Depression
+8974,72,Female,"appetite loss, runny nose, headache",3,Allergy
+6829,75,Female,"appetite loss, joint pain, shortness of breath, anxiety, weight gain, vomiting, blurred vision",7,Stroke
+7804,15,Female,"appetite loss, tremors, nausea, fever",4,Liver Disease
+22612,35,Other,"sneezing, muscle pain, back pain",3,Thyroid Disorder
+6501,42,Male,"sweating, fever, rash, diarrhea",4,Dementia
+16183,21,Male,"chest pain, insomnia, abdominal pain, appetite loss, nausea",5,Pneumonia
+7841,51,Other,"depression, headache, shortness of breath",3,Ulcer
+5990,42,Other,"blurred vision, anxiety, tremors, nausea, weight gain, runny nose",6,Heart Disease
+24645,72,Male,"blurred vision, muscle pain, depression, swelling",4,Ulcer
+8959,40,Female,"anxiety, runny nose, depression, insomnia, diarrhea",5,Influenza
+9686,79,Other,"muscle pain, appetite loss, chest pain, weight loss, swelling, tremors, diarrhea",7,Parkinson's
+14295,55,Male,"sore throat, vomiting, back pain",3,Anemia
+12042,53,Female,"fever, anxiety, sneezing",3,Asthma
+11761,38,Other,"back pain, fever, joint pain, muscle pain, weight gain, diarrhea",6,Thyroid Disorder
+15410,86,Male,"rash, anxiety, weight gain",3,Anxiety
+6115,43,Female,"shortness of breath, back pain, rash",3,Bronchitis
+10700,46,Male,"back pain, anxiety, abdominal pain, joint pain, chest pain",5,Influenza
+9002,18,Male,"tremors, rash, vomiting, nausea, blurred vision, runny nose, headache",7,Dementia
+5314,68,Other,"tremors, muscle pain, vomiting, joint pain",4,Gastritis
+16503,26,Female,"tremors, chest pain, diarrhea, fever, dizziness",5,Allergy
+17016,35,Other,"back pain, chest pain, swelling",3,Dermatitis
+10350,70,Male,"cough, swelling, weight gain, runny nose, muscle pain",5,Dermatitis
+3818,86,Male,"muscle pain, swelling, fatigue, insomnia, chest pain, nausea",6,Depression
+8201,83,Other,"shortness of breath, swelling, weight loss",3,Epilepsy
+2701,46,Male,"blurred vision, headache, diarrhea, tremors, runny nose",5,Influenza
+3949,56,Male,"dizziness, runny nose, muscle pain, back pain, sweating",5,Chronic Kidney Disease
+18818,5,Other,"blurred vision, diarrhea, shortness of breath, sneezing, headache, fever, anxiety",7,Pneumonia
+8331,53,Other,"rash, fatigue, chest pain, sweating, joint pain, shortness of breath",6,Asthma
+8079,7,Male,"headache, vomiting, sweating, depression, tremors, swelling, blurred vision",7,Arthritis
+18110,29,Male,"anxiety, swelling, appetite loss, runny nose, nausea, dizziness",6,Pneumonia
+18852,44,Female,"swelling, headache, depression, joint pain",4,Liver Disease
+6013,60,Female,"appetite loss, anxiety, weight loss, fever, depression, nausea",6,Liver Disease
+17607,5,Female,"anxiety, diarrhea, fatigue, shortness of breath, abdominal pain",5,Stroke
+6704,26,Other,"cough, tremors, rash, blurred vision, appetite loss, sneezing, vomiting",7,Dementia
+1887,32,Other,"fatigue, blurred vision, appetite loss",3,COVID-19
+20254,32,Other,"headache, dizziness, tremors, muscle pain",4,Sinusitis
+16288,78,Other,"depression, vomiting, swelling",3,Pneumonia
+17101,73,Other,"headache, weight gain, cough, weight loss",4,Food Poisoning
+24480,59,Male,"abdominal pain, runny nose, dizziness, headache, blurred vision, nausea",6,IBS
+18800,3,Female,"appetite loss, vomiting, depression",3,Gastritis
+18892,88,Other,"nausea, tremors, fever",3,Asthma
+10080,66,Female,"sweating, abdominal pain, fatigue, weight loss",4,Ulcer
+18209,82,Male,"dizziness, diarrhea, muscle pain",3,Migraine
+12248,31,Other,"sneezing, tremors, headache",3,COVID-19
+15061,15,Female,"cough, fever, weight loss",3,Parkinson's
+8611,84,Male,"tremors, depression, joint pain, swelling",4,Dementia
+11132,66,Other,"weight loss, weight gain, fatigue",3,Common Cold
+16733,29,Female,"joint pain, runny nose, weight gain, shortness of breath, anxiety, insomnia, rash",7,Influenza
+15932,62,Female,"shortness of breath, tremors, anxiety, appetite loss, sweating",5,Dermatitis
+5880,17,Other,"sneezing, dizziness, vomiting",3,Migraine
+24369,41,Female,"runny nose, dizziness, insomnia",3,IBS
+3091,9,Female,"fever, joint pain, appetite loss, runny nose, insomnia, back pain",6,IBS
+19586,60,Female,"vomiting, fatigue, joint pain",3,Ulcer
+17682,63,Other,"fatigue, abdominal pain, sore throat",3,Thyroid Disorder
+23354,41,Other,"shortness of breath, runny nose, muscle pain, anxiety, abdominal pain, sneezing, sore throat",7,Diabetes
+2947,74,Female,"sweating, swelling, sneezing, dizziness, depression",5,Stroke
+20497,81,Other,"rash, shortness of breath, blurred vision, anxiety, insomnia, muscle pain",6,Heart Disease
+2387,7,Male,"chest pain, abdominal pain, cough, fatigue, muscle pain, shortness of breath",6,Tuberculosis
+19314,13,Other,"back pain, abdominal pain, appetite loss, tremors, sweating, weight loss, muscle pain",7,IBS
+19395,17,Female,"insomnia, vomiting, runny nose, fatigue, depression, dizziness, sore throat",7,Ulcer
+20696,42,Other,"shortness of breath, cough, runny nose, diarrhea, joint pain, muscle pain",6,Arthritis
+15606,10,Other,"chest pain, insomnia, weight loss, abdominal pain, nausea, shortness of breath, headache",7,COVID-19
+5872,82,Other,"back pain, shortness of breath, cough, dizziness, fatigue, anxiety",6,Gastritis
+15593,66,Male,"sore throat, weight gain, fatigue",3,Liver Disease
+23947,29,Other,"muscle pain, nausea, rash, back pain, blurred vision, swelling, dizziness",7,Hypertension
+1836,74,Female,"weight loss, runny nose, depression, insomnia, vomiting",5,Arthritis
+9187,88,Female,"weight gain, cough, depression, shortness of breath, nausea, joint pain, weight loss",7,Diabetes
+11786,49,Female,"back pain, swelling, headache, runny nose, depression, chest pain",6,Stroke
+20963,19,Other,"insomnia, shortness of breath, nausea, back pain, vomiting",5,Diabetes
+13611,25,Male,"sweating, weight loss, tremors",3,Bronchitis
+14785,32,Other,"diarrhea, fatigue, nausea, sore throat, back pain, headache",6,Depression
+21680,59,Male,"rash, weight gain, chest pain, fatigue, nausea, blurred vision, back pain",7,Diabetes
+18861,51,Male,"abdominal pain, swelling, blurred vision, nausea, weight gain, back pain, sore throat",7,Epilepsy
+21065,33,Other,"joint pain, insomnia, tremors, sneezing, runny nose, fever, blurred vision",7,Ulcer
+2062,64,Female,"joint pain, insomnia, fever",3,Hypertension
+20947,30,Other,"fatigue, depression, nausea, diarrhea",4,Anxiety
+11469,22,Other,"appetite loss, tremors, muscle pain",3,Obesity
+11581,12,Male,"depression, weight gain, runny nose, nausea, appetite loss, vomiting",6,Gastritis
+11556,88,Female,"joint pain, chest pain, depression, runny nose",4,Pneumonia
+6728,9,Female,"back pain, tremors, nausea, blurred vision, chest pain, vomiting, abdominal pain",7,Hypertension
+6603,17,Female,"shortness of breath, runny nose, muscle pain, dizziness, blurred vision",5,Ulcer
+24902,86,Male,"sneezing, runny nose, back pain, muscle pain, fever, weight gain, depression",7,Parkinson's
+12481,12,Other,"fatigue, joint pain, fever, anxiety, abdominal pain",5,Asthma
+9859,13,Other,"vomiting, joint pain, nausea, depression",4,Anxiety
+633,14,Male,"fever, joint pain, depression, vomiting, blurred vision, dizziness, muscle pain",7,Pneumonia
+20602,12,Female,"sneezing, cough, runny nose, dizziness, nausea",5,Gastritis
+19142,31,Male,"dizziness, insomnia, rash",3,Depression
+13557,57,Female,"headache, dizziness, insomnia, weight gain, back pain, chest pain",6,Chronic Kidney Disease
+13502,78,Male,"sneezing, swelling, weight gain, weight loss, runny nose, joint pain, cough",7,Sinusitis
+24166,71,Female,"abdominal pain, runny nose, sneezing, diarrhea",4,Dermatitis
+20178,66,Other,"fever, weight loss, headache, nausea, sneezing",5,Pneumonia
+19037,34,Female,"sneezing, sweating, blurred vision, back pain, sore throat, nausea, tremors",7,Liver Disease
+18300,71,Female,"sneezing, vomiting, dizziness",3,Hypertension
+18691,5,Other,"fatigue, swelling, joint pain, weight gain, muscle pain, blurred vision",6,Heart Disease
+11162,77,Female,"swelling, weight loss, fever, sweating, dizziness",5,Allergy
+5958,54,Male,"sneezing, weight gain, depression, vomiting",4,Obesity
+17163,54,Male,"swelling, fever, depression, anxiety",4,Chronic Kidney Disease
+12166,88,Other,"back pain, shortness of breath, fatigue, rash, joint pain, sneezing, weight gain",7,Allergy
+24578,24,Female,"weight gain, joint pain, sore throat, diarrhea, fever, blurred vision, swelling",7,Food Poisoning
+16093,2,Female,"chest pain, muscle pain, joint pain, appetite loss, sneezing, insomnia, fever",7,IBS
+21765,23,Male,"anxiety, shortness of breath, insomnia, appetite loss",4,Parkinson's
+16798,67,Female,"shortness of breath, fatigue, sore throat, weight loss, tremors, nausea",6,Migraine
+9860,11,Male,"appetite loss, sweating, runny nose, weight gain, anxiety, sore throat, fatigue",7,Anxiety
+23885,80,Female,"back pain, sore throat, joint pain",3,Tuberculosis
+22620,26,Male,"vomiting, fever, abdominal pain, headache, sore throat, dizziness",6,COVID-19
+24481,8,Other,"depression, headache, weight gain, shortness of breath, weight loss",5,Hypertension
+2090,24,Female,"abdominal pain, runny nose, sore throat",3,Obesity
+6459,38,Other,"appetite loss, blurred vision, nausea",3,IBS
+2635,63,Other,"back pain, appetite loss, shortness of breath, fever, cough",5,Parkinson's
+22238,42,Male,"headache, blurred vision, nausea, sneezing, muscle pain, dizziness",6,Dermatitis
+22132,42,Other,"muscle pain, sneezing, fever, swelling, rash, appetite loss",6,Pneumonia
+8935,49,Other,"fatigue, back pain, anxiety",3,Diabetes
+10688,58,Other,"insomnia, weight loss, sweating, joint pain, anxiety",5,Bronchitis
+7901,33,Female,"headache, vomiting, sneezing, cough, insomnia, weight loss, shortness of breath",7,Thyroid Disorder
+19350,57,Female,"fever, cough, fatigue",3,Allergy
+1873,36,Male,"weight loss, anxiety, muscle pain, tremors",4,Anxiety
+19815,89,Other,"tremors, depression, sweating, back pain, rash, abdominal pain, joint pain",7,Diabetes
+8489,26,Other,"muscle pain, back pain, runny nose, swelling",4,Anxiety
+8262,23,Male,"weight gain, fever, anxiety, sore throat, nausea, abdominal pain",6,Epilepsy
+5557,70,Male,"headache, fever, weight loss",3,Heart Disease
+18541,65,Female,"back pain, weight loss, fever, runny nose, sneezing",5,Hypertension
+21675,22,Female,"chest pain, muscle pain, headache, fatigue, blurred vision, sneezing",6,Sinusitis
+17442,90,Other,"nausea, tremors, sore throat, fatigue, dizziness, sweating, depression",7,Bronchitis
+3543,41,Male,"chest pain, weight loss, shortness of breath, headache, cough",5,Epilepsy
+12824,60,Other,"swelling, tremors, cough",3,Thyroid Disorder
+22239,69,Female,"cough, abdominal pain, diarrhea, nausea, shortness of breath, depression, weight loss",7,COVID-19
+11907,67,Male,"nausea, shortness of breath, weight gain, muscle pain",4,Stroke
+15884,60,Male,"tremors, insomnia, chest pain",3,Liver Disease
+689,20,Male,"shortness of breath, blurred vision, anxiety, sneezing, vomiting, dizziness",6,Parkinson's
+8507,89,Female,"appetite loss, muscle pain, insomnia, weight loss, anxiety, sweating",6,Depression
+24700,20,Female,"vomiting, weight loss, nausea",3,Obesity
+1139,16,Female,"sweating, swelling, appetite loss, blurred vision",4,IBS
+7157,81,Other,"anxiety, cough, headache, rash, swelling",5,Ulcer
+22766,13,Male,"dizziness, back pain, fatigue, nausea",4,Gastritis
+1696,2,Male,"vomiting, anxiety, weight loss, tremors, joint pain, rash",6,Thyroid Disorder
+13303,46,Other,"diarrhea, weight gain, dizziness, insomnia",4,Food Poisoning
+17716,4,Male,"insomnia, chest pain, sore throat, fever, sneezing, sweating",6,Pneumonia
+3545,64,Male,"joint pain, cough, sore throat, dizziness, sneezing, fatigue, appetite loss",7,Hypertension
+24156,27,Other,"fatigue, tremors, sweating, insomnia, vomiting, joint pain",6,Dementia
+14937,15,Female,"cough, weight loss, abdominal pain, joint pain",4,Diabetes
+3252,11,Male,"dizziness, abdominal pain, insomnia, sweating, sneezing",5,Diabetes
+14287,23,Other,"diarrhea, insomnia, abdominal pain, appetite loss, weight loss",5,Chronic Kidney Disease
+20570,58,Male,"depression, abdominal pain, weight gain, muscle pain, sneezing, appetite loss, headache",7,Migraine
+3305,78,Other,"headache, joint pain, dizziness",3,Stroke
+14786,7,Other,"back pain, sore throat, fever, blurred vision",4,Anxiety
+7682,24,Other,"sweating, chest pain, abdominal pain, insomnia",4,Arthritis
+17976,22,Female,"joint pain, swelling, abdominal pain, fever, diarrhea, nausea, chest pain",7,Dementia
+16033,35,Male,"abdominal pain, shortness of breath, vomiting, insomnia",4,Influenza
+3315,36,Female,"sneezing, insomnia, fever, tremors, swelling, shortness of breath, rash",7,Asthma
+17711,39,Other,"nausea, fatigue, dizziness, sweating",4,Epilepsy
+16192,34,Male,"back pain, appetite loss, dizziness, anxiety",4,Pneumonia
+14672,58,Male,"tremors, shortness of breath, cough, back pain",4,Asthma
+8118,49,Other,"headache, anxiety, back pain, weight gain, sore throat, shortness of breath",6,Food Poisoning
+23578,25,Female,"sneezing, muscle pain, tremors, blurred vision, vomiting, joint pain, rash",7,IBS
+10761,58,Other,"chest pain, weight loss, swelling, muscle pain",4,Pneumonia
+7029,16,Female,"insomnia, weight gain, sneezing, cough",4,Asthma
+1920,90,Other,"back pain, fatigue, dizziness, sore throat, sweating, joint pain",6,Common Cold
+17179,38,Female,"anxiety, blurred vision, chest pain, rash, fatigue, fever, cough",7,Migraine
+13015,3,Other,"insomnia, weight loss, back pain, joint pain, blurred vision, rash",6,Food Poisoning
+13122,6,Female,"shortness of breath, back pain, headache, depression, vomiting, sneezing, insomnia",7,Allergy
+8309,11,Other,"muscle pain, rash, headache, sneezing, runny nose",5,Thyroid Disorder
+1632,37,Female,"weight gain, abdominal pain, tremors",3,Gastritis
+17637,45,Male,"back pain, anxiety, blurred vision, headache, runny nose",5,Gastritis
+14263,73,Male,"swelling, insomnia, vomiting, joint pain, abdominal pain",5,Stroke
+6165,68,Male,"nausea, runny nose, blurred vision, diarrhea, weight loss, muscle pain, insomnia",7,Asthma
+8895,32,Female,"sweating, runny nose, tremors, rash, swelling, muscle pain, sore throat",7,Thyroid Disorder
+21185,76,Other,"anxiety, depression, weight loss",3,Asthma
+619,21,Other,"back pain, fatigue, sneezing, insomnia, vomiting",5,Liver Disease
+12989,71,Female,"rash, shortness of breath, anxiety, depression, sore throat, headache, chest pain",7,Dermatitis
+9624,75,Male,"rash, weight loss, shortness of breath, cough, chest pain, nausea",6,Food Poisoning
+21054,26,Other,"chest pain, runny nose, headache",3,Influenza
+1936,8,Other,"chest pain, sneezing, appetite loss, swelling, tremors, insomnia",6,Parkinson's
+14704,48,Female,"sweating, dizziness, chest pain, fever, sore throat, runny nose, anxiety",7,Anxiety
+24598,68,Female,"sore throat, sneezing, insomnia, tremors, blurred vision, headache",6,Tuberculosis
+1735,55,Male,"dizziness, joint pain, depression",3,Liver Disease
+17253,52,Other,"cough, joint pain, dizziness, weight gain",4,Asthma
+5971,11,Female,"insomnia, diarrhea, cough, fever, sore throat, sweating, shortness of breath",7,Thyroid Disorder
+11936,14,Female,"sore throat, abdominal pain, muscle pain",3,Tuberculosis
+17988,34,Other,"anxiety, sweating, fever, vomiting",4,Diabetes
+9445,81,Male,"vomiting, muscle pain, diarrhea, shortness of breath, runny nose",5,Common Cold
+17180,9,Female,"swelling, shortness of breath, runny nose, depression, fever, vomiting",6,Pneumonia
+18503,64,Male,"diarrhea, muscle pain, depression, appetite loss, weight gain, blurred vision, rash",7,Common Cold
+13300,87,Female,"fever, insomnia, anxiety, shortness of breath, appetite loss, vomiting, tremors",7,Tuberculosis
+6598,78,Other,"back pain, chest pain, abdominal pain, sneezing",4,Epilepsy
+11734,27,Male,"insomnia, tremors, runny nose, sore throat",4,Stroke
+19396,77,Female,"blurred vision, cough, rash",3,Depression
+16870,30,Other,"dizziness, sweating, runny nose, weight gain, anxiety",5,Ulcer
+6534,47,Other,"weight loss, anxiety, muscle pain",3,Common Cold
+16737,62,Male,"shortness of breath, diarrhea, weight loss, insomnia, muscle pain",5,Depression
+9363,1,Male,"joint pain, diarrhea, depression, muscle pain, tremors",5,Anxiety
+1034,36,Other,"dizziness, cough, headache",3,Heart Disease
+13546,57,Other,"muscle pain, insomnia, joint pain, tremors, back pain, anxiety, swelling",7,Dermatitis
+23728,65,Male,"swelling, sneezing, sweating",3,Asthma
+19749,43,Other,"rash, blurred vision, runny nose, muscle pain, insomnia",5,Obesity
+21273,17,Other,"sneezing, weight loss, joint pain",3,Depression
+9809,61,Male,"tremors, weight gain, nausea",3,Anxiety
+14243,11,Female,"tremors, muscle pain, back pain",3,COVID-19
+23569,23,Female,"tremors, joint pain, headache, cough, abdominal pain, sneezing",6,Liver Disease
+24635,58,Male,"chest pain, weight loss, cough, tremors, insomnia, vomiting, swelling",7,Obesity
+17733,63,Other,"depression, nausea, sore throat, runny nose, fatigue, diarrhea, sneezing",7,Dermatitis
+1708,15,Male,"weight gain, sweating, blurred vision, sore throat, tremors, runny nose",6,Gastritis
+18894,36,Male,"blurred vision, fever, vomiting, runny nose, back pain, weight loss, shortness of breath",7,Asthma
+21694,51,Male,"appetite loss, muscle pain, headache, weight gain, abdominal pain",5,Diabetes
+20473,39,Other,"weight loss, runny nose, tremors",3,Sinusitis
+6683,58,Male,"abdominal pain, sore throat, diarrhea, cough, sneezing, tremors",6,Diabetes
+22918,31,Other,"chest pain, sweating, headache, runny nose",4,Gastritis
+23828,2,Male,"back pain, sore throat, anxiety",3,Parkinson's
+6392,61,Male,"back pain, muscle pain, diarrhea, nausea",4,IBS
+21855,82,Male,"abdominal pain, vomiting, muscle pain",3,Obesity
+5660,47,Other,"insomnia, swelling, weight gain, chest pain, shortness of breath, runny nose",6,Tuberculosis
+11214,65,Female,"vomiting, blurred vision, muscle pain, fatigue, back pain, joint pain, nausea",7,Common Cold
+21837,8,Female,"fatigue, back pain, dizziness, tremors, sore throat, appetite loss",6,Dementia
+20367,36,Male,"chest pain, swelling, back pain, tremors, appetite loss, joint pain",6,Sinusitis
+12599,6,Other,"shortness of breath, abdominal pain, cough, sneezing, muscle pain, joint pain",6,Ulcer
+10544,3,Female,"abdominal pain, appetite loss, vomiting, weight gain, back pain, depression",6,Chronic Kidney Disease
+5928,7,Other,"runny nose, sore throat, anxiety, blurred vision, appetite loss, chest pain, headache",7,Food Poisoning
+20587,25,Male,"fever, cough, sneezing, vomiting",4,Epilepsy
+7685,12,Male,"fever, insomnia, joint pain, chest pain, tremors, muscle pain",6,Parkinson's
+12508,89,Female,"chest pain, muscle pain, tremors",3,Ulcer
+6838,65,Other,"anxiety, muscle pain, cough, sore throat, fever, joint pain, sweating",7,Common Cold
+16725,80,Male,"joint pain, dizziness, tremors",3,Hypertension
+16397,16,Female,"sweating, diarrhea, nausea, abdominal pain",4,Epilepsy
+22949,19,Male,"sweating, vomiting, depression, nausea, diarrhea, chest pain, anxiety",7,Food Poisoning
+16046,39,Other,"muscle pain, back pain, diarrhea, headache",4,Sinusitis
+22741,53,Other,"runny nose, muscle pain, swelling",3,Heart Disease
+1702,16,Male,"tremors, headache, sore throat, muscle pain",4,Thyroid Disorder
+752,20,Female,"insomnia, anxiety, depression, tremors, diarrhea, muscle pain, back pain",7,IBS
+22894,70,Male,"sneezing, shortness of breath, sweating, weight gain",4,Influenza
+22528,62,Female,"runny nose, blurred vision, abdominal pain, cough, fever, diarrhea, tremors",7,Gastritis
+16579,42,Other,"muscle pain, nausea, weight gain",3,Arthritis
+17633,24,Female,"muscle pain, weight loss, fatigue, vomiting",4,Anemia
+4271,75,Male,"back pain, weight loss, joint pain",3,Anemia
+18469,48,Female,"weight loss, blurred vision, runny nose",3,Migraine
+11763,69,Male,"weight gain, sore throat, dizziness",3,Heart Disease
+19358,1,Female,"weight loss, back pain, chest pain",3,IBS
+12593,2,Male,"back pain, muscle pain, headache, fatigue",4,Anxiety
+2570,21,Male,"cough, fever, blurred vision, insomnia",4,Food Poisoning
+18545,11,Female,"headache, sweating, abdominal pain, vomiting, cough, shortness of breath, sore throat",7,Bronchitis
+10197,37,Male,"rash, joint pain, vomiting, weight gain, shortness of breath, insomnia, weight loss",7,Asthma
+993,39,Female,"depression, sweating, chest pain",3,Food Poisoning
+15125,78,Other,"weight loss, appetite loss, rash, fatigue, nausea",5,Stroke
+10620,72,Male,"headache, sneezing, vomiting, weight gain, tremors",5,IBS
+21971,24,Other,"nausea, sore throat, vomiting, muscle pain, shortness of breath, blurred vision, back pain",7,Stroke
+6780,5,Other,"chest pain, fever, weight loss, abdominal pain",4,Anxiety
+7566,40,Other,"nausea, tremors, joint pain, muscle pain, shortness of breath, abdominal pain",6,Pneumonia
+15142,81,Male,"anxiety, shortness of breath, headache, sore throat, sneezing",5,Stroke
+10951,28,Female,"sweating, diarrhea, blurred vision, depression, chest pain, abdominal pain, joint pain",7,Liver Disease
+22311,12,Male,"runny nose, shortness of breath, tremors, headache, diarrhea, weight loss, fever",7,Dermatitis
+8150,51,Male,"fever, rash, abdominal pain, sweating, vomiting",5,Depression
+2365,62,Female,"rash, muscle pain, depression, sore throat, vomiting, fever",6,Dementia
+9253,45,Female,"weight gain, cough, abdominal pain, blurred vision, anxiety",5,Epilepsy
+14045,43,Other,"abdominal pain, blurred vision, vomiting, depression, sneezing, fatigue, cough",7,Gastritis
+8133,28,Male,"sore throat, chest pain, shortness of breath",3,Hypertension
+11612,82,Female,"nausea, muscle pain, dizziness, insomnia, shortness of breath",5,Chronic Kidney Disease
+5615,41,Male,"chest pain, rash, dizziness, sweating, headache, muscle pain",6,Stroke
+3223,22,Other,"weight gain, muscle pain, vomiting, chest pain",4,Migraine
+20958,61,Other,"tremors, nausea, weight gain, back pain, appetite loss",5,Allergy
+3794,7,Female,"joint pain, runny nose, swelling, tremors, cough, diarrhea, depression",7,Gastritis
+24548,39,Male,"runny nose, weight gain, sneezing, blurred vision, dizziness, diarrhea, tremors",7,Depression
+13216,12,Female,"back pain, insomnia, fatigue, tremors, sneezing, shortness of breath, chest pain",7,Common Cold
+10475,22,Male,"tremors, abdominal pain, sneezing, depression, nausea",5,Dementia
+22469,28,Male,"cough, abdominal pain, headache, depression",4,Anemia
+21698,86,Female,"insomnia, nausea, weight loss, appetite loss, shortness of breath, chest pain",6,Food Poisoning
+8849,60,Male,"nausea, dizziness, shortness of breath, tremors, muscle pain",5,Dermatitis
+16309,67,Female,"joint pain, appetite loss, anxiety, runny nose, tremors, sneezing",6,Diabetes
+24828,83,Male,"fatigue, dizziness, abdominal pain",3,Asthma
+10222,39,Male,"weight gain, insomnia, swelling, sneezing, vomiting",5,Stroke
+10920,33,Female,"headache, fever, sneezing, sore throat, vomiting, abdominal pain",6,Thyroid Disorder
+10785,51,Male,"vomiting, sneezing, back pain, fatigue, cough, shortness of breath, swelling",7,Heart Disease
+1561,80,Female,"headache, blurred vision, dizziness, weight gain, rash",5,Epilepsy
+18090,78,Male,"blurred vision, weight gain, back pain, tremors, joint pain",5,Dermatitis
+21124,42,Other,"swelling, muscle pain, sweating, back pain",4,Sinusitis
+24414,48,Female,"back pain, swelling, appetite loss, weight loss, muscle pain, joint pain, weight gain",7,Parkinson's
+1852,27,Female,"appetite loss, nausea, fever",3,Food Poisoning
+10964,83,Male,"sneezing, weight gain, back pain, abdominal pain, diarrhea, fever",6,Gastritis
+2717,66,Other,"shortness of breath, insomnia, headache, fatigue, abdominal pain",5,Stroke
+21681,25,Female,"rash, swelling, blurred vision, back pain, runny nose, weight loss, sweating",7,Bronchitis
+24887,64,Female,"depression, rash, nausea, sneezing, weight loss, abdominal pain",6,Epilepsy
+6417,84,Male,"vomiting, diarrhea, back pain",3,Stroke
+7333,6,Female,"tremors, muscle pain, depression, chest pain, anxiety, back pain, sore throat",7,Diabetes
+15364,43,Male,"weight gain, runny nose, dizziness, diarrhea, chest pain",5,Obesity
+24409,82,Female,"weight loss, sneezing, rash",3,Dermatitis
+9789,49,Other,"insomnia, abdominal pain, tremors, diarrhea, sore throat, blurred vision, nausea",7,Dementia
+20779,44,Female,"insomnia, chest pain, appetite loss, runny nose",4,Food Poisoning
+16352,42,Female,"tremors, sweating, headache, depression, abdominal pain",5,IBS
+6442,88,Other,"dizziness, abdominal pain, diarrhea, muscle pain, sore throat",5,Parkinson's
+17649,41,Other,"diarrhea, chest pain, joint pain",3,Migraine
+8693,89,Male,"swelling, muscle pain, blurred vision, sore throat, fever",5,Arthritis
+19956,74,Other,"joint pain, chest pain, weight loss, appetite loss, cough, fatigue, muscle pain",7,COVID-19
+16498,14,Female,"insomnia, fever, weight gain, vomiting, depression, swelling",6,Tuberculosis
+14487,71,Male,"fatigue, appetite loss, runny nose, muscle pain, weight gain, diarrhea, dizziness",7,Pneumonia
+15928,88,Other,"swelling, weight loss, depression, sweating, fatigue",5,Food Poisoning
+12371,89,Male,"runny nose, sweating, abdominal pain, sore throat",4,Common Cold
+22415,17,Other,"runny nose, fever, joint pain, insomnia, depression, headache, dizziness",7,Hypertension
+4895,48,Female,"swelling, blurred vision, diarrhea, fever",4,Depression
+23953,28,Female,"diarrhea, shortness of breath, sweating, depression, fatigue, vomiting",6,Allergy
+2414,50,Female,"insomnia, tremors, rash",3,Sinusitis
+24475,78,Female,"cough, headache, weight gain, anxiety, swelling",5,Bronchitis
+24110,70,Other,"joint pain, runny nose, sweating, back pain, insomnia, abdominal pain, vomiting",7,Arthritis
+1960,14,Other,"back pain, dizziness, rash, cough",4,Parkinson's
+4767,5,Other,"shortness of breath, tremors, runny nose, dizziness",4,Food Poisoning
+5705,50,Female,"depression, anxiety, chest pain, appetite loss",4,Anemia
+8317,5,Other,"sneezing, anxiety, runny nose, blurred vision, swelling",5,Hypertension
+15197,47,Other,"headache, back pain, anxiety",3,Depression
+13614,33,Other,"joint pain, muscle pain, insomnia, shortness of breath",4,Anemia
+10608,5,Other,"weight loss, back pain, rash, insomnia, cough, blurred vision",6,Heart Disease
+12430,76,Male,"rash, depression, blurred vision, joint pain, sore throat",5,Stroke
+670,60,Other,"sneezing, swelling, back pain, runny nose, sore throat, joint pain, anxiety",7,Gastritis
+17936,59,Male,"headache, dizziness, shortness of breath, tremors, weight gain, swelling, rash",7,Stroke
+24847,31,Male,"dizziness, weight gain, diarrhea, depression, sneezing",5,IBS
+3795,59,Other,"swelling, back pain, appetite loss, vomiting, shortness of breath, muscle pain, insomnia",7,Common Cold
+8844,45,Other,"appetite loss, tremors, sweating",3,Anemia
+21775,71,Male,"weight loss, vomiting, sweating, sore throat",4,Bronchitis
+7482,37,Other,"rash, back pain, depression, runny nose, diarrhea",5,Heart Disease
+15764,43,Male,"weight gain, fever, shortness of breath, blurred vision, nausea, joint pain",6,Hypertension
+11007,23,Male,"cough, depression, insomnia, dizziness, chest pain, diarrhea",6,Chronic Kidney Disease
+11060,66,Male,"joint pain, dizziness, sneezing",3,Depression
+8727,71,Female,"sweating, blurred vision, weight gain, anxiety, tremors",5,Diabetes
+21180,12,Male,"weight gain, rash, sore throat, dizziness, anxiety",5,Anxiety
+20701,2,Female,"insomnia, fever, joint pain, nausea, headache, chest pain",6,Arthritis
+21762,23,Male,"fever, anxiety, muscle pain",3,COVID-19
+14353,2,Male,"weight loss, runny nose, weight gain, sneezing",4,Stroke
+13283,67,Other,"shortness of breath, vomiting, muscle pain, joint pain, rash",5,Epilepsy
+22875,56,Male,"vomiting, insomnia, abdominal pain",3,Common Cold
+8557,1,Male,"weight loss, fatigue, appetite loss",3,Common Cold
+7097,63,Female,"dizziness, back pain, blurred vision, weight loss, joint pain, appetite loss",6,Stroke
+16861,61,Male,"chest pain, sore throat, fever, anxiety, sneezing, back pain, headache",7,Obesity
+22754,49,Female,"fatigue, sore throat, joint pain, tremors, nausea, cough",6,Obesity
+6307,36,Female,"headache, fever, weight loss, insomnia",4,Tuberculosis
+18782,25,Other,"appetite loss, cough, tremors, sneezing, swelling, weight loss, joint pain",7,Dementia
+3882,37,Other,"weight loss, abdominal pain, runny nose, vomiting",4,Heart Disease
+11257,29,Other,"fever, nausea, cough",3,Dermatitis
+23897,46,Female,"fatigue, fever, sneezing",3,Tuberculosis
+19307,66,Male,"weight gain, appetite loss, rash",3,IBS
+9617,77,Other,"diarrhea, runny nose, fever, fatigue, headache",5,Gastritis
+10575,27,Male,"vomiting, weight loss, fever, sore throat, rash",5,Influenza
+19065,11,Male,"runny nose, shortness of breath, diarrhea, muscle pain, cough, back pain",6,Sinusitis
+24945,76,Other,"headache, chest pain, fever, sore throat, dizziness",5,Common Cold
+24774,29,Other,"shortness of breath, cough, blurred vision, fever, muscle pain, back pain",6,Gastritis
+21527,12,Other,"cough, depression, muscle pain, blurred vision, runny nose, appetite loss, sneezing",7,Obesity
+6163,54,Female,"nausea, weight gain, anxiety, cough, runny nose, tremors, headache",7,Diabetes
+1091,80,Other,"anxiety, headache, blurred vision, joint pain, runny nose, depression, vomiting",7,Sinusitis
+14187,86,Female,"weight loss, nausea, swelling, abdominal pain, cough",5,Influenza
+17597,16,Other,"chest pain, fatigue, diarrhea, weight gain, rash",5,Heart Disease
+8184,62,Other,"joint pain, muscle pain, anxiety, depression, headache",5,Gastritis
+8651,64,Male,"diarrhea, weight gain, back pain",3,Allergy
+6844,3,Female,"blurred vision, diarrhea, sore throat, rash, insomnia, vomiting, fever",7,Diabetes
+6931,80,Other,"sweating, swelling, joint pain, sneezing, runny nose, insomnia",6,Anemia
+18422,61,Male,"runny nose, fever, vomiting, chest pain, swelling, abdominal pain, insomnia",7,Anemia
+6762,38,Other,"fatigue, headache, chest pain",3,COVID-19
+16796,62,Female,"diarrhea, rash, blurred vision, weight loss, chest pain",5,Obesity
+6336,12,Other,"fever, tremors, weight gain, depression",4,Influenza
+3716,64,Female,"appetite loss, sneezing, muscle pain, sweating, blurred vision, fatigue",6,Pneumonia
+3010,61,Female,"depression, tremors, rash, dizziness, fatigue, diarrhea",6,Diabetes
+8001,30,Female,"diarrhea, depression, headache, shortness of breath, chest pain, swelling, insomnia",7,Diabetes
+20320,84,Male,"sneezing, blurred vision, swelling, back pain",4,Dementia
+20960,7,Female,"headache, chest pain, swelling, nausea, weight gain, sweating",6,Obesity
+17523,90,Male,"muscle pain, shortness of breath, anxiety, vomiting, weight gain, sneezing",6,Obesity
+11055,66,Male,"rash, swelling, muscle pain, diarrhea",4,Influenza
+5666,70,Female,"tremors, weight loss, nausea, joint pain, fever, sore throat",6,Asthma
+4871,66,Female,"chest pain, headache, sore throat",3,Influenza
+12997,90,Other,"sweating, weight loss, blurred vision, shortness of breath, dizziness, nausea, weight gain",7,Tuberculosis
+17972,43,Male,"abdominal pain, nausea, dizziness",3,Obesity
+22058,40,Other,"chest pain, anxiety, sneezing, appetite loss",4,Tuberculosis
+6321,35,Male,"depression, dizziness, weight loss, insomnia, abdominal pain, chest pain, shortness of breath",7,Common Cold
+19931,81,Female,"weight loss, weight gain, appetite loss, muscle pain, sore throat, insomnia, back pain",7,Dementia
+24879,29,Other,"fatigue, rash, weight loss, sweating, weight gain, diarrhea, dizziness",7,Stroke
+18961,82,Male,"sneezing, joint pain, appetite loss, diarrhea, nausea, fever, dizziness",7,Stroke
+987,35,Male,"dizziness, cough, runny nose, insomnia, muscle pain, weight gain, abdominal pain",7,Common Cold
+24903,39,Female,"nausea, tremors, back pain, sweating",4,Sinusitis
+21024,72,Male,"headache, sore throat, dizziness, runny nose, swelling, appetite loss, weight gain",7,Ulcer
+8835,43,Male,"blurred vision, weight loss, depression, abdominal pain, rash",5,Diabetes
+20345,65,Male,"tremors, anxiety, abdominal pain, muscle pain, nausea",5,Pneumonia
+24232,15,Male,"rash, runny nose, back pain, abdominal pain, sweating",5,Sinusitis
+22054,58,Other,"anxiety, cough, sweating, weight loss",4,Thyroid Disorder
+14769,67,Other,"runny nose, fatigue, back pain, swelling, sore throat, muscle pain, chest pain",7,Diabetes
+1785,57,Female,"swelling, shortness of breath, dizziness, chest pain",4,Migraine
+7512,74,Other,"blurred vision, cough, sneezing",3,IBS
+3708,54,Female,"back pain, diarrhea, cough, shortness of breath, blurred vision, sweating, depression",7,Influenza
+1688,27,Male,"swelling, weight gain, anxiety, shortness of breath, back pain, appetite loss, insomnia",7,Gastritis
+18635,64,Male,"shortness of breath, depression, joint pain",3,Parkinson's
+15656,22,Male,"nausea, insomnia, dizziness, fatigue, cough, swelling",6,Thyroid Disorder
+3858,40,Male,"nausea, back pain, diarrhea, muscle pain",4,Liver Disease
+16996,80,Female,"anxiety, joint pain, shortness of breath, weight gain, sore throat, nausea, appetite loss",7,Thyroid Disorder
+15760,19,Female,"weight loss, diarrhea, appetite loss, anxiety, nausea, weight gain",6,Parkinson's
+22850,52,Female,"muscle pain, anxiety, abdominal pain",3,Common Cold
+16058,86,Female,"joint pain, depression, sore throat, nausea, appetite loss, blurred vision",6,COVID-19
+8538,88,Other,"diarrhea, shortness of breath, fever, appetite loss, runny nose, back pain, sore throat",7,Sinusitis
+8955,45,Other,"blurred vision, appetite loss, headache, runny nose, anxiety, chest pain, sore throat",7,Anemia
+1671,61,Other,"weight gain, diarrhea, sore throat, headache, joint pain, anxiety",6,Dermatitis
+19957,56,Male,"sneezing, tremors, runny nose, fever",4,Heart Disease
+5418,20,Male,"diarrhea, appetite loss, joint pain, fever, muscle pain",5,Arthritis
+13550,43,Female,"diarrhea, insomnia, sneezing",3,Pneumonia
+7991,22,Other,"swelling, sweating, muscle pain",3,Migraine
+4469,90,Other,"dizziness, chest pain, muscle pain, abdominal pain",4,Influenza
+3803,66,Other,"diarrhea, back pain, joint pain, anxiety, fever, runny nose",6,COVID-19
+14940,59,Male,"chest pain, anxiety, sore throat",3,Hypertension
+6448,4,Female,"diarrhea, sweating, appetite loss",3,Chronic Kidney Disease
+4873,68,Female,"depression, weight gain, sore throat",3,Gastritis
+18332,44,Male,"blurred vision, depression, muscle pain",3,Anemia
+23883,41,Male,"headache, weight loss, appetite loss, joint pain, cough",5,Hypertension
+1184,18,Male,"joint pain, weight gain, nausea, rash, shortness of breath, weight loss",6,Chronic Kidney Disease
+3718,82,Male,"abdominal pain, insomnia, sweating, rash, fever, sore throat, depression",7,Liver Disease
+2913,39,Female,"cough, diarrhea, shortness of breath",3,Food Poisoning
+19823,87,Male,"runny nose, diarrhea, chest pain, anxiety",4,Bronchitis
+1379,12,Female,"back pain, muscle pain, rash, headache",4,Ulcer
+19103,47,Other,"fatigue, weight loss, nausea",3,Hypertension
+8144,33,Other,"cough, fatigue, nausea, dizziness",4,Bronchitis
+24632,86,Male,"tremors, anxiety, appetite loss, diarrhea, weight loss",5,Ulcer
+2718,88,Other,"weight loss, back pain, sneezing",3,Sinusitis
+1610,46,Other,"blurred vision, diarrhea, cough, tremors, shortness of breath, back pain, fever",7,Influenza
+13298,36,Female,"diarrhea, shortness of breath, sore throat",3,Liver Disease
+16501,82,Male,"back pain, runny nose, weight gain, dizziness, weight loss, chest pain, nausea",7,Heart Disease
+1722,76,Other,"runny nose, appetite loss, anxiety",3,Diabetes
+13911,52,Female,"sneezing, anxiety, chest pain",3,Stroke
+19257,88,Female,"weight gain, chest pain, anxiety, cough, joint pain",5,Migraine
+13999,39,Female,"sneezing, joint pain, muscle pain",3,Heart Disease
+18979,26,Male,"fatigue, blurred vision, sweating, runny nose, weight loss",5,Epilepsy
+3301,32,Other,"chest pain, fatigue, weight loss, shortness of breath, fever",5,Chronic Kidney Disease
+20387,54,Male,"joint pain, appetite loss, tremors",3,COVID-19
+10709,24,Male,"tremors, nausea, dizziness, weight loss, joint pain, fatigue",6,Diabetes
+17002,37,Other,"back pain, chest pain, runny nose, nausea, fever, muscle pain, headache",7,Arthritis
+13633,69,Male,"blurred vision, joint pain, back pain, appetite loss, diarrhea, shortness of breath, cough",7,Ulcer
+24663,84,Male,"fatigue, rash, depression, sore throat",4,Heart Disease
+11308,81,Male,"weight gain, sore throat, runny nose",3,Chronic Kidney Disease
+21381,75,Other,"fever, back pain, tremors, joint pain, sweating",5,Bronchitis
+8692,2,Male,"chest pain, depression, shortness of breath, abdominal pain, swelling",5,Thyroid Disorder
+12983,66,Male,"diarrhea, cough, nausea, appetite loss",4,Liver Disease
+10001,63,Male,"runny nose, headache, dizziness, appetite loss",4,Liver Disease
+16630,74,Other,"sneezing, shortness of breath, appetite loss",3,Epilepsy
+22610,29,Female,"depression, insomnia, fever, back pain, shortness of breath, nausea, anxiety",7,Ulcer
+20222,20,Male,"shortness of breath, tremors, abdominal pain, swelling, fatigue, runny nose",6,Food Poisoning
+12294,50,Female,"depression, muscle pain, weight gain, chest pain",4,Arthritis
+6852,41,Female,"runny nose, dizziness, sweating, fever, cough, appetite loss",6,Liver Disease
+24348,76,Female,"fatigue, insomnia, cough, back pain, headache, rash",6,Anxiety
+21592,49,Female,"vomiting, weight gain, abdominal pain, muscle pain, runny nose",5,Pneumonia
+5574,55,Other,"blurred vision, insomnia, sneezing",3,Depression
+1086,67,Other,"muscle pain, appetite loss, diarrhea, headache, tremors, back pain, blurred vision",7,Tuberculosis
+16083,22,Other,"back pain, sneezing, shortness of breath, sweating, muscle pain",5,Heart Disease
+4101,59,Female,"appetite loss, weight loss, sneezing, cough, anxiety, runny nose",6,Bronchitis
+10973,56,Other,"cough, fatigue, sneezing, runny nose, sore throat, tremors, weight loss",7,Allergy
+23588,41,Male,"back pain, muscle pain, headache",3,Bronchitis
+13834,46,Other,"nausea, dizziness, depression, sweating, blurred vision",5,Gastritis
+8851,62,Female,"blurred vision, weight gain, fever, swelling",4,Bronchitis
+15900,75,Male,"nausea, abdominal pain, fatigue, weight gain, back pain, sneezing, dizziness",7,Migraine
+21974,55,Other,"fatigue, tremors, shortness of breath, abdominal pain, chest pain, rash",6,Tuberculosis
+5321,76,Other,"shortness of breath, insomnia, joint pain, chest pain",4,Parkinson's
+13220,11,Other,"cough, diarrhea, muscle pain, fever, nausea",5,Liver Disease
+8348,72,Other,"dizziness, swelling, abdominal pain, back pain",4,Tuberculosis
+7599,55,Other,"vomiting, appetite loss, sneezing, diarrhea",4,Diabetes
+13699,31,Female,"fatigue, shortness of breath, tremors, weight loss, blurred vision, cough",6,IBS
+2152,22,Male,"abdominal pain, sweating, fever, cough, joint pain",5,Obesity
+13414,49,Female,"weight gain, rash, vomiting, chest pain, diarrhea, back pain",6,Thyroid Disorder
+24431,70,Male,"sore throat, shortness of breath, cough, chest pain",4,Sinusitis
+21808,76,Male,"muscle pain, fever, blurred vision",3,Anxiety
+8831,76,Other,"abdominal pain, appetite loss, rash, headache, sweating, diarrhea",6,Sinusitis
+12287,89,Other,"runny nose, weight gain, fatigue",3,Anxiety
+8649,64,Female,"dizziness, vomiting, insomnia",3,Parkinson's
+24785,62,Male,"sneezing, dizziness, fever, depression, rash",5,Liver Disease
+6002,54,Female,"appetite loss, back pain, weight gain, depression",4,Thyroid Disorder
+23381,84,Other,"diarrhea, weight loss, blurred vision",3,Bronchitis
+13950,49,Male,"appetite loss, shortness of breath, weight loss, fatigue, depression",5,Food Poisoning
+24058,7,Other,"weight loss, insomnia, nausea, chest pain",4,Ulcer
+17405,22,Female,"tremors, nausea, back pain, sweating, fatigue, swelling",6,Depression
+10399,83,Other,"cough, chest pain, blurred vision",3,Ulcer
+5495,29,Female,"fever, anxiety, weight loss, vomiting, abdominal pain, swelling, sore throat",7,Liver Disease
+20022,67,Female,"nausea, runny nose, sore throat, blurred vision, dizziness",5,Hypertension
+14253,1,Other,"tremors, abdominal pain, chest pain, blurred vision, muscle pain",5,Allergy
+12286,28,Male,"rash, shortness of breath, dizziness, sweating, muscle pain",5,Heart Disease
+22250,16,Other,"abdominal pain, fever, headache, cough",4,COVID-19
+5377,15,Male,"fatigue, anxiety, dizziness, blurred vision, shortness of breath, vomiting, rash",7,Heart Disease
+9520,75,Male,"muscle pain, anxiety, nausea, cough",4,Allergy
+3741,71,Other,"shortness of breath, joint pain, depression",3,Gastritis
+16143,75,Female,"cough, appetite loss, rash, sneezing, anxiety",5,Pneumonia
+24042,19,Other,"swelling, blurred vision, muscle pain",3,Influenza
+16888,53,Female,"dizziness, muscle pain, tremors",3,Heart Disease
+3804,3,Female,"depression, sneezing, muscle pain, nausea, cough",5,Anemia
+3521,66,Other,"insomnia, abdominal pain, sore throat, fatigue",4,Dermatitis
+13617,17,Male,"fatigue, anxiety, shortness of breath, runny nose",4,Asthma
+16722,84,Female,"sneezing, appetite loss, fever, weight loss, depression, muscle pain",6,Ulcer
+5822,12,Male,"headache, sweating, muscle pain, back pain",4,Stroke
+17292,29,Female,"runny nose, diarrhea, depression, chest pain",4,Depression
+974,7,Male,"sneezing, diarrhea, depression, headache, fever",5,Pneumonia
+18494,84,Male,"sneezing, cough, depression, weight gain",4,Food Poisoning
+12361,22,Male,"dizziness, tremors, headache, cough, fatigue, vomiting",6,Food Poisoning
+12602,62,Male,"chest pain, swelling, weight gain, diarrhea",4,Chronic Kidney Disease
+18168,38,Other,"headache, tremors, weight loss, runny nose, swelling",5,COVID-19
+17604,66,Male,"insomnia, headache, dizziness, swelling",4,Bronchitis
+21555,10,Other,"shortness of breath, headache, swelling, anxiety, cough, weight gain, appetite loss",7,COVID-19
+13372,44,Other,"appetite loss, joint pain, sore throat, chest pain, headache",5,Tuberculosis
+803,40,Male,"fatigue, abdominal pain, swelling",3,Sinusitis
+17910,4,Male,"fever, depression, muscle pain",3,Heart Disease
+14408,86,Male,"nausea, sneezing, cough, chest pain, diarrhea",5,IBS
+10357,65,Male,"insomnia, weight loss, sneezing, nausea, shortness of breath, headache, runny nose",7,Migraine
+14964,56,Other,"back pain, tremors, sneezing",3,Obesity
+24933,89,Female,"headache, shortness of breath, rash, appetite loss, dizziness, weight gain",6,Pneumonia
+20028,85,Male,"abdominal pain, tremors, blurred vision",3,Pneumonia
+17492,39,Male,"sweating, vomiting, sneezing",3,Obesity
+23018,25,Female,"chest pain, nausea, fatigue, headache, muscle pain, tremors, insomnia",7,Stroke
+17062,36,Other,"diarrhea, headache, depression",3,Chronic Kidney Disease
+3897,11,Male,"dizziness, abdominal pain, rash, diarrhea",4,IBS
+19917,65,Other,"blurred vision, anxiety, tremors, weight gain, insomnia, headache",6,Food Poisoning
+22987,37,Male,"fever, rash, dizziness, shortness of breath, sneezing, fatigue",6,Anxiety
+11222,76,Other,"sore throat, sweating, nausea, weight loss, appetite loss",5,Ulcer
+24800,11,Other,"weight loss, vomiting, shortness of breath, joint pain, rash, appetite loss",6,Thyroid Disorder
+6489,83,Female,"insomnia, fever, weight loss",3,Anemia
+12892,57,Female,"muscle pain, back pain, depression, weight gain, blurred vision, sweating, abdominal pain",7,Anemia
+10530,84,Female,"chest pain, nausea, diarrhea, sore throat",4,Asthma
+2111,9,Other,"muscle pain, anxiety, fever",3,Obesity
+24613,52,Male,"cough, anxiety, dizziness",3,Arthritis
+18184,71,Male,"sneezing, sore throat, chest pain",3,Obesity
+16735,88,Male,"nausea, sore throat, blurred vision",3,Epilepsy
+8301,77,Other,"dizziness, abdominal pain, sweating, vomiting, sneezing",5,Migraine
+20622,39,Female,"depression, chest pain, joint pain, back pain",4,Obesity
+7572,15,Female,"back pain, nausea, diarrhea, swelling",4,Ulcer
+23474,72,Other,"abdominal pain, tremors, runny nose",3,Depression
+1663,54,Male,"tremors, sore throat, abdominal pain, back pain, blurred vision",5,Anxiety
+14868,34,Other,"fatigue, sore throat, vomiting, nausea, runny nose",5,Allergy
+902,72,Male,"runny nose, sneezing, diarrhea",3,Migraine
+4091,36,Other,"shortness of breath, dizziness, fatigue, swelling, fever, chest pain",6,Bronchitis
+24703,21,Other,"shortness of breath, runny nose, sweating, fever, cough",5,Dementia
+10551,57,Female,"shortness of breath, cough, weight loss, abdominal pain, insomnia, dizziness",6,Food Poisoning
+7420,54,Other,"joint pain, fever, blurred vision, sneezing, chest pain",5,Hypertension
+24907,4,Other,"joint pain, back pain, vomiting, depression, diarrhea",5,Anxiety
+10144,52,Female,"fever, muscle pain, weight loss",3,Diabetes
+17884,77,Female,"fever, abdominal pain, weight loss, anxiety, sweating, sneezing, chest pain",7,Sinusitis
+3745,61,Female,"tremors, insomnia, appetite loss",3,Tuberculosis
+21595,83,Female,"sore throat, sneezing, abdominal pain, muscle pain, chest pain, fever",6,IBS
+1999,1,Female,"back pain, sore throat, nausea, blurred vision",4,Tuberculosis
+5419,61,Male,"muscle pain, vomiting, rash",3,Hypertension
+6369,26,Other,"fever, nausea, sweating, rash, appetite loss, dizziness",6,Influenza
+12376,9,Other,"swelling, appetite loss, vomiting, tremors, weight gain",5,Chronic Kidney Disease
+8286,62,Other,"joint pain, muscle pain, nausea",3,Stroke
+15791,82,Male,"abdominal pain, back pain, weight gain",3,Migraine
+24461,46,Male,"runny nose, rash, weight gain",3,Asthma
+12560,67,Male,"abdominal pain, weight loss, swelling, blurred vision, muscle pain, back pain",6,Diabetes
+3247,12,Male,"dizziness, weight gain, nausea, depression, swelling, runny nose, back pain",7,Epilepsy
+23520,72,Male,"headache, dizziness, back pain, weight loss, fever",5,Food Poisoning
+22562,1,Male,"blurred vision, joint pain, fever, anxiety, headache, chest pain, shortness of breath",7,Heart Disease
+699,89,Other,"appetite loss, diarrhea, fever, cough, weight gain, blurred vision",6,Pneumonia
+1015,42,Female,"muscle pain, anxiety, back pain, sweating, weight loss",5,COVID-19
+6872,84,Other,"runny nose, sore throat, rash, swelling, blurred vision, abdominal pain, diarrhea",7,Tuberculosis
+18896,79,Female,"headache, sore throat, weight loss",3,Gastritis
+16020,30,Male,"depression, dizziness, headache, vomiting, appetite loss, sore throat",6,Thyroid Disorder
+15427,21,Female,"vomiting, weight loss, fatigue, insomnia, fever, nausea, appetite loss",7,Liver Disease
+21798,33,Other,"tremors, dizziness, weight loss, muscle pain",4,Dermatitis
+20470,7,Male,"weight gain, muscle pain, depression, sweating, rash, blurred vision",6,Chronic Kidney Disease
+10362,70,Other,"weight loss, depression, chest pain, rash",4,Hypertension
+7187,71,Male,"fever, weight gain, blurred vision, cough",4,COVID-19
+2773,22,Female,"appetite loss, headache, fever",3,Depression
+17332,54,Male,"weight loss, insomnia, back pain, anxiety, rash, depression",6,Anxiety
+10845,12,Male,"appetite loss, diarrhea, anxiety, muscle pain, runny nose, cough",6,Dementia
+8132,58,Female,"sore throat, blurred vision, tremors, shortness of breath, weight gain",5,Dermatitis
+22473,12,Male,"weight loss, diarrhea, swelling",3,Parkinson's
+18461,2,Male,"vomiting, abdominal pain, depression, joint pain, sore throat, shortness of breath, nausea",7,Depression
+12500,61,Other,"weight loss, joint pain, chest pain, tremors",4,Epilepsy
+22675,76,Male,"insomnia, rash, nausea, chest pain, sweating, cough",6,Parkinson's
+18443,47,Female,"back pain, vomiting, appetite loss, dizziness, cough",5,Bronchitis
+2162,19,Other,"rash, vomiting, runny nose, headache, muscle pain, cough",6,Ulcer
+7822,69,Female,"insomnia, sweating, dizziness",3,Anemia
+6133,65,Other,"cough, back pain, nausea, runny nose, dizziness, sneezing",6,Tuberculosis
+595,83,Female,"chest pain, insomnia, appetite loss, tremors",4,Allergy
+16850,77,Male,"depression, cough, weight gain, sore throat",4,Ulcer
+3606,29,Female,"depression, diarrhea, vomiting, rash",4,Dementia
+16433,87,Male,"back pain, appetite loss, shortness of breath, fatigue, diarrhea",5,Gastritis
+8194,77,Female,"fever, insomnia, depression",3,Arthritis
+24599,72,Other,"diarrhea, joint pain, fatigue",3,Gastritis
+13838,83,Female,"nausea, blurred vision, insomnia",3,Hypertension
+11671,3,Male,"appetite loss, blurred vision, fatigue, joint pain, sneezing",5,IBS
+12242,36,Male,"fatigue, depression, headache, sweating, chest pain",5,Obesity
+9341,84,Male,"dizziness, insomnia, cough, fatigue, appetite loss",5,Arthritis
+16302,2,Other,"sweating, insomnia, sneezing, abdominal pain, cough, chest pain, weight loss",7,Anemia
+10255,8,Other,"nausea, joint pain, fatigue, appetite loss, anxiety, blurred vision, weight loss",7,Allergy
+1272,90,Female,"tremors, dizziness, appetite loss, fatigue, fever",5,Influenza
+657,24,Other,"rash, anxiety, dizziness, sneezing, weight gain, shortness of breath",6,Dermatitis
+5806,49,Female,"weight loss, fatigue, rash, cough",4,Arthritis
+3924,84,Female,"back pain, runny nose, weight gain, muscle pain, joint pain",5,Common Cold
+7609,83,Other,"cough, muscle pain, headache",3,Liver Disease
+20609,43,Other,"weight loss, headache, blurred vision, nausea, abdominal pain, anxiety, runny nose",7,Gastritis
+8995,46,Female,"anxiety, rash, runny nose, fatigue, diarrhea, depression, blurred vision",7,IBS
+24588,68,Other,"chest pain, appetite loss, swelling",3,IBS
+5416,14,Other,"fatigue, sneezing, joint pain",3,Dementia
+17856,79,Female,"abdominal pain, fatigue, shortness of breath, cough, appetite loss, tremors",6,Hypertension
+11074,73,Male,"abdominal pain, joint pain, fatigue, appetite loss, diarrhea",5,Anemia
+11391,63,Female,"runny nose, insomnia, sore throat",3,IBS
